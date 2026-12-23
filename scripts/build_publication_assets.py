@@ -269,12 +269,12 @@ def build_fig4_herg_and_faults(struct_comp: dict[str, Any], fi: dict[str, Any]) 
     fault_rows = [
         ("FI-01", True,  "SHA-256 mismatch halted before ingestion"),
         ("FI-02", False, "+5 cases; ΔROR +2.44 (+50.0%), ΔIC025 +0.52"),
-        ("FI-03", False, "Stale caseversion retained; ΔROR +0.9778"),
-        ("FI-04", False, "SS cases included; ΔROR -39.37% (-1.92)"),
+        ("FI-03", False, "2 deleted caseids omitted; ΔROR +0.9778"),
+        ("FI-04", False, "50 concomitant (C) rows as PS; ΔROR -39.37% (-1.92)"),
         ("FI-05", True,  "Non-kinase hERG routing to KLIFS blocked"),
-        ("FI-06", False, "Artifactual HA ROR 5,976.33 vs. IC025 -10.32"),
+        ("FI-06", True,  "Artifactual HA ROR 5,976.33 vs. IC025 -10.32"),
         ("FI-07", True,  "Negative/NaN contingency table input halted"),
-        ("FI-08", False, "20-pt toy RMSD error +7.394 Å"),
+        ("FI-08", False, "20-pt synthetic RMSD error +7.394 Å"),
     ]
     ax2.set_xlim(0, 10)
     ax2.set_ylim(-0.6, len(fault_rows) - 0.3)
