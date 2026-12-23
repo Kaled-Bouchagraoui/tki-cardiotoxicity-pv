@@ -43,12 +43,12 @@ TKI_SYNONYMS_8: dict[str, tuple[str, ...]] = {
     "DASATINIB": ("DASATINIB", "DASATINIB ANHYDROUS", "SPRYCEL"),
     "NILOTINIB": (
         "NILOTINIB", "NILOTINIB HYDROCHLORIDE", "NILOTINIB HYDROCHLORIDE MONOHYDRATE",
-        "NILOTINIB HYDROCHLORIDE HYDRATE", "TASIGNA", "DANZITEN",
+        "NILOTINIB HYDROCHLORIDE HYDRATE", "NILOTINIB HYDROCHLORIDE ANHYDROUS", "TASIGNA", "DANZITEN",
     ),
-    "PONATINIB": ("PONATINIB", "PONATINIB HYDROCHLORIDE", "ICLUSIG"),
+    "PONATINIB": ("PONATINIB", "PONATINIB HYDROCHLORIDE", "PONATINIB\\PONATINIB HYDROCHLORIDE", "ICLUSIG"),
     "BOSUTINIB": ("BOSUTINIB", "BOSUTINIB MONOHYDRATE", "BOSULIF"),
     "ASCIMINIB": ("ASCIMINIB", "ASCIMINIB HYDROCHLORIDE", "SCEMBLIX"),
-    "SUNITINIB": ("SUNITINIB", "SUNITINIB MALATE", "SUTENT"),
+    "SUNITINIB": ("SUNITINIB", "SUNITINIB MALATE", "SUNITINIB MALEATE", "SUTENT"),
     "AXITINIB": ("AXITINIB", "INLYTA"),
 }
 
@@ -435,11 +435,12 @@ def run_multi_quarter_pipeline() -> dict[str, Any]:
             "retired_negative_control": "Hallux valgus (retired per D018: n=0 in 2026Q3)",
             "software_version": collect_software_versions(),
         }
-        (ARTIFACTS_DIR / "multi_quarter_lineage.json").write_text(json.dumps(lineage, indent=2), encoding="utf-8")
-        (ARTIFACTS_DIR / "cohort_characteristics.json").write_text(json.dumps(cohort_chars, indent=2), encoding="utf-8")
+        (ARTIFACTS_DIR / "multi_quarter_lineage_v2_1.json").write_text(json.dumps(lineage, indent=2), encoding="utf-8")
+        (ARTIFACTS_DIR / "cohort_characteristics_v2_1.json").write_text(json.dumps(cohort_chars, indent=2), encoding="utf-8")
 
         res_payload = {
             "generated_utc": utc_now(),
+            "protocol_version": "2.1",
             "window_label": window_label,
             "is_partial_window": is_partial,
             "verified_quarters": verified_quarters,
@@ -447,9 +448,9 @@ def run_multi_quarter_pipeline() -> dict[str, Any]:
             "disclaimer": "Spontaneous reporting disproportionality only; does NOT establish causality, incidence, or clinical risk.",
             "results": results,
         }
-        (ARTIFACTS_DIR / "multi_quarter_results.json").write_text(json.dumps(res_payload, indent=2), encoding="utf-8")
+        (ARTIFACTS_DIR / "multi_quarter_results_v2_1.json").write_text(json.dumps(res_payload, indent=2), encoding="utf-8")
         if results:
-            with (ARTIFACTS_DIR / "multi_quarter_results.csv").open("w", newline="", encoding="utf-8") as fh:
+            with (ARTIFACTS_DIR / "multi_quarter_results_v2_1.csv").open("w", newline="", encoding="utf-8") as fh:
                 w = csv.DictWriter(fh, fieldnames=list(results[0].keys()))
                 w.writeheader()
                 w.writerows(results)

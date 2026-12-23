@@ -1,0 +1,14 @@
+{
+  "status": "PUBLICATION PACKAGE READY FOR EXTERNAL SCIENTIFIC REVIEW",
+  "pytest_passed": 36,
+  "pytest_failed": 0,
+  "manuscript_number_audit": "980/980 (100.0%)",
+  "banned_word_hits": 0,
+  "audit_failure_closure": "6 RESOLVED, 2 ACCEPTED LIMITATION (STR-03, STR-04B), 0 UNRESOLVED",
+  "faers_quarters": "12/12 (2023Q4-2026Q3)",
+  "deduplicated_cases": 4224973,
+  "v2_1_result_rows": 480,
+  "chembl_herg_records": 33,
+  "chembl_herg_assays": 26,
+  "chembl_herg_docs": 10
+}

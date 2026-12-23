@@ -179,30 +179,57 @@ def count_bondi_clashes(
     receptor_pts: np.ndarray,
     receptor_elems: list[str],
     scale: float = 0.75,
-    cutoff_from_centroid_A: float = 10.0,
+    cutoff_from_centroid_A: float | None = None,
 ) -> dict[str, Any]:
-    """Count heavy-atom steric clashes: d_ij < scale * (r_vdW_i + r_vdW_j)."""
+    """Count heavy-atom steric clashes: d_ij < scale * (r_vdW_i + r_vdW_j).
+
+    Default cutoff_from_centroid_A=None evaluates exact all-receptor distances so
+    extended ligands (>10.0 A radius from centroid, e.g., imatinib, ponatinib,
+    nilotinib, bosutinib, dasatinib) are never clipped.
+    """
+    n_lig = len(ligand_pts)
     centroid = ligand_pts.mean(axis=0)
-    mask = np.linalg.norm(receptor_pts - centroid, axis=1) <= cutoff_from_centroid_A
-    rec_sub = receptor_pts[mask]
-    rec_el = [receptor_elems[i] for i in np.where(mask)[0]]
-    if len(rec_sub) == 0:
-        return {"clash_pairs": 0, "clashing_ligand_atoms": 0, "min_distance_A": None, "max_penetration_A": 0.0}
+    lig_max_rad = float(np.max(np.linalg.norm(ligand_pts - centroid, axis=1))) if n_lig else 0.0
+    if cutoff_from_centroid_A is not None:
+        mask = np.linalg.norm(receptor_pts - centroid, axis=1) <= cutoff_from_centroid_A
+        rec_sub = receptor_pts[mask]
+        rec_el = [receptor_elems[i] for i in np.where(mask)[0]]
+    else:
+        rec_sub = receptor_pts
+        rec_el = receptor_elems
+    if len(rec_sub) == 0 or n_lig == 0:
+        return {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
+            "min_distance_A": None,
+            "ligand_max_radius_from_centroid_A": round(lig_max_rad, 3),
+        }
 
     # Pairwise Euclidean distance matrix (n_lig x n_rec_sub)
     diff = ligand_pts[:, None, :] - rec_sub[None, :, :]
     dists = np.sqrt(np.sum(diff ** 2, axis=2))
     r_lig = np.array([_vdw_radius(e) for e in ligand_elems])[:, None]
     r_rec = np.array([_vdw_radius(e) for e in rec_el])[None, :]
-    thresh = scale * (r_lig + r_rec)
+    vdw_sum = r_lig + r_rec
+    thresh = scale * vdw_sum
     clash_mask = dists < thresh
-    penetrations = np.maximum(0.0, (r_lig + r_rec) - dists)
+    penetrations = np.maximum(0.0, vdw_sum - dists)
+    n_pairs = int(np.sum(clash_mask))
+    n_atoms = int(np.sum(np.any(clash_mask, axis=1)))
 
     return {
-        "clash_pairs": int(np.sum(clash_mask)),
-        "clashing_ligand_atoms": int(np.sum(np.any(clash_mask, axis=1))),
+        "clash_pairs": n_pairs,
+        "clashing_ligand_atoms": n_atoms,
+        "clash_pairs_per_heavy_atom": round(n_pairs / n_lig, 4),
+        "clashing_ligand_atoms_pct": round(100.0 * n_atoms / n_lig, 2),
+        "sum_vdw_overlap_A": round(float(np.sum(penetrations[clash_mask])), 3) if n_pairs else 0.0,
+        "max_penetration_A": round(float(np.max(penetrations[clash_mask])), 3) if n_pairs else 0.0,
         "min_distance_A": round(float(np.min(dists)), 3),
-        "max_penetration_A": round(float(np.max(penetrations[clash_mask])), 3) if np.any(clash_mask) else 0.0,
+        "ligand_max_radius_from_centroid_A": round(lig_max_rad, 3),
     }
 
 
@@ -403,6 +430,86 @@ def analyze_kinase_target(
             cat_lys_num=motif_nums["cat_lys"],
         )
         klifs_meta = (klifs_dfg_lookup or {}).get(pdb_id.upper(), {})
+        klifs_dfg_val = klifs_meta.get("DFG")
+        geom_state = pdb_dfg["geometric_dfg_state"]
+        geom_vs_klifs_mismatch = None
+        if klifs_dfg_val is not None and geom_state != "unknown":
+            if geom_state == "DFG-in_like" and klifs_dfg_val != "in":
+                geom_vs_klifs_mismatch = True
+            elif geom_state == "DFG-out_like" and klifs_dfg_val != "out":
+                geom_vs_klifs_mismatch = True
+            else:
+                geom_vs_klifs_mismatch = False
+
+        # Optional prespecified KLIFS 85-residue pocket alignment mode
+        pocket_res_nums = klifs_meta.get("pocket_xray_positions")
+        klifs_pocket_mode: dict[str, Any] | None = None
+        if pocket_res_nums:
+            shared_pkt = sorted(
+                r for r in pocket_res_nums
+                if r in lc["res_map"] and r in af_res
+                and _get_atom_pos(lc["res_map"][r], "CA")[0] is not None
+                and _get_atom_pos(af_res[r], "CA")[0] is not None
+            )
+            if len(shared_pkt) >= 20:
+                p_mob = np.array([_get_atom_pos(lc["res_map"][r], "CA")[0] for r in shared_pkt])
+                p_tgt = np.array([_get_atom_pos(af_res[r], "CA")[0] for r in shared_pkt])
+                p_rot, p_trans, p_ca_rmsd = kabsch_superpose(p_mob, p_tgt)
+                pmob_bb, ptgt_bb = [], []
+                for r in shared_pkt:
+                    for aname in ("N", "CA", "C", "O"):
+                        mp, _ = _get_atom_pos(lc["res_map"][r], aname)
+                        tp, _ = _get_atom_pos(af_res[r], aname)
+                        if mp is not None and tp is not None:
+                            pmob_bb.append(mp)
+                            ptgt_bb.append(tp)
+                pmob_bb_arr = (p_rot @ np.asarray(pmob_bb).T).T + p_trans
+                p_bb_rmsd = float(np.sqrt(np.mean(np.sum((pmob_bb_arr - np.asarray(ptgt_bb)) ** 2, axis=1))))
+                p_lig_trans = (p_rot @ lc["lig_pts"].T).T + p_trans
+                p_clash_all = {
+                    f"s_{s:.2f}": count_bondi_clashes(p_lig_trans, lc["lig_el"], af_rec_all_pts, af_rec_all_el, scale=s)
+                    for s in (0.70, 0.75, 0.80)
+                }
+                p_clash_bb = {
+                    f"s_{s:.2f}": count_bondi_clashes(p_lig_trans, lc["lig_el"], af_rec_bb_pts, af_rec_bb_el, scale=s)
+                    for s in (0.70, 0.75, 0.80)
+                }
+                p_cross: list[dict[str, Any]] = []
+                for other_id, oc in loaded_complexes.items():
+                    if other_id == pdb_id:
+                        continue
+                    shared_po = sorted(
+                        r for r in pocket_res_nums
+                        if r in lc["res_map"] and r in oc["res_map"]
+                        and _get_atom_pos(lc["res_map"][r], "CA")[0] is not None
+                        and _get_atom_pos(oc["res_map"][r], "CA")[0] is not None
+                    )
+                    if len(shared_po) < 20:
+                        continue
+                    mo = np.array([_get_atom_pos(lc["res_map"][r], "CA")[0] for r in shared_po])
+                    to = np.array([_get_atom_pos(oc["res_map"][r], "CA")[0] for r in shared_po])
+                    ro, tro, rmsd_o = kabsch_superpose(mo, to)
+                    lig_o = (ro @ lc["lig_pts"].T).T + tro
+                    cl_o = count_bondi_clashes(lig_o, lc["lig_el"], oc["rec_all_pts"], oc["rec_all_el"], scale=0.75)
+                    p_cross.append(
+                        {
+                            "target_pdb": other_id,
+                            "target_drug": oc["drug"],
+                            "target_inhibitor_type": oc["inhibitor_type"],
+                            "ca_rmsd_A": round(rmsd_o, 3),
+                            "clash_075_pairs": cl_o["clash_pairs"],
+                            "clash_075_pairs_per_heavy_atom": cl_o["clash_pairs_per_heavy_atom"],
+                            "clash_075_ligand_atoms": cl_o["clashing_ligand_atoms"],
+                        }
+                    )
+                klifs_pocket_mode = {
+                    "aligned_pocket_ca_residues": len(shared_pkt),
+                    "afdb_vs_pdb_ca_rmsd_A": round(p_ca_rmsd, 3),
+                    "afdb_vs_pdb_backbone_rmsd_A": round(p_bb_rmsd, 3),
+                    "afdb_transplant_clash_all_heavy": p_clash_all,
+                    "afdb_transplant_clash_backbone": p_clash_bb,
+                    "cross_pdb_experimental_baselines": p_cross,
+                }
 
         pair_results.append(
             {
@@ -416,9 +523,14 @@ def analyze_kinase_target(
                 "aligned_domain_ca_residues": len(shared_ca),
                 "afdb_vs_pdb_ca_rmsd_A": round(ca_rmsd, 3),
                 "afdb_vs_pdb_backbone_rmsd_A": round(bb_rmsd, 3),
-                "klifs_dfg_annotation": klifs_meta.get("DFG"),
+                "klifs_kinase_id": klifs_meta.get("kinase_ID"),
+                "klifs_species": klifs_meta.get("species"),
+                "klifs_structure_id": klifs_meta.get("structure_ID"),
+                "klifs_resolution_A": klifs_meta.get("resolution"),
+                "klifs_dfg_annotation": klifs_dfg_val,
                 "klifs_ac_helix_annotation": klifs_meta.get("aC_helix"),
                 "pdb_geometric_dfg": pdb_dfg,
+                "geometric_heuristic_mismatch_vs_klifs": geom_vs_klifs_mismatch,
                 "dfg_state_mismatch_vs_afdb": (
                     pdb_dfg["geometric_dfg_state"] != af_dfg["geometric_dfg_state"]
                     if pdb_dfg["geometric_dfg_state"] != "unknown" and af_dfg["geometric_dfg_state"] != "unknown"
@@ -428,6 +540,7 @@ def analyze_kinase_target(
                 "afdb_transplant_clash_all_heavy": clash_afdb_all,
                 "afdb_transplant_clash_backbone": clash_afdb_bb,
                 "cross_pdb_experimental_baselines": cross_pdb_baselines,
+                "klifs_85_pocket_mode": klifs_pocket_mode,
                 "interpretation_guard": (
                     "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. "
                     "DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."

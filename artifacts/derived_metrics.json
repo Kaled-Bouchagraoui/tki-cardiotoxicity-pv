@@ -1,0 +1,164 @@
+{
+  "generated_utc": "2026-12-23T07:35:54.081090+00:00",
+  "purpose": "Single-source derived ratios, percentages, attenuations, and summary counts cited in manuscript and audit report.",
+  "deduplication": {
+    "raw_demo_rows": 4893575,
+    "deleted_rows_excluded": 27088,
+    "deleted_pct_of_raw": 0.55,
+    "duplicates_removed": 641514,
+    "duplicates_pct_of_raw": 13.11,
+    "retained_unique_cases": 4224973,
+    "retained_pct_of_raw": 86.34,
+    "uncaptured_prod_ai_total_ps_cases": 102,
+    "uncaptured_prod_ai_pct_of_all8_ps": 0.44
+  },
+  "pv_attenuations": {
+    "asciminib_aoe_ror_full": 4.024558911447095,
+    "asciminib_aoe_ror_cml_indi": 1.1399741038213296,
+    "asciminib_aoe_ror_pct_attenuation": -71.67,
+    "nilotinib_aoe_ror_full": 11.287459782075663,
+    "nilotinib_aoe_ror_cml_indi": 4.8474872301125895,
+    "nilotinib_aoe_ror_pct_attenuation": -57.05,
+    "nilotinib_qt_ror_full": 11.736363686491153,
+    "nilotinib_qt_ror_cml_indi": 15.590411059636738,
+    "nilotinib_qt_ror_pct_change": 32.84
+  },
+  "structural_abl1_ratios_and_means": {
+    "m2_pre_fix_10A_cutoff_whole_domain": {
+      "type_I_mean_pairs": 2.33,
+      "type_II_mean_pairs": 48.67,
+      "type_II_to_I_ratio": 20.89
+    },
+    "rebuilt_exact_whole_domain_s075": {
+      "type_I_mean_pairs": 2.67,
+      "type_II_mean_pairs": 55.0,
+      "type_II_to_I_raw_ratio": 20.62,
+      "type_I_mean_per_heavy_atom": 0.0926,
+      "type_II_mean_per_heavy_atom": 1.4352,
+      "type_II_to_I_normalized_ratio": 15.5,
+      "type_I_mean_pct_ligand_atoms": 5.69,
+      "type_II_mean_pct_ligand_atoms": 45.28,
+      "type_I_mean_vdw_overlap_sum_A": 2.916,
+      "type_II_mean_vdw_overlap_sum_A": 86.498
+    },
+    "rebuilt_exact_klifs_85_pocket_s075": {
+      "type_I_mean_pairs": 3.67,
+      "type_II_mean_pairs": 54.0,
+      "type_II_to_I_raw_ratio": 14.73,
+      "type_I_mean_per_heavy_atom": 0.1265,
+      "type_II_mean_per_heavy_atom": 1.4082,
+      "type_II_to_I_normalized_ratio": 11.13,
+      "type_I_mean_pct_ligand_atoms": 9.08,
+      "type_II_mean_pct_ligand_atoms": 41.76,
+      "type_I_mean_vdw_overlap_sum_A": 4.466,
+      "type_II_mean_vdw_overlap_sum_A": 85.741,
+      "pct_change_raw_ratio_vs_whole_domain": -28.6,
+      "pct_change_norm_ratio_vs_whole_domain": -28.18
+    },
+    "abl1_rmsd_shift_pocket_vs_domain": {
+      "1IEP": {
+        "drug": "Imatinib",
+        "whole_domain_rmsd_A": 4.98,
+        "klifs_85_pocket_rmsd_A": 2.65,
+        "delta_rmsd_A": -2.33,
+        "pct_change": -46.79
+      },
+      "2GQG": {
+        "drug": "Dasatinib",
+        "whole_domain_rmsd_A": 1.647,
+        "klifs_85_pocket_rmsd_A": 1.713,
+        "delta_rmsd_A": 0.066,
+        "pct_change": 4.01
+      },
+      "3CS9": {
+        "drug": "Nilotinib",
+        "whole_domain_rmsd_A": 5.023,
+        "klifs_85_pocket_rmsd_A": 2.639,
+        "delta_rmsd_A": -2.384,
+        "pct_change": -47.46
+      },
+      "3OXZ": {
+        "drug": "Ponatinib",
+        "whole_domain_rmsd_A": 2.512,
+        "klifs_85_pocket_rmsd_A": 2.569,
+        "delta_rmsd_A": 0.057,
+        "pct_change": 2.27
+      },
+      "3UE4": {
+        "drug": "Bosutinib",
+        "whole_domain_rmsd_A": 1.421,
+        "klifs_85_pocket_rmsd_A": 1.354,
+        "delta_rmsd_A": -0.067,
+        "pct_change": -4.71
+      },
+      "4WA9": {
+        "drug": "Axitinib",
+        "whole_domain_rmsd_A": 1.673,
+        "klifs_85_pocket_rmsd_A": 2.092,
+        "delta_rmsd_A": 0.419,
+        "pct_change": 25.04
+      }
+    },
+    "concordance_summary": {
+      "whole_domain_exact": {
+        "spearman_rho": 1.0,
+        "spearman_p": 0.00278,
+        "kendall_tau_b": 1.0,
+        "kendall_p": 0.00278,
+        "max_abs_delta_r": 0.0
+      },
+      "klifs_85_pocket_raw": {
+        "spearman_rho": 0.9856,
+        "spearman_p": 0.00556,
+        "kendall_tau_b": 0.9661,
+        "kendall_p": 0.00556,
+        "max_abs_delta_r": 0.5
+      },
+      "klifs_85_pocket_normalized": {
+        "spearman_rho": 0.8286,
+        "spearman_p": 0.05833,
+        "kendall_tau_b": 0.6,
+        "kendall_p": 0.13611,
+        "max_abs_delta_r": 1.0
+      }
+    }
+  },
+  "chembl_herg_coverage": {
+    "exact_ic50_nM_parent_only_tkis": 5,
+    "exact_ic50_nM_all_linked_tkis": 6,
+    "any_record_all_linked_tkis": 8,
+    "total_records_all_linked": 33,
+    "unique_documents": 10,
+    "unique_assays": 26,
+    "dasatinib_chembl5416410_exact_ic50_median_nM": 32983.825,
+    "dasatinib_chembl5416410_exact_ic50_median_uM": 32.98
+  },
+  "multiple_comparisons_and_sparsity": {
+    "core_24_raw_sig": 15,
+    "core_24_bh_sig": 15,
+    "core_24_bonf_sig": 12,
+    "full_480_pct_a_lt_5": 48.75,
+    "primary_ps_96_pct_a_lt_5": 50.0,
+    "core_24_pct_a_lt_5": 20.83
+  },
+  "temporal_summary_exploratory": {
+    "total_quarterly_rows": 672,
+    "total_annual_rows": 224,
+    "quarters_partition_sum": 4224973,
+    "annual_buckets_n_cases": {
+      "2023Q4_standalone": 338980,
+      "2024_full": 1337545,
+      "2025_full": 1379057,
+      "2026_Q1_Q3_partial": 1169391
+    },
+    "inguinal_hernia_drugs_with_any_q_ic025_gt_0": 0,
+    "inguinal_hernia_drugs_with_any_annual_ic025_gt_0": 0
+  },
+  "fault_injection_scope": {
+    "total_scenarios": 8,
+    "detected": 8,
+    "direct_production_unit_guards": 4,
+    "synthetic_posthoc_count_checks": 3,
+    "synthetic_toy_rmsd_threshold_check": 1
+  }
+}

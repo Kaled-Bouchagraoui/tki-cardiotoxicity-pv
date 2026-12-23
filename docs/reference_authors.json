@@ -1,0 +1,662 @@
+{
+  "Fusaroli2024READUS_Statement": {
+    "doi": "10.1007/s40264-024-01421-9",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1007/s40264-024-01421-9",
+    "crossref_title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+    "crossref_container": "Drug Safety",
+    "crossref_volume": "47",
+    "crossref_issue": "6",
+    "crossref_page": "575-584",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Fusaroli",
+        "given": "Michele"
+      },
+      {
+        "family": "Salvo",
+        "given": "Francesco"
+      },
+      {
+        "family": "Begaud",
+        "given": "Bernard"
+      },
+      {
+        "family": "AlShammari",
+        "given": "Thamir M."
+      },
+      {
+        "family": "Bate",
+        "given": "Andrew"
+      },
+      {
+        "family": "Battini",
+        "given": "Vera"
+      },
+      {
+        "family": "Brueckner",
+        "given": "Andreas"
+      },
+      {
+        "family": "Candore",
+        "given": "Gianmario"
+      },
+      {
+        "family": "Carnovale",
+        "given": "Carla"
+      },
+      {
+        "family": "Crisafulli",
+        "given": "Salvatore"
+      },
+      {
+        "family": "Cutroneo",
+        "given": "Paola Maria"
+      },
+      {
+        "family": "Dolladille",
+        "given": "Charles"
+      },
+      {
+        "family": "Drici",
+        "given": "Milou-Daniel"
+      },
+      {
+        "family": "Faillie",
+        "given": "Jean-Luc"
+      },
+      {
+        "family": "Goldman",
+        "given": "Adam"
+      },
+      {
+        "family": "Hauben",
+        "given": "Manfred"
+      },
+      {
+        "family": "Herdeiro",
+        "given": "Maria Teresa"
+      },
+      {
+        "family": "Mahaux",
+        "given": "Olivia"
+      },
+      {
+        "family": "Manlik",
+        "given": "Katrin"
+      },
+      {
+        "family": "Montastruc",
+        "given": "François"
+      },
+      {
+        "family": "Noguchi",
+        "given": "Yoshihiro"
+      },
+      {
+        "family": "Norén",
+        "given": "G. Niklas"
+      },
+      {
+        "family": "Noseda",
+        "given": "Roberta"
+      },
+      {
+        "family": "Onakpoya",
+        "given": "Igho J."
+      },
+      {
+        "family": "Pariente",
+        "given": "Antoine"
+      },
+      {
+        "family": "Poluzzi",
+        "given": "Elisabetta"
+      },
+      {
+        "family": "Salem",
+        "given": "Myriam"
+      },
+      {
+        "family": "Sartori",
+        "given": "Daniele"
+      },
+      {
+        "family": "Trinh",
+        "given": "Nhung T. H."
+      },
+      {
+        "family": "Tuccori",
+        "given": "Marco"
+      },
+      {
+        "family": "van Hunsel",
+        "given": "Florence"
+      },
+      {
+        "family": "van Puijenbroek",
+        "given": "Eugène"
+      },
+      {
+        "family": "Raschi",
+        "given": "Emanuel"
+      },
+      {
+        "family": "Khouri",
+        "given": "Charles"
+      }
+    ]
+  },
+  "Fusaroli2024READUS_EE": {
+    "doi": "10.1007/s40264-024-01423-7",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1007/s40264-024-01423-7",
+    "crossref_title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration",
+    "crossref_container": "Drug Safety",
+    "crossref_volume": "47",
+    "crossref_issue": "6",
+    "crossref_page": "585-599",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Fusaroli",
+        "given": "Michele"
+      },
+      {
+        "family": "Salvo",
+        "given": "Francesco"
+      },
+      {
+        "family": "Begaud",
+        "given": "Bernard"
+      },
+      {
+        "family": "AlShammari",
+        "given": "Thamir M."
+      },
+      {
+        "family": "Bate",
+        "given": "Andrew"
+      },
+      {
+        "family": "Battini",
+        "given": "Vera"
+      },
+      {
+        "family": "Brueckner",
+        "given": "Andreas"
+      },
+      {
+        "family": "Candore",
+        "given": "Gianmario"
+      },
+      {
+        "family": "Carnovale",
+        "given": "Carla"
+      },
+      {
+        "family": "Crisafulli",
+        "given": "Salvatore"
+      },
+      {
+        "family": "Cutroneo",
+        "given": "Paola Maria"
+      },
+      {
+        "family": "Dolladille",
+        "given": "Charles"
+      },
+      {
+        "family": "Drici",
+        "given": "Milou-Daniel"
+      },
+      {
+        "family": "Faillie",
+        "given": "Jean-Luc"
+      },
+      {
+        "family": "Goldman",
+        "given": "Adam"
+      },
+      {
+        "family": "Hauben",
+        "given": "Manfred"
+      },
+      {
+        "family": "Herdeiro",
+        "given": "Maria Teresa"
+      },
+      {
+        "family": "Mahaux",
+        "given": "Olivia"
+      },
+      {
+        "family": "Manlik",
+        "given": "Katrin"
+      },
+      {
+        "family": "Montastruc",
+        "given": "François"
+      },
+      {
+        "family": "Noguchi",
+        "given": "Yoshihiro"
+      },
+      {
+        "family": "Norén",
+        "given": "G. Niklas"
+      },
+      {
+        "family": "Noseda",
+        "given": "Roberta"
+      },
+      {
+        "family": "Onakpoya",
+        "given": "Igho J."
+      },
+      {
+        "family": "Pariente",
+        "given": "Antoine"
+      },
+      {
+        "family": "Poluzzi",
+        "given": "Elisabetta"
+      },
+      {
+        "family": "Salem",
+        "given": "Myriam"
+      },
+      {
+        "family": "Sartori",
+        "given": "Daniele"
+      },
+      {
+        "family": "Trinh",
+        "given": "Nhung T. H."
+      },
+      {
+        "family": "Tuccori",
+        "given": "Marco"
+      },
+      {
+        "family": "van Hunsel",
+        "given": "Florence"
+      },
+      {
+        "family": "van Puijenbroek",
+        "given": "Eugène"
+      },
+      {
+        "family": "Raschi",
+        "given": "Emanuel"
+      },
+      {
+        "family": "Khouri",
+        "given": "Charles"
+      }
+    ]
+  },
+  "Noren2013Shrinkage": {
+    "doi": "10.1177/0962280211403604",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1177/0962280211403604",
+    "crossref_title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery",
+    "crossref_container": "Statistical Methods in Medical Research",
+    "crossref_volume": "22",
+    "crossref_issue": "1",
+    "crossref_page": "57-69",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Norén",
+        "given": "G Niklas"
+      },
+      {
+        "family": "Hopstadius",
+        "given": "Johan"
+      },
+      {
+        "family": "Bate",
+        "given": "Andrew"
+      }
+    ]
+  },
+  "Bate1998BCPNN": {
+    "doi": "10.1007/s002280050466",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1007/s002280050466",
+    "crossref_title": "A Bayesian neural network method for adverse drug reaction signal generation",
+    "crossref_container": "European Journal of Clinical Pharmacology",
+    "crossref_volume": "54",
+    "crossref_issue": "4",
+    "crossref_page": "315-321",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Bate",
+        "given": "A."
+      },
+      {
+        "family": "Lindquist",
+        "given": "M."
+      },
+      {
+        "family": "Edwards",
+        "given": "I. R."
+      },
+      {
+        "family": "Olsson",
+        "given": "S."
+      },
+      {
+        "family": "Orre",
+        "given": "R."
+      },
+      {
+        "family": "Lansner",
+        "given": "A."
+      },
+      {
+        "family": "De Freitas",
+        "given": "R. M."
+      }
+    ]
+  },
+  "Evans2001PRR": {
+    "doi": "10.1002/pds.677",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1002/pds.677",
+    "crossref_title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports",
+    "crossref_container": "Pharmacoepidemiology and Drug Safety",
+    "crossref_volume": "10",
+    "crossref_issue": "6",
+    "crossref_page": "483-486",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Evans",
+        "given": "S. J. W."
+      },
+      {
+        "family": "Waller",
+        "given": "P. C."
+      },
+      {
+        "family": "Davis",
+        "given": "S."
+      }
+    ]
+  },
+  "Rothman2004ROR": {
+    "doi": "10.1002/pds.1001",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1002/pds.1001",
+    "crossref_title": "The reporting odds ratio and its advantages over the proportional reporting ratio",
+    "crossref_container": "Pharmacoepidemiology and Drug Safety",
+    "crossref_volume": "13",
+    "crossref_issue": "8",
+    "crossref_page": "519-523",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Rothman",
+        "given": "Kenneth J."
+      },
+      {
+        "family": "Lanes",
+        "given": "Stephan"
+      },
+      {
+        "family": "Sacks",
+        "given": "Susan T."
+      }
+    ]
+  },
+  "Mozzicato2007SMQ": {
+    "doi": "10.2165/00002018-200730070-00009",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.2165/00002018-200730070-00009",
+    "crossref_title": "Standardised MedDRA Queries",
+    "crossref_container": "Drug Safety",
+    "crossref_volume": "30",
+    "crossref_issue": "7",
+    "crossref_page": "617-619",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Mozzicato",
+        "given": "Patricia"
+      }
+    ]
+  },
+  "Kanev2021KLIFS": {
+    "doi": "10.1093/nar/gkaa895",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1093/nar/gkaa895",
+    "crossref_title": "KLIFS: an overhaul after the first 5 years of supporting kinase research",
+    "crossref_container": "Nucleic Acids Research",
+    "crossref_volume": "49",
+    "crossref_issue": "D1",
+    "crossref_page": "D562-D569",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Kanev",
+        "given": "Georgi K"
+      },
+      {
+        "family": "de Graaf",
+        "given": "Chris"
+      },
+      {
+        "family": "Westerman",
+        "given": "Bart A"
+      },
+      {
+        "family": "de Esch",
+        "given": "Iwan J P"
+      },
+      {
+        "family": "Kooistra",
+        "given": "Albert J"
+      }
+    ]
+  },
+  "Varadi2024AFDB": {
+    "doi": "10.1093/nar/gkad1011",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1093/nar/gkad1011",
+    "crossref_title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+    "crossref_container": "Nucleic Acids Research",
+    "crossref_volume": "52",
+    "crossref_issue": "D1",
+    "crossref_page": "D368-D375",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Varadi",
+        "given": "Mihaly"
+      },
+      {
+        "family": "Bertoni",
+        "given": "Damian"
+      },
+      {
+        "family": "Magana",
+        "given": "Paulyna"
+      },
+      {
+        "family": "Paramval",
+        "given": "Urmila"
+      },
+      {
+        "family": "Pidruchna",
+        "given": "Ivanna"
+      },
+      {
+        "family": "Radhakrishnan",
+        "given": "Malarvizhi"
+      },
+      {
+        "family": "Tsenkov",
+        "given": "Maxim"
+      },
+      {
+        "family": "Nair",
+        "given": "Sreenath"
+      },
+      {
+        "family": "Mirdita",
+        "given": "Milot"
+      },
+      {
+        "family": "Yeo",
+        "given": "Jingi"
+      },
+      {
+        "family": "Kovalevskiy",
+        "given": "Oleg"
+      },
+      {
+        "family": "Tunyasuvunakool",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Laydon",
+        "given": "Agata"
+      },
+      {
+        "family": "Žídek",
+        "given": "Augustin"
+      },
+      {
+        "family": "Tomlinson",
+        "given": "Hamish"
+      },
+      {
+        "family": "Hariharan",
+        "given": "Dhavanthi"
+      },
+      {
+        "family": "Abrahamson",
+        "given": "Josh"
+      },
+      {
+        "family": "Green",
+        "given": "Tim"
+      },
+      {
+        "family": "Jumper",
+        "given": "John"
+      },
+      {
+        "family": "Birney",
+        "given": "Ewan"
+      },
+      {
+        "family": "Steinegger",
+        "given": "Martin"
+      },
+      {
+        "family": "Hassabis",
+        "given": "Demis"
+      },
+      {
+        "family": "Velankar",
+        "given": "Sameer"
+      }
+    ]
+  },
+  "Bohus2026AFDBv6": {
+    "doi": "10.1186/s13321-026-01285-4",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1186/s13321-026-01285-4",
+    "crossref_title": "Analysis of structural errors in the AlphaFold DB v4 and v6﻿",
+    "crossref_container": "Journal of Cheminformatics",
+    "crossref_volume": "18",
+    "crossref_issue": "1",
+    "crossref_page": null,
+    "crossref_article_number": "217",
+    "authors": [
+      {
+        "family": "Bohuš",
+        "given": "Lukáš"
+      },
+      {
+        "family": "Svoboda",
+        "given": "Tomáš"
+      },
+      {
+        "family": "Schindler",
+        "given": "Ondřej"
+      }
+    ]
+  },
+  "Wang2017hERG": {
+    "doi": "10.1016/j.cell.2017.03.048",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1016/j.cell.2017.03.048",
+    "crossref_title": "Cryo-EM Structure of the Open Human Ether-à-go-go -Related K + Channel hERG",
+    "crossref_container": "Cell",
+    "crossref_volume": "169",
+    "crossref_issue": "3",
+    "crossref_page": "422-430.e10",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Wang",
+        "given": "Weiwei"
+      },
+      {
+        "family": "MacKinnon",
+        "given": "Roderick"
+      }
+    ]
+  },
+  "Singh2020TKICardiotox": {
+    "doi": "10.1016/j.ijcard.2020.05.077",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.1016/j.ijcard.2020.05.077",
+    "crossref_title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib",
+    "crossref_container": "International Journal of Cardiology",
+    "crossref_volume": "316",
+    "crossref_issue": null,
+    "crossref_page": "214-221",
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "family": "Singh",
+        "given": "Anand Prakash"
+      },
+      {
+        "family": "Umbarkar",
+        "given": "Prachi"
+      },
+      {
+        "family": "Tousif",
+        "given": "Sultan"
+      },
+      {
+        "family": "Lal",
+        "given": "Hind"
+      }
+    ]
+  },
+  "CIOMS2025WGXIV": {
+    "doi": "10.56759/cdob6397",
+    "accessed": "2026-12-23",
+    "source": "https://api.crossref.org/works/10.56759/cdob6397",
+    "crossref_title": "Artificial Intelligence in Pharmacovigilance",
+    "crossref_container": "",
+    "crossref_volume": null,
+    "crossref_issue": null,
+    "crossref_page": null,
+    "crossref_article_number": null,
+    "authors": [
+      {
+        "name": "The Council for International Organizations of Medical Sciences (CIOMS)"
+      }
+    ]
+  }
+}

@@ -135,22 +135,81 @@ def evaluate_triage_concordance(
             conc["exp_cross_pdb_mean_clash_075"] = [round(v, 2) for v in exp_mean_clashes]
             conc["afdb_clash_075"] = [round(v, 2) for v in afdb_clashes_075]
             conc["comparison_note"] = (
-                "Within-route structural concordance only (experimental cross-PDB baseline vs. "
-                "AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
+                "Within-route structural concordance only (whole-domain exact, no centroid cutoff; "
+                "experimental cross-PDB baseline vs. AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
             )
             route_a_concordance[target_name] = conc
 
-        # Type I vs Type II stratification summary
-        t1 = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in complexes if c["inhibitor_type"] == "Type I"]
-        t2 = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in complexes if c["inhibitor_type"] == "Type II"]
+            # KLIFS 85-residue pocket concordance (raw and normalized clashes per ligand heavy atom)
+            if all(c.get("klifs_85_pocket_mode") for c in complexes):
+                p_exp_raw, p_af_raw = [], []
+                p_exp_norm, p_af_norm = [], []
+                for c in complexes:
+                    pm = c["klifs_85_pocket_mode"]
+                    p_bs = pm.get("cross_pdb_experimental_baselines", [])
+                    p_exp_raw.append(float(np.mean([b["clash_075_pairs"] for b in p_bs])) if p_bs else 0.0)
+                    p_af_raw.append(float(pm["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"]))
+                    p_exp_norm.append(float(np.mean([b["clash_075_pairs_per_heavy_atom"] for b in p_bs])) if p_bs else 0.0)
+                    p_af_norm.append(float(pm["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs_per_heavy_atom"]))
+
+                p_conc_raw = exact_permutation_spearman(p_exp_raw, p_af_raw)
+                p_conc_raw["drugs_order"] = drugs
+                p_conc_raw["exp_cross_pdb_mean_clash_075"] = [round(v, 2) for v in p_exp_raw]
+                p_conc_raw["afdb_clash_075"] = [round(v, 2) for v in p_af_raw]
+                p_conc_raw["alignment_mode"] = "klifs_85_pocket_exact_raw_clashes"
+                route_a_concordance[f"{target_name}_klifs_85_pocket_raw"] = p_conc_raw
+
+                p_conc_norm = exact_permutation_spearman(p_exp_norm, p_af_norm)
+                p_conc_norm["drugs_order"] = drugs
+                p_conc_norm["exp_cross_pdb_mean_per_heavy_atom"] = [round(v, 4) for v in p_exp_norm]
+                p_conc_norm["afdb_per_heavy_atom"] = [round(v, 4) for v in p_af_norm]
+                p_conc_norm["alignment_mode"] = "klifs_85_pocket_exact_normalized_per_heavy_atom"
+                route_a_concordance[f"{target_name}_klifs_85_pocket_normalized"] = p_conc_norm
+
+        # Type I vs Type II stratification summary (whole-domain exact)
+        t1_c = [c for c in complexes if c["inhibitor_type"] == "Type I"]
+        t2_c = [c for c in complexes if c["inhibitor_type"] == "Type II"]
+        t1 = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in t1_c]
+        t2 = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in t2_c]
+        t1_n = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs_per_heavy_atom"] for c in t1_c]
+        t2_n = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs_per_heavy_atom"] for c in t2_c]
         route_a_concordance[f"{target_name}_type_stratification"] = {
             "type_I_n": len(t1),
             "type_I_clashes_075": t1,
             "type_I_mean_clash_075": round(float(np.mean(t1)), 2) if t1 else None,
+            "type_I_mean_per_heavy_atom": round(float(np.mean(t1_n)), 4) if t1_n else None,
             "type_II_n": len(t2),
             "type_II_clashes_075": t2,
             "type_II_mean_clash_075": round(float(np.mean(t2)), 2) if t2 else None,
+            "type_II_mean_per_heavy_atom": round(float(np.mean(t2_n)), 4) if t2_n else None,
+            "type_II_to_I_raw_ratio": round(float(np.mean(t2) / np.mean(t1)), 2) if t1 and t2 and np.mean(t1) > 0 else None,
+            "type_II_to_I_normalized_ratio": round(float(np.mean(t2_n) / np.mean(t1_n)), 2) if t1_n and t2_n and np.mean(t1_n) > 0 else None,
         }
+        if all(c.get("klifs_85_pocket_mode") for c in complexes):
+            pt1 = [c["klifs_85_pocket_mode"]["afdb_transplant_clash_all_heavy"]["s_0.75"] for c in t1_c]
+            pt2 = [c["klifs_85_pocket_mode"]["afdb_transplant_clash_all_heavy"]["s_0.75"] for c in t2_c]
+            dfg_groups: dict[str, list[dict[str, Any]]] = {}
+            for c in complexes:
+                st = c.get("klifs_dfg_annotation") or "unknown"
+                dfg_groups.setdefault(st, []).append(c["klifs_85_pocket_mode"]["afdb_transplant_clash_all_heavy"]["s_0.75"])
+            route_a_concordance[f"{target_name}_klifs_85_pocket_stratification"] = {
+                "type_I_mean_clash_075": round(float(np.mean([x["clash_pairs"] for x in pt1])), 2) if pt1 else None,
+                "type_I_mean_per_heavy_atom": round(float(np.mean([x["clash_pairs_per_heavy_atom"] for x in pt1])), 4) if pt1 else None,
+                "type_II_mean_clash_075": round(float(np.mean([x["clash_pairs"] for x in pt2])), 2) if pt2 else None,
+                "type_II_mean_per_heavy_atom": round(float(np.mean([x["clash_pairs_per_heavy_atom"] for x in pt2])), 4) if pt2 else None,
+                "type_II_to_I_raw_ratio": round(float(np.mean([x["clash_pairs"] for x in pt2]) / np.mean([x["clash_pairs"] for x in pt1])), 2) if pt1 and pt2 and np.mean([x["clash_pairs"] for x in pt1]) > 0 else None,
+                "type_II_to_I_normalized_ratio": round(float(np.mean([x["clash_pairs_per_heavy_atom"] for x in pt2]) / np.mean([x["clash_pairs_per_heavy_atom"] for x in pt1])), 2) if pt1 and pt2 and np.mean([x["clash_pairs_per_heavy_atom"] for x in pt1]) > 0 else None,
+                "by_actual_klifs_dfg": {
+                    k: {
+                        "n": len(v),
+                        "mean_clash_pairs": round(float(np.mean([x["clash_pairs"] for x in v])), 2),
+                        "mean_per_heavy_atom": round(float(np.mean([x["clash_pairs_per_heavy_atom"] for x in v])), 4),
+                        "mean_pct_ligand_atoms": round(float(np.mean([x["clashing_ligand_atoms_pct"] for x in v])), 2),
+                        "mean_vdw_overlap_sum_A": round(float(np.mean([x["sum_vdw_overlap_A"] for x in v])), 3),
+                    }
+                    for k, v in sorted(dfg_groups.items())
+                },
+            }
 
         for c in complexes:
             drug_u = c["drug"].upper()
@@ -162,11 +221,18 @@ def evaluate_triage_concordance(
                     "drug": c["drug"],
                     "target": target_name,
                     "inhibitor_type": c["inhibitor_type"],
+                    "klifs_dfg_annotation": c.get("klifs_dfg_annotation"),
+                    "klifs_ac_helix_annotation": c.get("klifs_ac_helix_annotation"),
                     "pdb_id": c["pdb_id"],
                     "afdb_vs_pdb_ca_rmsd_A": c["afdb_vs_pdb_ca_rmsd_A"],
                     "dfg_state_mismatch_vs_afdb": c["dfg_state_mismatch_vs_afdb"],
                     "afdb_clash_075_pairs": c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"],
+                    "afdb_clash_075_per_heavy_atom": c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs_per_heavy_atom"],
                     "afdb_clash_075_atoms": c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clashing_ligand_atoms"],
+                    "afdb_pocket_clash_075_pairs": (
+                        c["klifs_85_pocket_mode"]["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"]
+                        if c.get("klifs_85_pocket_mode") else None
+                    ),
                     "native_clash_075_pairs": c["native_pdb_clash_075"]["clash_pairs"],
                     "faers_qt_a": pv_qt.get("a"),
                     "faers_qt_ror": pv_qt.get("ror"),

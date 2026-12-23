@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T16:25:53.964251+00:00",
+  "generated_utc": "2026-12-23T07:34:39.200875+00:00",
   "afdb_release": "v6",
   "drug_target_eligibility_note": "Asciminib (STAMP myristoyl-pocket allosteric inhibitor; PDB 8SSN/5MO4) is explicitly excluded from Route A KLIFS ATP-pocket ligand transplantation.",
   "route_a_kinases": {
@@ -46,8 +46,12 @@
           "aligned_domain_ca_residues": 259,
           "afdb_vs_pdb_ca_rmsd_A": 4.98,
           "afdb_vs_pdb_backbone_rmsd_A": 4.962,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 532,
+          "klifs_species": "Mouse",
+          "klifs_structure_id": 5703,
+          "klifs_resolution_A": 2.1,
+          "klifs_dfg_annotation": "out",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -58,51 +62,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 11.76,
             "geometric_dfg_state": "DFG-out_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": true,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
-            "min_distance_A": 2.883,
-            "max_penetration_A": 0.0
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
+            "min_distance_A": 2.668,
+            "ligand_max_radius_from_centroid_A": 11.321
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
-              "clash_pairs": 39,
-              "clashing_ligand_atoms": 16,
+              "clash_pairs": 45,
+              "clashing_ligand_atoms": 18,
+              "clash_pairs_per_heavy_atom": 1.2162,
+              "clashing_ligand_atoms_pct": 48.65,
+              "sum_vdw_overlap_A": 73.71,
+              "max_penetration_A": 2.614,
               "min_distance_A": 0.786,
-              "max_penetration_A": 2.614
+              "ligand_max_radius_from_centroid_A": 11.321
             },
             "s_0.75": {
-              "clash_pairs": 45,
-              "clashing_ligand_atoms": 16,
+              "clash_pairs": 54,
+              "clashing_ligand_atoms": 18,
+              "clash_pairs_per_heavy_atom": 1.4595,
+              "clashing_ligand_atoms_pct": 48.65,
+              "sum_vdw_overlap_A": 81.776,
+              "max_penetration_A": 2.614,
               "min_distance_A": 0.786,
-              "max_penetration_A": 2.614
+              "ligand_max_radius_from_centroid_A": 11.321
             },
             "s_0.80": {
-              "clash_pairs": 48,
-              "clashing_ligand_atoms": 16,
+              "clash_pairs": 61,
+              "clashing_ligand_atoms": 18,
+              "clash_pairs_per_heavy_atom": 1.6486,
+              "clashing_ligand_atoms_pct": 48.65,
+              "sum_vdw_overlap_A": 87.191,
+              "max_penetration_A": 2.614,
               "min_distance_A": 0.786,
-              "max_penetration_A": 2.614
+              "ligand_max_radius_from_centroid_A": 11.321
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
-              "clash_pairs": 6,
+              "clash_pairs": 10,
               "clashing_ligand_atoms": 4,
-              "min_distance_A": 1.006,
-              "max_penetration_A": 2.394
+              "clash_pairs_per_heavy_atom": 0.2703,
+              "clashing_ligand_atoms_pct": 10.81,
+              "sum_vdw_overlap_A": 14.948,
+              "max_penetration_A": 2.43,
+              "min_distance_A": 0.82,
+              "ligand_max_radius_from_centroid_A": 11.321
             },
             "s_0.75": {
-              "clash_pairs": 7,
-              "clashing_ligand_atoms": 4,
-              "min_distance_A": 1.006,
-              "max_penetration_A": 2.394
+              "clash_pairs": 13,
+              "clashing_ligand_atoms": 5,
+              "clash_pairs_per_heavy_atom": 0.3514,
+              "clashing_ligand_atoms_pct": 13.51,
+              "sum_vdw_overlap_A": 17.622,
+              "max_penetration_A": 2.43,
+              "min_distance_A": 0.82,
+              "ligand_max_radius_from_centroid_A": 11.321
             },
             "s_0.80": {
-              "clash_pairs": 9,
-              "clashing_ligand_atoms": 5,
-              "min_distance_A": 1.006,
-              "max_penetration_A": 2.394
+              "clash_pairs": 18,
+              "clashing_ligand_atoms": 6,
+              "clash_pairs_per_heavy_atom": 0.4865,
+              "clashing_ligand_atoms_pct": 16.22,
+              "sum_vdw_overlap_A": 21.493,
+              "max_penetration_A": 2.43,
+              "min_distance_A": 0.82,
+              "ligand_max_radius_from_centroid_A": 11.321
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -111,7 +144,7 @@
               "target_drug": "Dasatinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 5.163,
-              "clash_075_pairs": 48,
+              "clash_075_pairs": 58,
               "clash_075_ligand_atoms": 18
             },
             {
@@ -119,8 +152,8 @@
               "target_drug": "Nilotinib",
               "target_inhibitor_type": "Type II",
               "ca_rmsd_A": 0.43,
-              "clash_075_pairs": 3,
-              "clash_075_ligand_atoms": 3
+              "clash_075_pairs": 6,
+              "clash_075_ligand_atoms": 4
             },
             {
               "target_pdb": "3OXZ",
@@ -135,7 +168,7 @@
               "target_drug": "Bosutinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 5.208,
-              "clash_075_pairs": 65,
+              "clash_075_pairs": 79,
               "clash_075_ligand_atoms": 22
             },
             {
@@ -143,10 +176,126 @@
               "target_drug": "Axitinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 5.029,
-              "clash_075_pairs": 53,
-              "clash_075_ligand_atoms": 21
+              "clash_075_pairs": 68,
+              "clash_075_ligand_atoms": 22
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 2.65,
+            "afdb_vs_pdb_backbone_rmsd_A": 2.698,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 43,
+                "clashing_ligand_atoms": 14,
+                "clash_pairs_per_heavy_atom": 1.1622,
+                "clashing_ligand_atoms_pct": 37.84,
+                "sum_vdw_overlap_A": 73.999,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              },
+              "s_0.75": {
+                "clash_pairs": 51,
+                "clashing_ligand_atoms": 16,
+                "clash_pairs_per_heavy_atom": 1.3784,
+                "clashing_ligand_atoms_pct": 43.24,
+                "sum_vdw_overlap_A": 81.246,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              },
+              "s_0.80": {
+                "clash_pairs": 63,
+                "clashing_ligand_atoms": 18,
+                "clash_pairs_per_heavy_atom": 1.7027,
+                "clashing_ligand_atoms_pct": 48.65,
+                "sum_vdw_overlap_A": 90.143,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 12,
+                "clashing_ligand_atoms": 5,
+                "clash_pairs_per_heavy_atom": 0.3243,
+                "clashing_ligand_atoms_pct": 13.51,
+                "sum_vdw_overlap_A": 19.384,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              },
+              "s_0.75": {
+                "clash_pairs": 15,
+                "clashing_ligand_atoms": 6,
+                "clash_pairs_per_heavy_atom": 0.4054,
+                "clashing_ligand_atoms_pct": 16.22,
+                "sum_vdw_overlap_A": 22.115,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              },
+              "s_0.80": {
+                "clash_pairs": 17,
+                "clashing_ligand_atoms": 6,
+                "clash_pairs_per_heavy_atom": 0.4595,
+                "clashing_ligand_atoms_pct": 16.22,
+                "sum_vdw_overlap_A": 23.442,
+                "max_penetration_A": 2.7,
+                "min_distance_A": 0.667,
+                "ligand_max_radius_from_centroid_A": 11.321
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "2GQG",
+                "target_drug": "Dasatinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.373,
+                "clash_075_pairs": 60,
+                "clash_075_pairs_per_heavy_atom": 1.6216,
+                "clash_075_ligand_atoms": 16
+              },
+              {
+                "target_pdb": "3CS9",
+                "target_drug": "Nilotinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.252,
+                "clash_075_pairs": 6,
+                "clash_075_pairs_per_heavy_atom": 0.1622,
+                "clash_075_ligand_atoms": 4
+              },
+              {
+                "target_pdb": "3OXZ",
+                "target_drug": "Ponatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.484,
+                "clash_075_pairs": 4,
+                "clash_075_pairs_per_heavy_atom": 0.1081,
+                "clash_075_ligand_atoms": 3
+              },
+              {
+                "target_pdb": "3UE4",
+                "target_drug": "Bosutinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.899,
+                "clash_075_pairs": 81,
+                "clash_075_pairs_per_heavy_atom": 2.1892,
+                "clash_075_ligand_atoms": 20
+              },
+              {
+                "target_pdb": "4WA9",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.242,
+                "clash_075_pairs": 73,
+                "clash_075_pairs_per_heavy_atom": 1.973,
+                "clash_075_ligand_atoms": 19
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -160,8 +309,12 @@
           "aligned_domain_ca_residues": 261,
           "afdb_vs_pdb_ca_rmsd_A": 1.647,
           "afdb_vs_pdb_backbone_rmsd_A": 1.65,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 392,
+          "klifs_species": "Human",
+          "klifs_structure_id": 1060,
+          "klifs_resolution_A": 2.4,
+          "klifs_dfg_annotation": "in",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -172,51 +325,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 11.15,
             "geometric_dfg_state": "DFG-in_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": false,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.837,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 10.114
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.608,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.114
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.608,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.114
             },
             "s_0.80": {
               "clash_pairs": 1,
               "clashing_ligand_atoms": 1,
+              "clash_pairs_per_heavy_atom": 0.0303,
+              "clashing_ligand_atoms_pct": 3.03,
+              "sum_vdw_overlap_A": 0.792,
+              "max_penetration_A": 0.792,
               "min_distance_A": 2.608,
-              "max_penetration_A": 0.792
+              "ligand_max_radius_from_centroid_A": 10.114
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.9,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.114
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.9,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.114
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.9,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.114
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -261,6 +443,122 @@
               "clash_075_ligand_atoms": 5
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 1.713,
+            "afdb_vs_pdb_backbone_rmsd_A": 1.687,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.505,
+                "ligand_max_radius_from_centroid_A": 10.114
+              },
+              "s_0.75": {
+                "clash_pairs": 1,
+                "clashing_ligand_atoms": 1,
+                "clash_pairs_per_heavy_atom": 0.0303,
+                "clashing_ligand_atoms_pct": 3.03,
+                "sum_vdw_overlap_A": 0.895,
+                "max_penetration_A": 0.895,
+                "min_distance_A": 2.505,
+                "ligand_max_radius_from_centroid_A": 10.114
+              },
+              "s_0.80": {
+                "clash_pairs": 3,
+                "clashing_ligand_atoms": 2,
+                "clash_pairs_per_heavy_atom": 0.0909,
+                "clashing_ligand_atoms_pct": 6.06,
+                "sum_vdw_overlap_A": 2.465,
+                "max_penetration_A": 0.895,
+                "min_distance_A": 2.505,
+                "ligand_max_radius_from_centroid_A": 10.114
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.588,
+                "ligand_max_radius_from_centroid_A": 10.114
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.588,
+                "ligand_max_radius_from_centroid_A": 10.114
+              },
+              "s_0.80": {
+                "clash_pairs": 1,
+                "clashing_ligand_atoms": 1,
+                "clash_pairs_per_heavy_atom": 0.0303,
+                "clashing_ligand_atoms_pct": 3.03,
+                "sum_vdw_overlap_A": 0.812,
+                "max_penetration_A": 0.812,
+                "min_distance_A": 2.588,
+                "ligand_max_radius_from_centroid_A": 10.114
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "1IEP",
+                "target_drug": "Imatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.373,
+                "clash_075_pairs": 1,
+                "clash_075_pairs_per_heavy_atom": 0.0303,
+                "clash_075_ligand_atoms": 1
+              },
+              {
+                "target_pdb": "3CS9",
+                "target_drug": "Nilotinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.337,
+                "clash_075_pairs": 1,
+                "clash_075_pairs_per_heavy_atom": 0.0303,
+                "clash_075_ligand_atoms": 1
+              },
+              {
+                "target_pdb": "3OXZ",
+                "target_drug": "Ponatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.307,
+                "clash_075_pairs": 3,
+                "clash_075_pairs_per_heavy_atom": 0.0909,
+                "clash_075_ligand_atoms": 1
+              },
+              {
+                "target_pdb": "3UE4",
+                "target_drug": "Bosutinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.617,
+                "clash_075_pairs": 1,
+                "clash_075_pairs_per_heavy_atom": 0.0303,
+                "clash_075_ligand_atoms": 1
+              },
+              {
+                "target_pdb": "4WA9",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.481,
+                "clash_075_pairs": 5,
+                "clash_075_pairs_per_heavy_atom": 0.1515,
+                "clash_075_ligand_atoms": 3
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -274,8 +572,12 @@
           "aligned_domain_ca_residues": 257,
           "afdb_vs_pdb_ca_rmsd_A": 5.023,
           "afdb_vs_pdb_backbone_rmsd_A": 4.993,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 392,
+          "klifs_species": "Human",
+          "klifs_structure_id": 1080,
+          "klifs_resolution_A": 0,
+          "klifs_dfg_annotation": "out",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -286,51 +588,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 11.86,
             "geometric_dfg_state": "DFG-out_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": true,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.915,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 10.172
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
-              "clash_pairs": 35,
+              "clash_pairs": 37,
               "clashing_ligand_atoms": 14,
+              "clash_pairs_per_heavy_atom": 0.9487,
+              "clashing_ligand_atoms_pct": 35.9,
+              "sum_vdw_overlap_A": 61.555,
+              "max_penetration_A": 2.717,
               "min_distance_A": 0.683,
-              "max_penetration_A": 2.717
+              "ligand_max_radius_from_centroid_A": 10.172
             },
             "s_0.75": {
-              "clash_pairs": 43,
+              "clash_pairs": 45,
               "clashing_ligand_atoms": 15,
+              "clash_pairs_per_heavy_atom": 1.1538,
+              "clashing_ligand_atoms_pct": 38.46,
+              "sum_vdw_overlap_A": 68.841,
+              "max_penetration_A": 2.717,
               "min_distance_A": 0.683,
-              "max_penetration_A": 2.717
+              "ligand_max_radius_from_centroid_A": 10.172
             },
             "s_0.80": {
-              "clash_pairs": 51,
-              "clashing_ligand_atoms": 18,
+              "clash_pairs": 54,
+              "clashing_ligand_atoms": 19,
+              "clash_pairs_per_heavy_atom": 1.3846,
+              "clashing_ligand_atoms_pct": 48.72,
+              "sum_vdw_overlap_A": 75.571,
+              "max_penetration_A": 2.717,
               "min_distance_A": 0.683,
-              "max_penetration_A": 2.717
+              "ligand_max_radius_from_centroid_A": 10.172
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
-              "clash_pairs": 1,
-              "clashing_ligand_atoms": 1,
-              "min_distance_A": 2.182,
-              "max_penetration_A": 1.218
+              "clash_pairs": 3,
+              "clashing_ligand_atoms": 2,
+              "clash_pairs_per_heavy_atom": 0.0769,
+              "clashing_ligand_atoms_pct": 5.13,
+              "sum_vdw_overlap_A": 3.195,
+              "max_penetration_A": 1.218,
+              "min_distance_A": 2.137,
+              "ligand_max_radius_from_centroid_A": 10.172
             },
             "s_0.75": {
-              "clash_pairs": 3,
-              "clashing_ligand_atoms": 3,
-              "min_distance_A": 2.182,
-              "max_penetration_A": 1.218
+              "clash_pairs": 5,
+              "clashing_ligand_atoms": 4,
+              "clash_pairs_per_heavy_atom": 0.1282,
+              "clashing_ligand_atoms_pct": 10.26,
+              "sum_vdw_overlap_A": 5.021,
+              "max_penetration_A": 1.218,
+              "min_distance_A": 2.137,
+              "ligand_max_radius_from_centroid_A": 10.172
             },
             "s_0.80": {
-              "clash_pairs": 6,
-              "clashing_ligand_atoms": 5,
-              "min_distance_A": 2.182,
-              "max_penetration_A": 1.218
+              "clash_pairs": 9,
+              "clashing_ligand_atoms": 7,
+              "clash_pairs_per_heavy_atom": 0.2308,
+              "clashing_ligand_atoms_pct": 17.95,
+              "sum_vdw_overlap_A": 7.913,
+              "max_penetration_A": 1.218,
+              "min_distance_A": 2.137,
+              "ligand_max_radius_from_centroid_A": 10.172
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -371,10 +702,126 @@
               "target_drug": "Axitinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 5.071,
-              "clash_075_pairs": 43,
-              "clash_075_ligand_atoms": 20
+              "clash_075_pairs": 44,
+              "clash_075_ligand_atoms": 21
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 2.639,
+            "afdb_vs_pdb_backbone_rmsd_A": 2.688,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 39,
+                "clashing_ligand_atoms": 14,
+                "clash_pairs_per_heavy_atom": 1.0,
+                "clashing_ligand_atoms_pct": 35.9,
+                "sum_vdw_overlap_A": 66.688,
+                "max_penetration_A": 2.847,
+                "min_distance_A": 0.553,
+                "ligand_max_radius_from_centroid_A": 10.172
+              },
+              "s_0.75": {
+                "clash_pairs": 49,
+                "clashing_ligand_atoms": 14,
+                "clash_pairs_per_heavy_atom": 1.2564,
+                "clashing_ligand_atoms_pct": 35.9,
+                "sum_vdw_overlap_A": 75.902,
+                "max_penetration_A": 2.847,
+                "min_distance_A": 0.553,
+                "ligand_max_radius_from_centroid_A": 10.172
+              },
+              "s_0.80": {
+                "clash_pairs": 55,
+                "clashing_ligand_atoms": 14,
+                "clash_pairs_per_heavy_atom": 1.4103,
+                "clashing_ligand_atoms_pct": 35.9,
+                "sum_vdw_overlap_A": 80.396,
+                "max_penetration_A": 2.847,
+                "min_distance_A": 0.553,
+                "ligand_max_radius_from_centroid_A": 10.172
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 6,
+                "clashing_ligand_atoms": 5,
+                "clash_pairs_per_heavy_atom": 0.1538,
+                "clashing_ligand_atoms_pct": 12.82,
+                "sum_vdw_overlap_A": 6.796,
+                "max_penetration_A": 1.372,
+                "min_distance_A": 2.006,
+                "ligand_max_radius_from_centroid_A": 10.172
+              },
+              "s_0.75": {
+                "clash_pairs": 10,
+                "clashing_ligand_atoms": 7,
+                "clash_pairs_per_heavy_atom": 0.2564,
+                "clashing_ligand_atoms_pct": 17.95,
+                "sum_vdw_overlap_A": 10.444,
+                "max_penetration_A": 1.372,
+                "min_distance_A": 2.006,
+                "ligand_max_radius_from_centroid_A": 10.172
+              },
+              "s_0.80": {
+                "clash_pairs": 14,
+                "clashing_ligand_atoms": 8,
+                "clash_pairs_per_heavy_atom": 0.359,
+                "clashing_ligand_atoms_pct": 20.51,
+                "sum_vdw_overlap_A": 13.474,
+                "max_penetration_A": 1.372,
+                "min_distance_A": 2.006,
+                "ligand_max_radius_from_centroid_A": 10.172
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "1IEP",
+                "target_drug": "Imatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.252,
+                "clash_075_pairs": 0,
+                "clash_075_pairs_per_heavy_atom": 0.0,
+                "clash_075_ligand_atoms": 0
+              },
+              {
+                "target_pdb": "2GQG",
+                "target_drug": "Dasatinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.337,
+                "clash_075_pairs": 59,
+                "clash_075_pairs_per_heavy_atom": 1.5128,
+                "clash_075_ligand_atoms": 17
+              },
+              {
+                "target_pdb": "3OXZ",
+                "target_drug": "Ponatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.476,
+                "clash_075_pairs": 5,
+                "clash_075_pairs_per_heavy_atom": 0.1282,
+                "clash_075_ligand_atoms": 3
+              },
+              {
+                "target_pdb": "3UE4",
+                "target_drug": "Bosutinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.879,
+                "clash_075_pairs": 55,
+                "clash_075_pairs_per_heavy_atom": 1.4103,
+                "clash_075_ligand_atoms": 18
+              },
+              {
+                "target_pdb": "4WA9",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.245,
+                "clash_075_pairs": 45,
+                "clash_075_pairs_per_heavy_atom": 1.1538,
+                "clash_075_ligand_atoms": 15
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -388,8 +835,12 @@
           "aligned_domain_ca_residues": 245,
           "afdb_vs_pdb_ca_rmsd_A": 2.512,
           "afdb_vs_pdb_backbone_rmsd_A": 2.526,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 532,
+          "klifs_species": "Mouse",
+          "klifs_structure_id": 5721,
+          "klifs_resolution_A": 2.2,
+          "klifs_dfg_annotation": "out",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -400,51 +851,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 11.29,
             "geometric_dfg_state": "DFG-out_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": true,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.669,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 10.844
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
-              "clash_pairs": 54,
+              "clash_pairs": 61,
               "clashing_ligand_atoms": 19,
+              "clash_pairs_per_heavy_atom": 1.5641,
+              "clashing_ligand_atoms_pct": 48.72,
+              "sum_vdw_overlap_A": 104.409,
+              "max_penetration_A": 3.18,
               "min_distance_A": 0.22,
-              "max_penetration_A": 3.18
+              "ligand_max_radius_from_centroid_A": 10.844
             },
             "s_0.75": {
-              "clash_pairs": 58,
+              "clash_pairs": 66,
               "clashing_ligand_atoms": 19,
+              "clash_pairs_per_heavy_atom": 1.6923,
+              "clashing_ligand_atoms_pct": 48.72,
+              "sum_vdw_overlap_A": 108.877,
+              "max_penetration_A": 3.18,
               "min_distance_A": 0.22,
-              "max_penetration_A": 3.18
+              "ligand_max_radius_from_centroid_A": 10.844
             },
             "s_0.80": {
-              "clash_pairs": 68,
-              "clashing_ligand_atoms": 19,
+              "clash_pairs": 81,
+              "clashing_ligand_atoms": 20,
+              "clash_pairs_per_heavy_atom": 2.0769,
+              "clashing_ligand_atoms_pct": 51.28,
+              "sum_vdw_overlap_A": 119.891,
+              "max_penetration_A": 3.18,
               "min_distance_A": 0.22,
-              "max_penetration_A": 3.18
+              "ligand_max_radius_from_centroid_A": 10.844
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
-              "clash_pairs": 9,
+              "clash_pairs": 16,
               "clashing_ligand_atoms": 8,
+              "clash_pairs_per_heavy_atom": 0.4103,
+              "clashing_ligand_atoms_pct": 20.51,
+              "sum_vdw_overlap_A": 24.583,
+              "max_penetration_A": 2.678,
               "min_distance_A": 0.722,
-              "max_penetration_A": 2.678
+              "ligand_max_radius_from_centroid_A": 10.844
             },
             "s_0.75": {
-              "clash_pairs": 10,
+              "clash_pairs": 18,
               "clashing_ligand_atoms": 9,
+              "clash_pairs_per_heavy_atom": 0.4615,
+              "clashing_ligand_atoms_pct": 23.08,
+              "sum_vdw_overlap_A": 26.294,
+              "max_penetration_A": 2.678,
               "min_distance_A": 0.722,
-              "max_penetration_A": 2.678
+              "ligand_max_radius_from_centroid_A": 10.844
             },
             "s_0.80": {
-              "clash_pairs": 15,
-              "clashing_ligand_atoms": 10,
+              "clash_pairs": 28,
+              "clashing_ligand_atoms": 11,
+              "clash_pairs_per_heavy_atom": 0.7179,
+              "clashing_ligand_atoms_pct": 28.21,
+              "sum_vdw_overlap_A": 33.558,
+              "max_penetration_A": 2.678,
               "min_distance_A": 0.722,
-              "max_penetration_A": 2.678
+              "ligand_max_radius_from_centroid_A": 10.844
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -461,7 +941,7 @@
               "target_drug": "Dasatinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 2.374,
-              "clash_075_pairs": 59,
+              "clash_075_pairs": 68,
               "clash_075_ligand_atoms": 18
             },
             {
@@ -469,7 +949,7 @@
               "target_drug": "Nilotinib",
               "target_inhibitor_type": "Type II",
               "ca_rmsd_A": 0.521,
-              "clash_075_pairs": 5,
+              "clash_075_pairs": 6,
               "clash_075_ligand_atoms": 4
             },
             {
@@ -477,7 +957,7 @@
               "target_drug": "Bosutinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 2.452,
-              "clash_075_pairs": 72,
+              "clash_075_pairs": 79,
               "clash_075_ligand_atoms": 19
             },
             {
@@ -485,10 +965,126 @@
               "target_drug": "Axitinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 2.197,
-              "clash_075_pairs": 69,
-              "clash_075_ligand_atoms": 20
+              "clash_075_pairs": 77,
+              "clash_075_ligand_atoms": 21
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 2.569,
+            "afdb_vs_pdb_backbone_rmsd_A": 2.623,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 52,
+                "clashing_ligand_atoms": 15,
+                "clash_pairs_per_heavy_atom": 1.3333,
+                "clashing_ligand_atoms_pct": 38.46,
+                "sum_vdw_overlap_A": 91.007,
+                "max_penetration_A": 2.967,
+                "min_distance_A": 0.274,
+                "ligand_max_radius_from_centroid_A": 10.844
+              },
+              "s_0.75": {
+                "clash_pairs": 62,
+                "clashing_ligand_atoms": 18,
+                "clash_pairs_per_heavy_atom": 1.5897,
+                "clashing_ligand_atoms_pct": 46.15,
+                "sum_vdw_overlap_A": 100.075,
+                "max_penetration_A": 2.967,
+                "min_distance_A": 0.274,
+                "ligand_max_radius_from_centroid_A": 10.844
+              },
+              "s_0.80": {
+                "clash_pairs": 72,
+                "clashing_ligand_atoms": 21,
+                "clash_pairs_per_heavy_atom": 1.8462,
+                "clashing_ligand_atoms_pct": 53.85,
+                "sum_vdw_overlap_A": 107.671,
+                "max_penetration_A": 2.967,
+                "min_distance_A": 0.274,
+                "ligand_max_radius_from_centroid_A": 10.844
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 11,
+                "clashing_ligand_atoms": 4,
+                "clash_pairs_per_heavy_atom": 0.2821,
+                "clashing_ligand_atoms_pct": 10.26,
+                "sum_vdw_overlap_A": 18.562,
+                "max_penetration_A": 2.748,
+                "min_distance_A": 0.502,
+                "ligand_max_radius_from_centroid_A": 10.844
+              },
+              "s_0.75": {
+                "clash_pairs": 14,
+                "clashing_ligand_atoms": 6,
+                "clash_pairs_per_heavy_atom": 0.359,
+                "clashing_ligand_atoms_pct": 15.38,
+                "sum_vdw_overlap_A": 21.197,
+                "max_penetration_A": 2.748,
+                "min_distance_A": 0.502,
+                "ligand_max_radius_from_centroid_A": 10.844
+              },
+              "s_0.80": {
+                "clash_pairs": 17,
+                "clashing_ligand_atoms": 8,
+                "clash_pairs_per_heavy_atom": 0.4359,
+                "clashing_ligand_atoms_pct": 20.51,
+                "sum_vdw_overlap_A": 23.515,
+                "max_penetration_A": 2.748,
+                "min_distance_A": 0.502,
+                "ligand_max_radius_from_centroid_A": 10.844
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "1IEP",
+                "target_drug": "Imatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.484,
+                "clash_075_pairs": 0,
+                "clash_075_pairs_per_heavy_atom": 0.0,
+                "clash_075_ligand_atoms": 0
+              },
+              {
+                "target_pdb": "2GQG",
+                "target_drug": "Dasatinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.307,
+                "clash_075_pairs": 71,
+                "clash_075_pairs_per_heavy_atom": 1.8205,
+                "clash_075_ligand_atoms": 18
+              },
+              {
+                "target_pdb": "3CS9",
+                "target_drug": "Nilotinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 0.476,
+                "clash_075_pairs": 4,
+                "clash_075_pairs_per_heavy_atom": 0.1026,
+                "clash_075_ligand_atoms": 2
+              },
+              {
+                "target_pdb": "3UE4",
+                "target_drug": "Bosutinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.873,
+                "clash_075_pairs": 83,
+                "clash_075_pairs_per_heavy_atom": 2.1282,
+                "clash_075_ligand_atoms": 21
+              },
+              {
+                "target_pdb": "4WA9",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 2.251,
+                "clash_075_pairs": 70,
+                "clash_075_pairs_per_heavy_atom": 1.7949,
+                "clash_075_ligand_atoms": 21
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -502,8 +1098,12 @@
           "aligned_domain_ca_residues": 261,
           "afdb_vs_pdb_ca_rmsd_A": 1.421,
           "afdb_vs_pdb_backbone_rmsd_A": 1.412,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 392,
+          "klifs_species": "Human",
+          "klifs_structure_id": 1057,
+          "klifs_resolution_A": 2.42,
+          "klifs_dfg_annotation": "out-like",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -514,51 +1114,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 12.8,
             "geometric_dfg_state": "DFG-in_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": true,
           "dfg_state_mismatch_vs_afdb": false,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.862,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 10.903
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
-              "clash_pairs": 0,
-              "clashing_ligand_atoms": 0,
-              "min_distance_A": 2.625,
-              "max_penetration_A": 0.0
-            },
-            "s_0.75": {
-              "clash_pairs": 0,
-              "clashing_ligand_atoms": 0,
-              "min_distance_A": 2.625,
-              "max_penetration_A": 0.0
-            },
-            "s_0.80": {
               "clash_pairs": 1,
               "clashing_ligand_atoms": 1,
-              "min_distance_A": 2.625,
-              "max_penetration_A": 0.763
+              "clash_pairs_per_heavy_atom": 0.0278,
+              "clashing_ligand_atoms_pct": 2.78,
+              "sum_vdw_overlap_A": 1.079,
+              "max_penetration_A": 1.079,
+              "min_distance_A": 2.371,
+              "ligand_max_radius_from_centroid_A": 10.903
+            },
+            "s_0.75": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "clash_pairs_per_heavy_atom": 0.0278,
+              "clashing_ligand_atoms_pct": 2.78,
+              "sum_vdw_overlap_A": 1.079,
+              "max_penetration_A": 1.079,
+              "min_distance_A": 2.371,
+              "ligand_max_radius_from_centroid_A": 10.903
+            },
+            "s_0.80": {
+              "clash_pairs": 2,
+              "clashing_ligand_atoms": 2,
+              "clash_pairs_per_heavy_atom": 0.0556,
+              "clashing_ligand_atoms_pct": 5.56,
+              "sum_vdw_overlap_A": 1.843,
+              "max_penetration_A": 1.079,
+              "min_distance_A": 2.371,
+              "ligand_max_radius_from_centroid_A": 10.903
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.625,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.903
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.625,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.903
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.625,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 10.903
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -591,18 +1220,134 @@
               "target_drug": "Ponatinib",
               "target_inhibitor_type": "Type II",
               "ca_rmsd_A": 2.452,
-              "clash_075_pairs": 15,
-              "clash_075_ligand_atoms": 7
+              "clash_075_pairs": 16,
+              "clash_075_ligand_atoms": 8
             },
             {
               "target_pdb": "4WA9",
               "target_drug": "Axitinib",
               "target_inhibitor_type": "Type I",
               "ca_rmsd_A": 1.296,
-              "clash_075_pairs": 6,
+              "clash_075_pairs": 7,
               "clash_075_ligand_atoms": 4
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 1.354,
+            "afdb_vs_pdb_backbone_rmsd_A": 1.342,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 1,
+                "clashing_ligand_atoms": 1,
+                "clash_pairs_per_heavy_atom": 0.0278,
+                "clashing_ligand_atoms_pct": 2.78,
+                "sum_vdw_overlap_A": 1.082,
+                "max_penetration_A": 1.082,
+                "min_distance_A": 2.368,
+                "ligand_max_radius_from_centroid_A": 10.903
+              },
+              "s_0.75": {
+                "clash_pairs": 1,
+                "clashing_ligand_atoms": 1,
+                "clash_pairs_per_heavy_atom": 0.0278,
+                "clashing_ligand_atoms_pct": 2.78,
+                "sum_vdw_overlap_A": 1.082,
+                "max_penetration_A": 1.082,
+                "min_distance_A": 2.368,
+                "ligand_max_radius_from_centroid_A": 10.903
+              },
+              "s_0.80": {
+                "clash_pairs": 4,
+                "clashing_ligand_atoms": 2,
+                "clash_pairs_per_heavy_atom": 0.1111,
+                "clashing_ligand_atoms_pct": 5.56,
+                "sum_vdw_overlap_A": 3.275,
+                "max_penetration_A": 1.082,
+                "min_distance_A": 2.368,
+                "ligand_max_radius_from_centroid_A": 10.903
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.527,
+                "ligand_max_radius_from_centroid_A": 10.903
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.527,
+                "ligand_max_radius_from_centroid_A": 10.903
+              },
+              "s_0.80": {
+                "clash_pairs": 2,
+                "clashing_ligand_atoms": 1,
+                "clash_pairs_per_heavy_atom": 0.0556,
+                "clashing_ligand_atoms_pct": 2.78,
+                "sum_vdw_overlap_A": 1.504,
+                "max_penetration_A": 0.811,
+                "min_distance_A": 2.527,
+                "ligand_max_radius_from_centroid_A": 10.903
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "1IEP",
+                "target_drug": "Imatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.899,
+                "clash_075_pairs": 8,
+                "clash_075_pairs_per_heavy_atom": 0.2222,
+                "clash_075_ligand_atoms": 4
+              },
+              {
+                "target_pdb": "2GQG",
+                "target_drug": "Dasatinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.617,
+                "clash_075_pairs": 4,
+                "clash_075_pairs_per_heavy_atom": 0.1111,
+                "clash_075_ligand_atoms": 1
+              },
+              {
+                "target_pdb": "3CS9",
+                "target_drug": "Nilotinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.879,
+                "clash_075_pairs": 7,
+                "clash_075_pairs_per_heavy_atom": 0.1944,
+                "clash_075_ligand_atoms": 3
+              },
+              {
+                "target_pdb": "3OXZ",
+                "target_drug": "Ponatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.873,
+                "clash_075_pairs": 15,
+                "clash_075_pairs_per_heavy_atom": 0.4167,
+                "clash_075_ligand_atoms": 6
+              },
+              {
+                "target_pdb": "4WA9",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.809,
+                "clash_075_pairs": 6,
+                "clash_075_pairs_per_heavy_atom": 0.1667,
+                "clash_075_ligand_atoms": 3
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -616,8 +1361,12 @@
           "aligned_domain_ca_residues": 261,
           "afdb_vs_pdb_ca_rmsd_A": 1.673,
           "afdb_vs_pdb_backbone_rmsd_A": 1.635,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 392,
+          "klifs_species": "Human",
+          "klifs_structure_id": 1063,
+          "klifs_resolution_A": 2.2,
+          "klifs_dfg_annotation": "out-like",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 381,
             "dfg_phe_num": 382,
@@ -628,51 +1377,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 11.88,
             "geometric_dfg_state": "DFG-in_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": true,
           "dfg_state_mismatch_vs_afdb": false,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.755,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 7.884
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
               "clash_pairs": 5,
               "clashing_ligand_atoms": 3,
+              "clash_pairs_per_heavy_atom": 0.1786,
+              "clashing_ligand_atoms_pct": 10.71,
+              "sum_vdw_overlap_A": 5.772,
+              "max_penetration_A": 1.466,
               "min_distance_A": 1.934,
-              "max_penetration_A": 1.466
+              "ligand_max_radius_from_centroid_A": 7.884
             },
             "s_0.75": {
               "clash_pairs": 7,
               "clashing_ligand_atoms": 4,
+              "clash_pairs_per_heavy_atom": 0.25,
+              "clashing_ligand_atoms_pct": 14.29,
+              "sum_vdw_overlap_A": 7.67,
+              "max_penetration_A": 1.466,
               "min_distance_A": 1.934,
-              "max_penetration_A": 1.466
+              "ligand_max_radius_from_centroid_A": 7.884
             },
             "s_0.80": {
               "clash_pairs": 7,
               "clashing_ligand_atoms": 4,
+              "clash_pairs_per_heavy_atom": 0.25,
+              "clashing_ligand_atoms_pct": 14.29,
+              "sum_vdw_overlap_A": 7.67,
+              "max_penetration_A": 1.466,
               "min_distance_A": 1.934,
-              "max_penetration_A": 1.466
+              "ligand_max_radius_from_centroid_A": 7.884
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.05,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 7.884
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.05,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 7.884
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.05,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 7.884
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -717,6 +1495,122 @@
               "clash_075_ligand_atoms": 7
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 2.092,
+            "afdb_vs_pdb_backbone_rmsd_A": 2.029,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 7,
+                "clashing_ligand_atoms": 4,
+                "clash_pairs_per_heavy_atom": 0.25,
+                "clashing_ligand_atoms_pct": 14.29,
+                "sum_vdw_overlap_A": 9.519,
+                "max_penetration_A": 1.833,
+                "min_distance_A": 1.567,
+                "ligand_max_radius_from_centroid_A": 7.884
+              },
+              "s_0.75": {
+                "clash_pairs": 9,
+                "clashing_ligand_atoms": 6,
+                "clash_pairs_per_heavy_atom": 0.3214,
+                "clashing_ligand_atoms_pct": 21.43,
+                "sum_vdw_overlap_A": 11.422,
+                "max_penetration_A": 1.833,
+                "min_distance_A": 1.567,
+                "ligand_max_radius_from_centroid_A": 7.884
+              },
+              "s_0.80": {
+                "clash_pairs": 15,
+                "clashing_ligand_atoms": 7,
+                "clash_pairs_per_heavy_atom": 0.5357,
+                "clashing_ligand_atoms_pct": 25.0,
+                "sum_vdw_overlap_A": 15.754,
+                "max_penetration_A": 1.833,
+                "min_distance_A": 1.567,
+                "ligand_max_radius_from_centroid_A": 7.884
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.201,
+                "ligand_max_radius_from_centroid_A": 7.884
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.201,
+                "ligand_max_radius_from_centroid_A": 7.884
+              },
+              "s_0.80": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.201,
+                "ligand_max_radius_from_centroid_A": 7.884
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "1IEP",
+                "target_drug": "Imatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.242,
+                "clash_075_pairs": 29,
+                "clash_075_pairs_per_heavy_atom": 1.0357,
+                "clash_075_ligand_atoms": 6
+              },
+              {
+                "target_pdb": "2GQG",
+                "target_drug": "Dasatinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.481,
+                "clash_075_pairs": 16,
+                "clash_075_pairs_per_heavy_atom": 0.5714,
+                "clash_075_ligand_atoms": 6
+              },
+              {
+                "target_pdb": "3CS9",
+                "target_drug": "Nilotinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.245,
+                "clash_075_pairs": 29,
+                "clash_075_pairs_per_heavy_atom": 1.0357,
+                "clash_075_ligand_atoms": 6
+              },
+              {
+                "target_pdb": "3OXZ",
+                "target_drug": "Ponatinib",
+                "target_inhibitor_type": "Type II",
+                "ca_rmsd_A": 2.251,
+                "clash_075_pairs": 36,
+                "clash_075_pairs_per_heavy_atom": 1.2857,
+                "clash_075_ligand_atoms": 10
+              },
+              {
+                "target_pdb": "3UE4",
+                "target_drug": "Bosutinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 1.809,
+                "clash_075_pairs": 11,
+                "clash_075_pairs_per_heavy_atom": 0.3929,
+                "clash_075_ligand_atoms": 7
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         }
       ]
@@ -764,8 +1658,12 @@
           "aligned_domain_ca_residues": 282,
           "afdb_vs_pdb_ca_rmsd_A": 1.465,
           "afdb_vs_pdb_backbone_rmsd_A": 1.432,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 485,
+          "klifs_species": "Human",
+          "klifs_structure_id": 5322,
+          "klifs_resolution_A": 2.81,
+          "klifs_dfg_annotation": "out",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 1046,
             "dfg_phe_num": 1047,
@@ -776,51 +1674,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 10.57,
             "geometric_dfg_state": "DFG-out_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": true,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.922,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 9.838
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.027,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.027,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.027,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.145,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.145,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 3.145,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 9.838
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -833,6 +1760,86 @@
               "clash_075_ligand_atoms": 0
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 1.64,
+            "afdb_vs_pdb_backbone_rmsd_A": 1.626,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.829,
+                "ligand_max_radius_from_centroid_A": 9.838
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.829,
+                "ligand_max_radius_from_centroid_A": 9.838
+              },
+              "s_0.80": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.829,
+                "ligand_max_radius_from_centroid_A": 9.838
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.287,
+                "ligand_max_radius_from_centroid_A": 9.838
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.287,
+                "ligand_max_radius_from_centroid_A": 9.838
+              },
+              "s_0.80": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 3.287,
+                "ligand_max_radius_from_centroid_A": 9.838
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "4AG8",
+                "target_drug": "Axitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 0.424,
+                "clash_075_pairs": 0,
+                "clash_075_pairs_per_heavy_atom": 0.0,
+                "clash_075_ligand_atoms": 0
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         },
         {
@@ -846,8 +1853,12 @@
           "aligned_domain_ca_residues": 282,
           "afdb_vs_pdb_ca_rmsd_A": 1.445,
           "afdb_vs_pdb_backbone_rmsd_A": 1.398,
-          "klifs_dfg_annotation": null,
-          "klifs_ac_helix_annotation": null,
+          "klifs_kinase_id": 485,
+          "klifs_species": "Human",
+          "klifs_structure_id": 5311,
+          "klifs_resolution_A": 1.95,
+          "klifs_dfg_annotation": "out",
+          "klifs_ac_helix_annotation": "in",
           "pdb_geometric_dfg": {
             "dfg_asp_num": 1046,
             "dfg_phe_num": 1047,
@@ -858,51 +1869,80 @@
             "d_dfg_asp_ca_to_cat_lys_ca_A": 10.46,
             "geometric_dfg_state": "DFG-out_like"
           },
+          "geometric_heuristic_mismatch_vs_klifs": false,
           "dfg_state_mismatch_vs_afdb": true,
           "native_pdb_clash_075": {
             "clash_pairs": 0,
             "clashing_ligand_atoms": 0,
+            "clash_pairs_per_heavy_atom": 0.0,
+            "clashing_ligand_atoms_pct": 0.0,
+            "sum_vdw_overlap_A": 0.0,
+            "max_penetration_A": 0.0,
             "min_distance_A": 2.697,
-            "max_penetration_A": 0.0
+            "ligand_max_radius_from_centroid_A": 8.788
           },
           "afdb_transplant_clash_all_heavy": {
             "s_0.70": {
               "clash_pairs": 1,
               "clashing_ligand_atoms": 1,
+              "clash_pairs_per_heavy_atom": 0.0357,
+              "clashing_ligand_atoms_pct": 3.57,
+              "sum_vdw_overlap_A": 1.25,
+              "max_penetration_A": 1.25,
               "min_distance_A": 1.82,
-              "max_penetration_A": 1.25
+              "ligand_max_radius_from_centroid_A": 8.788
             },
             "s_0.75": {
-              "clash_pairs": 1,
-              "clashing_ligand_atoms": 1,
+              "clash_pairs": 2,
+              "clashing_ligand_atoms": 2,
+              "clash_pairs_per_heavy_atom": 0.0714,
+              "clashing_ligand_atoms_pct": 7.14,
+              "sum_vdw_overlap_A": 2.259,
+              "max_penetration_A": 1.25,
               "min_distance_A": 1.82,
-              "max_penetration_A": 1.25
+              "ligand_max_radius_from_centroid_A": 8.788
             },
             "s_0.80": {
-              "clash_pairs": 1,
-              "clashing_ligand_atoms": 1,
+              "clash_pairs": 2,
+              "clashing_ligand_atoms": 2,
+              "clash_pairs_per_heavy_atom": 0.0714,
+              "clashing_ligand_atoms_pct": 7.14,
+              "sum_vdw_overlap_A": 2.259,
+              "max_penetration_A": 1.25,
               "min_distance_A": 1.82,
-              "max_penetration_A": 1.25
+              "ligand_max_radius_from_centroid_A": 8.788
             }
           },
           "afdb_transplant_clash_backbone": {
             "s_0.70": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.723,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 8.788
             },
             "s_0.75": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.723,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 8.788
             },
             "s_0.80": {
               "clash_pairs": 0,
               "clashing_ligand_atoms": 0,
+              "clash_pairs_per_heavy_atom": 0.0,
+              "clashing_ligand_atoms_pct": 0.0,
+              "sum_vdw_overlap_A": 0.0,
+              "max_penetration_A": 0.0,
               "min_distance_A": 2.723,
-              "max_penetration_A": 0.0
+              "ligand_max_radius_from_centroid_A": 8.788
             }
           },
           "cross_pdb_experimental_baselines": [
@@ -915,6 +1955,86 @@
               "clash_075_ligand_atoms": 8
             }
           ],
+          "klifs_85_pocket_mode": {
+            "aligned_pocket_ca_residues": 85,
+            "afdb_vs_pdb_ca_rmsd_A": 1.701,
+            "afdb_vs_pdb_backbone_rmsd_A": 1.676,
+            "afdb_transplant_clash_all_heavy": {
+              "s_0.70": {
+                "clash_pairs": 2,
+                "clashing_ligand_atoms": 2,
+                "clash_pairs_per_heavy_atom": 0.0714,
+                "clashing_ligand_atoms_pct": 7.14,
+                "sum_vdw_overlap_A": 2.271,
+                "max_penetration_A": 1.157,
+                "min_distance_A": 1.955,
+                "ligand_max_radius_from_centroid_A": 8.788
+              },
+              "s_0.75": {
+                "clash_pairs": 2,
+                "clashing_ligand_atoms": 2,
+                "clash_pairs_per_heavy_atom": 0.0714,
+                "clashing_ligand_atoms_pct": 7.14,
+                "sum_vdw_overlap_A": 2.271,
+                "max_penetration_A": 1.157,
+                "min_distance_A": 1.955,
+                "ligand_max_radius_from_centroid_A": 8.788
+              },
+              "s_0.80": {
+                "clash_pairs": 3,
+                "clashing_ligand_atoms": 3,
+                "clash_pairs_per_heavy_atom": 0.1071,
+                "clashing_ligand_atoms_pct": 10.71,
+                "sum_vdw_overlap_A": 2.973,
+                "max_penetration_A": 1.157,
+                "min_distance_A": 1.955,
+                "ligand_max_radius_from_centroid_A": 8.788
+              }
+            },
+            "afdb_transplant_clash_backbone": {
+              "s_0.70": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.694,
+                "ligand_max_radius_from_centroid_A": 8.788
+              },
+              "s_0.75": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.694,
+                "ligand_max_radius_from_centroid_A": 8.788
+              },
+              "s_0.80": {
+                "clash_pairs": 0,
+                "clashing_ligand_atoms": 0,
+                "clash_pairs_per_heavy_atom": 0.0,
+                "clashing_ligand_atoms_pct": 0.0,
+                "sum_vdw_overlap_A": 0.0,
+                "max_penetration_A": 0.0,
+                "min_distance_A": 2.694,
+                "ligand_max_radius_from_centroid_A": 8.788
+              }
+            },
+            "cross_pdb_experimental_baselines": [
+              {
+                "target_pdb": "4AGD",
+                "target_drug": "Sunitinib",
+                "target_inhibitor_type": "Type I",
+                "ca_rmsd_A": 0.424,
+                "clash_075_pairs": 13,
+                "clash_075_pairs_per_heavy_atom": 0.4643,
+                "clash_075_ligand_atoms": 8
+              }
+            ]
+          },
           "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
         }
       ]
@@ -1064,32 +2184,128 @@
       }
     },
     "chembl_herg_biochemical_anchor": {
+      "IMATINIB": {
+        "exact_ic50_nM_count": 0,
+        "sample_median_nM": null,
+        "sample_values_nM": [],
+        "total_records_all_types": 2,
+        "by_standard_type": {
+          "IC50": 1,
+          "Ki": 1
+        },
+        "linked_forms": [
+          "CHEMBL941",
+          "CHEMBL1642",
+          "CHEMBL2386595"
+        ],
+        "queried_parent_chembl_id": "CHEMBL941",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
+      },
+      "DASATINIB": {
+        "exact_ic50_nM_count": 4,
+        "sample_median_nM": 32983.825,
+        "sample_values_nM": [
+          14300.0,
+          15848.93,
+          50118.72,
+          50118.72
+        ],
+        "total_records_all_types": 8,
+        "by_standard_type": {
+          "AC50": 1,
+          "IC50": 4,
+          "Inhibition": 3
+        },
+        "linked_forms": [
+          "CHEMBL1421",
+          "CHEMBL5314601",
+          "CHEMBL5416410"
+        ],
+        "queried_parent_chembl_id": "CHEMBL1421",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
+      },
+      "NILOTINIB": {
+        "exact_ic50_nM_count": 3,
+        "sample_median_nM": 450.0,
+        "sample_values_nM": [
+          125.89,
+          450.0,
+          63095.73
+        ],
+        "total_records_all_types": 5,
+        "by_standard_type": {
+          "AC50": 1,
+          "IC50": 3,
+          "pIC50": 1
+        },
+        "linked_forms": [
+          "CHEMBL255863",
+          "CHEMBL1201740",
+          "CHEMBL6068409"
+        ],
+        "queried_parent_chembl_id": "CHEMBL255863",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
+      },
+      "PONATINIB": {
+        "exact_ic50_nM_count": 2,
+        "sample_median_nM": 4385.0,
+        "sample_values_nM": [
+          770.0,
+          8000.0
+        ],
+        "total_records_all_types": 3,
+        "by_standard_type": {
+          "AC50": 1,
+          "IC50": 2
+        },
+        "linked_forms": [
+          "CHEMBL1171837",
+          "CHEMBL2105708"
+        ],
+        "queried_parent_chembl_id": "CHEMBL1171837",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
+      },
       "BOSUTINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 1,
-        "sample_n": 1,
+        "exact_ic50_nM_count": 1,
+        "sample_median_nM": 1010.0,
         "sample_values_nM": [
           1010.0
         ],
-        "sample_median_nM": 1010.0,
-        "sample_min_nM": 1010.0,
-        "sample_max_nM": 1010.0
+        "total_records_all_types": 4,
+        "by_standard_type": {
+          "AC50": 1,
+          "IC50": 1,
+          "Inhibition": 2
+        },
+        "linked_forms": [
+          "CHEMBL288441",
+          "CHEMBL2095206",
+          "CHEMBL2131134"
+        ],
+        "queried_parent_chembl_id": "CHEMBL288441",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
       },
       "ASCIMINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 1,
-        "sample_n": 1,
+        "exact_ic50_nM_count": 1,
+        "sample_median_nM": 26000.0,
         "sample_values_nM": [
           26000.0
         ],
-        "sample_median_nM": 26000.0,
-        "sample_min_nM": 26000.0,
-        "sample_max_nM": 26000.0
+        "total_records_all_types": 4,
+        "by_standard_type": {
+          "IC50": 2,
+          "Inhibition": 2
+        },
+        "linked_forms": [
+          "CHEMBL4208229",
+          "CHEMBL4297220"
+        ],
+        "queried_parent_chembl_id": "CHEMBL4208229",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
       },
       "SUNITINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 5,
-        "sample_n": 5,
+        "exact_ic50_nM_count": 5,
+        "sample_median_nM": 500.0,
         "sample_values_nM": [
           251.19,
           500.0,
@@ -1097,61 +2313,33 @@
           7943.28,
           10000.0
         ],
-        "sample_median_nM": 500.0,
-        "sample_min_nM": 251.19,
-        "sample_max_nM": 10000.0
+        "total_records_all_types": 6,
+        "by_standard_type": {
+          "AC50": 1,
+          "IC50": 5
+        },
+        "linked_forms": [
+          "CHEMBL535",
+          "CHEMBL1567",
+          "CHEMBL3109278",
+          "CHEMBL3542310"
+        ],
+        "queried_parent_chembl_id": "CHEMBL535",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
       },
       "AXITINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 0,
-        "sample_n": 0,
-        "sample_values_nM": [],
+        "exact_ic50_nM_count": 0,
         "sample_median_nM": null,
-        "sample_min_nM": null,
-        "sample_max_nM": null
-      },
-      "IMATINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 0,
-        "sample_n": 0,
         "sample_values_nM": [],
-        "sample_median_nM": null,
-        "sample_min_nM": null,
-        "sample_max_nM": null
-      },
-      "DASATINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 0,
-        "sample_n": 0,
-        "sample_values_nM": [],
-        "sample_median_nM": null,
-        "sample_min_nM": null,
-        "sample_max_nM": null
-      },
-      "NILOTINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 3,
-        "sample_n": 3,
-        "sample_values_nM": [
-          125.89,
-          450.0,
-          63095.73
+        "total_records_all_types": 1,
+        "by_standard_type": {
+          "AC50": 1
+        },
+        "linked_forms": [
+          "CHEMBL1289926"
         ],
-        "sample_median_nM": 450.0,
-        "sample_min_nM": 125.89,
-        "sample_max_nM": 63095.73
-      },
-      "PONATINIB": {
-        "target_chembl_id": "CHEMBL240",
-        "ic50_total_count": 2,
-        "sample_n": 2,
-        "sample_values_nM": [
-          770.0,
-          8000.0
-        ],
-        "sample_median_nM": 4385.0,
-        "sample_min_nM": 770.0,
-        "sample_max_nM": 8000.0
+        "queried_parent_chembl_id": "CHEMBL1289926",
+        "note": "All-linked ChEMBL parent/salt forms audited via Phase 4A live API."
       }
     }
   }

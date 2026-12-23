@@ -1,0 +1,141 @@
+{
+  "generated_utc": "2026-12-23T08:27:20.303925+00:00",
+  "file_count": 27,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 481,
+      "sha256": "5a7fa9a4cfa63bdef8bfb2b8068774ff86bb35ead08251315db43bd41d72d4ca"
+    },
+    {
+      "path": "cover_letter_draft.md",
+      "bytes": 665,
+      "sha256": "8d39f8d205daeae7b1dc99a7f892f0d396f1de4c379152d277a551e5662a1233"
+    },
+    {
+      "path": "data_code_availability.md",
+      "bytes": 603,
+      "sha256": "e04ea5e6cdd2a105d4df66897fb2456e805b0001f3dcdd75cc2ad35b6c481ca7"
+    },
+    {
+      "path": "figures/fig1_study_architecture.pdf",
+      "bytes": 37565,
+      "sha256": "921deeb1f8c32ff11e2ab956e3fd84fada426cecb5403e0ff15505c4b0ab5d07"
+    },
+    {
+      "path": "figures/fig1_study_architecture.png",
+      "bytes": 245592,
+      "sha256": "52585520072c5daa9b1b06597236f7ff7f685669d9c4d6101fd3a6d26dc8ea47"
+    },
+    {
+      "path": "figures/fig2_faers_forest_ic.pdf",
+      "bytes": 36105,
+      "sha256": "6c38075c00d06d5f34ac94b3d4fa84f70d86ee186dcc20a40246d8ca5b96a986"
+    },
+    {
+      "path": "figures/fig2_faers_forest_ic.png",
+      "bytes": 156308,
+      "sha256": "c5e70c44a8389cd601b8bdbf3a87b8a20bc1af920aba58946004a7b815044b63"
+    },
+    {
+      "path": "figures/fig3_route_a_conformational_bias.pdf",
+      "bytes": 42550,
+      "sha256": "c6a6259b2100270a1c825e371036d89dd9b6c1bac3fe9e2fb59045889bf5aeda"
+    },
+    {
+      "path": "figures/fig3_route_a_conformational_bias.png",
+      "bytes": 241355,
+      "sha256": "c865ec4a7cb22dfa937d4083dfa44fbd5a619d41397f1701d8cfea5b82199388"
+    },
+    {
+      "path": "figures/fig4_herg_and_fault_injection.pdf",
+      "bytes": 40912,
+      "sha256": "0327d2e9c2004939daff0a2d7182ed6ed5d00bf5f4ef805871692099dd129d74"
+    },
+    {
+      "path": "figures/fig4_herg_and_fault_injection.png",
+      "bytes": 187682,
+      "sha256": "12dec038c535dcefb1f3d3d92495428dfd69328f54eb2bcde07396554d046972"
+    },
+    {
+      "path": "figures/fig5_temporal_stability.pdf",
+      "bytes": 26508,
+      "sha256": "cd8cba8e7da11129f2cdbf80b89c032c046e5353b29fdeb09bc5826d611bf61d"
+    },
+    {
+      "path": "figures/fig5_temporal_stability.png",
+      "bytes": 189637,
+      "sha256": "f39ad7141f0fd8bb158a44c9c3bb3a65399f05bace6accef51ee1f48272e120c"
+    },
+    {
+      "path": "governance_mapping.md",
+      "bytes": 3845,
+      "sha256": "5784d210c3eb24a6925c0b20a53db45f34db0f1845e36366f4a24dc76226e566"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1107,
+      "sha256": "4bd8e59d7db90f2e594915485c9dbc7ca9c058c2831c48021d2522bac8000ff5"
+    },
+    {
+      "path": "manuscript.md",
+      "bytes": 30002,
+      "sha256": "ca0533229b1b927e2ae427ab1026ca70cc31ade812f069011aa8368848190ff5"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 14166,
+      "sha256": "223a684ed780614375c08dc586ea2391af24b64d3988764449694e2463777718"
+    },
+    {
+      "path": "provenance_and_release.md",
+      "bytes": 437,
+      "sha256": "1d438b665b89ab2ead0287e3a3c93c093f46069d3bd7cf1978868d57e0a5f93d"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 7665,
+      "sha256": "e8d58660f13af429bc22fbf06e7674817ea81d3c3fb0e5d87f5b7d3680fd9eee"
+    },
+    {
+      "path": "submission_abstract.md",
+      "bytes": 2015,
+      "sha256": "cac5d37ed75c858aef0208991f4d6867d89dc984b36c68a47109b66aedfd7e3a"
+    },
+    {
+      "path": "supplementary_material.md",
+      "bytes": 6241,
+      "sha256": "9e9828cfba659885dd6f3a703563e5094474cf82797fc83076a6ef91ad90ce83"
+    },
+    {
+      "path": "tables/table1_cohort_characteristics.md",
+      "bytes": 670,
+      "sha256": "3096ff61deb8f272389fdebfa1a855b0b132caac0a7638dfc16bb3c1efcff64e"
+    },
+    {
+      "path": "tables/table2_primary_disproportionality.md",
+      "bytes": 7304,
+      "sha256": "0fefd26178640642d120619450b4efb926d1df65d6117d456222f0ee935a735f"
+    },
+    {
+      "path": "tables/table3_structural_comparability.md",
+      "bytes": 1610,
+      "sha256": "32cb7c00a7cdcc692313704204ccf52a16045295e7b76a0cb163d7a4887b1baf"
+    },
+    {
+      "path": "tables/table4_fault_injection.md",
+      "bytes": 1652,
+      "sha256": "92731fc6e92562a033e260ee541f6bc680b3626e8526781c2d2f742250019e64"
+    },
+    {
+      "path": "tables/table5_chembl_herg_assay_level.md",
+      "bytes": 5694,
+      "sha256": "7aa48ae40bf143d9602f320bba04ef030db722bc5a6d8bf20b610015eb3cb8ec"
+    },
+    {
+      "path": "tables/table6_temporal_persistence.md",
+      "bytes": 3179,
+      "sha256": "e31f7486e8f6055144ae94490a40dac7861b61ce283fa51a585288dea2cc8a15"
+    }
+  ]
+}

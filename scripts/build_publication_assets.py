@@ -72,9 +72,9 @@ def build_fig1_architecture(mq_lin: dict[str, Any], struct_comp: dict[str, Any])
     arrow(7.4, 4.25, 7.9, 4.25)
 
     # Middle row: Route A
-    box(0.2, 1.9, 2.0, 1.2, "Route A: Kinases\nABL1 (KLIFS 392, n=6)\nKDR (KLIFS 485, n=2)\nAsciminib excluded")
-    box(2.7, 1.9, 2.2, 1.2, "Kabsch & Transplantation\nPDB co-crystals -> AFDB v6\nBondi vdW (0.70/0.75/0.80)\nCross-PDB baseline")
-    box(5.4, 1.9, 2.0, 1.2, "Within-Route Concordance\nExact perm. Spearman rho\nKendall tau-b, delta_r\nType I vs Type II")
+    box(0.2, 1.9, 2.0, 1.2, "Route A: Kinases\nABL1 (KLIFS 392/532, n=6)\nKDR (KLIFS 485, n=2)\nAsciminib excluded")
+    box(2.7, 1.9, 2.2, 1.2, "Dual-Mode Transplantation\nWhole-domain & KLIFS 85-res\nNo centroid cutoff (exact)\nBondi vdW + norm. metrics")
+    box(5.4, 1.9, 2.0, 1.2, "Within-Route Concordance\nExact perm. Spearman rho\nKendall tau-b, delta_r\nKLIFS DFG & Type I/II")
     box(7.9, 1.9, 1.9, 1.2, "Dimension 2 Output\nStructural metrics\n& pLDDT confidence", lw=1.3)
     arrow(2.2, 2.5, 2.7, 2.5)
     arrow(4.9, 2.5, 5.4, 2.5)
@@ -82,8 +82,8 @@ def build_fig1_architecture(mq_lin: dict[str, Any], struct_comp: dict[str, Any])
 
     # Bottom row: Route B + Harness
     box(0.2, 0.35, 2.5, 1.05, "Route B: hERG/KCNH2\nKLIFS BLOCKED (guard)\nCryo-EM C4 (4 chains)\nvs AFDB v6 monomer (1 chain)", ls="--")
-    box(3.2, 0.35, 2.5, 1.05, "ChEMBL hERG IC50 Anchor\n5/8 TKIs exact nM data\n(3/8 disclosed absent)\nNo monomeric docking")
-    box(6.2, 0.35, 3.6, 1.05, "Layer 2: Verification Harness\nPytest Groups 1-8 (FI-01 to FI-08)\nMitigated detection + unmitigated\nnumerical distortion audit", lw=1.2)
+    box(3.2, 0.35, 2.5, 1.05, "ChEMBL hERG Anchor\n6/8 TKIs exact nM IC50\n(incl. CHEMBL5416410)\n33 assay-level records")
+    box(6.2, 0.35, 3.6, 1.05, "Layer 2: Verification Harness\nPytest Groups 1-8 (FI-01 to FI-08)\nUnit guards + synthetic checks\n(not regulatory GxP validation)", lw=1.2)
     arrow(2.7, 0.875, 3.2, 0.875)
 
     ax.text(5.0, 5.2, "Study Architecture: Independent Pharmacovigilance, Structural Routes, and Verification Gates", ha="center", va="center", fontsize=9.5, fontweight="bold")
@@ -157,38 +157,58 @@ def build_fig3_route_a(struct_comp: dict[str, Any], triage: dict[str, Any]) -> N
         return
     drugs = [c["drug"] for c in abl1]
     itypes = [c["inhibitor_type"] for c in abl1]
-    af_cl = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in abl1]
-    exp_cl = [
-        float(np.mean([b["clash_075_pairs"] for b in c.get("cross_pdb_experimental_baselines", [])]))
+    dfgs = [c.get("klifs_dfg_annotation") or "?" for c in abl1]
+    af_cl_wd = [c["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"] for c in abl1]
+    af_cl_pk = [
+        c["klifs_85_pocket_mode"]["afdb_transplant_clash_all_heavy"]["s_0.75"]["clash_pairs"]
+        if c.get("klifs_85_pocket_mode") else 0
         for c in abl1
     ]
-    rmsds = [c["afdb_vs_pdb_ca_rmsd_A"] for c in abl1]
+    exp_cl_pk = [
+        float(np.mean([b["clash_075_pairs"] for b in c["klifs_85_pocket_mode"].get("cross_pdb_experimental_baselines", [])]))
+        if c.get("klifs_85_pocket_mode") else 0.0
+        for c in abl1
+    ]
+    rmsds_wd = [c["afdb_vs_pdb_ca_rmsd_A"] for c in abl1]
+    rmsds_pk = [
+        c["klifs_85_pocket_mode"]["afdb_vs_pdb_ca_rmsd_A"] if c.get("klifs_85_pocket_mode") else c["afdb_vs_pdb_ca_rmsd_A"]
+        for c in abl1
+    ]
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.2, 4.0))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.0, 4.2))
     x = np.arange(len(drugs))
-    w = 0.36
-    colors_af = ["black" if t == "Type II" else "0.65" for t in itypes]
-    ax1.bar(x - w / 2, exp_cl, w, color="white", edgecolor="black", hatch="///", label="Cross-PDB baseline (mean)")
-    ax1.bar(x + w / 2, af_cl, w, color=colors_af, edgecolor="black", label="AFDB v6 transplant (black=Type II)")
+    w = 0.26
+    ax1.bar(x - w, exp_cl_pk, w, color="white", edgecolor="black", hatch="///", label="Cross-PDB baseline (KLIFS 85-res)")
+    ax1.bar(x, af_cl_wd, w, color="0.65", edgecolor="black", label="AFDB v6 whole-domain exact")
+    ax1.bar(x + w, af_cl_pk, w, color="black", edgecolor="black", label="AFDB v6 KLIFS 85-res exact")
     ax1.set_xticks(x)
-    ax1.set_xticklabels([f"{d}\n({t})" for d, t in zip(drugs, itypes)], fontsize=7.0)
-    ax1.set_ylabel("Bondi vdW clash pairs (s = 0.75)")
-    ax1.set_title("A. ABL1 Rigid-Body Ligand Transplantation Clashes", fontsize=8.5, fontweight="bold")
-    ax1.legend(frameon=True, edgecolor="black", fontsize=6.8)
+    ax1.set_xticklabels([f"{d}\n(KLIFS:{dfg})" for d, dfg in zip(drugs, dfgs)], fontsize=6.6)
+    ax1.set_ylabel("Exact Bondi vdW clash pairs (s = 0.75)")
+    ax1.set_title("A. ABL1 Dual-Mode Ligand Transplantation Clashes", fontsize=8.4, fontweight="bold")
+    ax1.legend(frameon=True, edgecolor="black", fontsize=6.5, loc="upper left")
     ax1.grid(axis="y", linestyle=":", color="0.75", linewidth=0.6)
 
-    # Panel B: Pocket Ca RMSD vs AFDB v6 clashes (annotated)
-    for d, t, r, cl in zip(drugs, itypes, rmsds, af_cl):
+    # Panel B: KLIFS 85-res pocket vs whole-domain RMSD and exact clashes
+    for d, t, r_w, r_p, cw, cp in zip(drugs, itypes, rmsds_wd, rmsds_pk, af_cl_wd, af_cl_pk):
         mk = "s" if t == "Type II" else "o"
-        fc = "black" if t == "Type II" else "white"
-        ax2.scatter(r, cl, s=55, marker=mk, facecolor=fc, edgecolor="black", zorder=3)
-        ax2.annotate(d, (r, cl), xytext=(5, 3), textcoords="offset points", fontsize=7.0)
-    conc = triage.get("route_a_concordance", {}).get("ABL1", {})
-    rho = conc.get("spearman_rho")
-    pval = conc.get("spearman_exact_perm_p_two_sided")
-    ax2.set_xlabel("AFDB v6 vs. Experimental PDB Domain Cα RMSD (Å)")
-    ax2.set_ylabel("AFDB v6 Clash Pairs (s = 0.75)")
-    ax2.set_title(f"B. RMSD vs. Clashes (ABL1 ρ={rho}, exact p={pval})", fontsize=8.5, fontweight="bold")
+        ax2.plot([r_w, r_p], [cw, cp], color="0.55", lw=0.9, ls="--", zorder=2)
+        ax2.scatter(r_w, cw, s=48, marker=mk, facecolor="white", edgecolor="black", zorder=3)
+        ax2.scatter(r_p, cp, s=48, marker=mk, facecolor="black", edgecolor="black", zorder=4)
+        ax2.annotate(d, (r_p, cp), xytext=(5, 2), textcoords="offset points", fontsize=6.8)
+    # Legend proxies
+    ax2.scatter([], [], s=40, marker="s", facecolor="black", edgecolor="black", label="Type II (DFG=out)")
+    ax2.scatter([], [], s=40, marker="o", facecolor="black", edgecolor="black", label="Type I (in/out-like)")
+    ax2.scatter([], [], s=40, marker="o", facecolor="white", edgecolor="black", label="Whole-domain -> KLIFS 85-res")
+    pconc = triage.get("route_a_concordance", {}).get("ABL1_klifs_85_pocket_raw", {})
+    nconc = triage.get("route_a_concordance", {}).get("ABL1_klifs_85_pocket_normalized", {})
+    ax2.set_xlabel("AFDB v6 vs. Experimental PDB Cα RMSD (Å)")
+    ax2.set_ylabel("Exact AFDB v6 Clash Pairs (s = 0.75)")
+    ax2.set_title(
+        f"B. RMSD Shift & Concordance (raw ρ={pconc.get('spearman_rho')}, norm ρ={nconc.get('spearman_rho')})",
+        fontsize=8.0,
+        fontweight="bold",
+    )
+    ax2.legend(frameon=True, edgecolor="black", fontsize=6.4, loc="upper left")
     ax2.grid(True, linestyle=":", color="0.75", linewidth=0.6)
 
     fig.tight_layout()
@@ -198,31 +218,38 @@ def build_fig3_route_a(struct_comp: dict[str, Any], triage: dict[str, Any]) -> N
 
 
 def build_fig4_herg_and_faults(struct_comp: dict[str, Any], fi: dict[str, Any]) -> None:
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.4, 4.0))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.6, 4.1))
 
-    # Panel A: Route B hERG ChEMBL IC50 (exact nM) across cohort + monomer vs tetramer label
+    # Panel A: Route B hERG all-linked ChEMBL IC50 (exact nM) across cohort
     herg_chembl = struct_comp.get("route_b_herg", {}).get("chembl_herg_biochemical_anchor", {})
-    d_order = ["NILOTINIB", "SUNITINIB", "BOSUTINIB", "PONATINIB", "ASCIMINIB", "IMATINIB", "DASATINIB", "AXITINIB"]
+    d_order = ["NILOTINIB", "SUNITINIB", "BOSUTINIB", "PONATINIB", "ASCIMINIB", "DASATINIB", "IMATINIB", "AXITINIB"]
     vals = []
     labels = []
     for d in d_order:
         med = (herg_chembl.get(d) or {}).get("sample_median_nM")
+        cnt = (herg_chembl.get(d) or {}).get("exact_ic50_nM_count", 0)
         if med is not None:
             vals.append(float(med) / 1000.0)  # uM
-            labels.append(d.title())
+            lbl = f"{d.title()} (n={cnt})" if d != "DASATINIB" else f"{d.title()}* (n={cnt})"
+            labels.append(lbl)
     if vals:
         yp = np.arange(len(vals))[::-1]
-        ax1.barh(yp, vals, color="0.75", edgecolor="black", height=0.58)
+        fills = ["0.45" if "Dasatinib" in lb else "0.78" for lb in labels]
+        ax1.barh(yp, vals, color=fills, edgecolor="black", height=0.58)
         ax1.set_xscale("log")
         ax1.set_yticks(yp)
-        ax1.set_yticklabels(labels)
-        ax1.set_xlabel("ChEMBL hERG Median IC50 (µM, log scale)")
-        ax1.set_title("A. hERG Biochemical Anchor (5/8 Exact; Cryo-EM 4ch vs AFDB 1ch)", fontsize=8.0, fontweight="bold")
+        ax1.set_yticklabels(labels, fontsize=7.2)
+        ax1.set_xlabel("All-Linked ChEMBL hERG Median IC50 (µM, log scale)")
+        ax1.set_title("A. hERG Anchor (6/8 Exact; Cryo-EM 4ch vs AFDB 1ch)", fontsize=7.9, fontweight="bold")
         for yv, v in zip(yp, vals):
-            ax1.text(v * 1.12, yv, f"{v:.2f} µM", va="center", fontsize=6.8)
-        ax1.set_xlim(0.1, 150)
+            ax1.text(v * 1.12, yv, f"{v:.2f} µM", va="center", fontsize=6.6)
+        ax1.set_xlim(0.1, 200)
         ax1.grid(axis="x", linestyle=":", color="0.75", linewidth=0.6)
-        ax1.text(0.03, -0.22, "Imatinib, dasatinib, axitinib: n=0 exact nM ChEMBL IC50 records. AFDB v6 monomer: pore Y652/F656 opposing distance undefined.", transform=ax1.transAxes, fontsize=6.0)
+        ax1.text(
+            0.0, -0.23,
+            "*Dasatinib exact IC50s sit on linked form CHEMBL5416410 (CHEMBL1421=0).\nImatinib: qualitative (<50% @ 10 µM); axitinib: AC50 > 30 µM. Pore undefined in AFDB 1ch.",
+            transform=ax1.transAxes, fontsize=5.8,
+        )
 
     # Panel B: Group 8 unmitigated fault-injection quantitative distortions
     sc = fi.get("scenarios", [])
@@ -245,18 +272,26 @@ def build_fig4_herg_and_faults(struct_comp: dict[str, Any], fi: dict[str, Any]) 
         ax2.set_xticks(xp)
         ax2.set_xticklabels(fi_labels, fontsize=7.0)
         ax2.set_ylabel("Unmitigated Distortion Magnitude (scaled units)")
-        ax2.set_title(f"B. Group 8 Fault Injection (Recall {fi.get('detected_faults')}/{fi.get('total_seeded_faults')}, FP={fi.get('clean_runs_flagged')})", fontsize=8.0, fontweight="bold")
+        ax2.set_title(f"B. Group 8 Synthetic Faults (Recall {fi.get('detected_faults')}/{fi.get('total_seeded_faults')}, FP={fi.get('clean_runs_flagged')})", fontsize=7.9, fontweight="bold")
         for xv, v in zip(xp, fi_vals):
             ax2.text(xv, v + 1.0, f"{v:.1f}", ha="center", fontsize=6.8)
         ax2.grid(axis="y", linestyle=":", color="0.75", linewidth=0.6)
 
-    fig.tight_layout(rect=[0, 0.04, 1, 1])
+    fig.tight_layout(rect=[0, 0.06, 1, 1])
     fig.savefig(FIG_DIR / "fig4_herg_and_fault_injection.pdf")
     fig.savefig(FIG_DIR / "fig4_herg_and_fault_injection.png", dpi=300)
     plt.close(fig)
 
 
-def build_tables(mq_res: dict[str, Any], cohort: dict[str, Any], struct_comp: dict[str, Any], triage: dict[str, Any], fi: dict[str, Any]) -> None:
+def build_tables(
+    mq_res: dict[str, Any],
+    cohort: dict[str, Any],
+    struct_comp: dict[str, Any],
+    triage: dict[str, Any],
+    fi: dict[str, Any],
+    bio_stats: dict[str, Any],
+    temporal: dict[str, Any],
+) -> None:
     # Table 1: Cohort Baseline Characteristics
     t1 = ["# Table 1. Eight-Compound Cohort Baseline Characteristics (PS Reports)", "",
           "| Drug | PS Cases | Age Median (IQR), yr | Known INDI (%) | Unknown INDI Label (%) |",
@@ -267,10 +302,15 @@ def build_tables(mq_res: dict[str, Any], cohort: dict[str, Any], struct_comp: di
         t1.append(f"| {d.title()} | {info['ps_cases']:,} | {age_str} | {info['indi_known_pct']:.2f}% | {info['indi_unknown_label_pct']:.2f}% |")
     (TAB_DIR / "table1_cohort_characteristics.md").write_text("\n".join(t1) + "\n", encoding="utf-8")
 
-    # Table 2: Primary Disproportionality Results (PS full database)
+    # Table 2: Primary Disproportionality Results (PS full database) + descriptive BH-FDR / Bonf for core 24
+    derived = load_json("derived_metrics_v2_1.json")
+    mc_core = {
+        (t["drug"], t["outcome_key"]): t
+        for t in derived["multiplicity"]["core_24_broad_cardiac_ps"]["tests"]
+    }
     t2 = ["# Table 2. Primary Disproportionality Results (PS Only, Full Deduplicated Window)", "",
-          "| Outcome Domain | Drug | `a` | ROR (95% CI) | PRR | IC | IC025 | Flag / HA ROR |",
-          "| --- | --- | ---: | --- | ---: | ---: | ---: | --- |"]
+          "| Outcome Domain | Drug | `a` | ROR (95% CI) | PRR | IC | IC025 | BH-FDR `q` (m=24) | Bonf `p` (m=24) | Flag / HA ROR |",
+          "| --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
     for r in mq_res.get("results", []):
         if r["analysis"] != "pooled_primary_ps_full_faers":
             continue
@@ -278,57 +318,233 @@ def build_tables(mq_res: dict[str, Any], cohort: dict[str, Any], struct_comp: di
             continue
         ror_s = f"{r['ror']:.2f} ({r['ror_ci_low']:.2f}-{r['ror_ci_high']:.2f})" if r["ror"] is not None else "None"
         prr_s = f"{r['prr']:.2f}" if r["prr"] is not None else "None"
+        mct = mc_core.get((r["drug"], r["outcome_key"]))
+        qs = f"{mct['bh_fdr_q']:.4f}" if mct else "—"
+        bs = f"{mct['bonferroni_p']:.4f}" if mct else "—"
         fl = []
         if r["zero_cell"]:
             fl.append(f"zero/HA {r['ror_ha']:.2f}")
         elif r["sparse_cell"]:
             fl.append("sparse")
-        t2.append(f"| {r['outcome_label']} | {r['drug'].title()} | {r['a']} | {ror_s} | {prr_s} | {r['ic']:.2f} | {r['ic025']:.2f} | {', '.join(fl) or '—'} |")
+        t2.append(f"| {r['outcome_label']} | {r['drug'].title()} | {r['a']} | {ror_s} | {prr_s} | {r['ic']:.2f} | {r['ic025']:.2f} | {qs} | {bs} | {', '.join(fl) or '—'} |")
     (TAB_DIR / "table2_primary_disproportionality.md").write_text("\n".join(t2) + "\n", encoding="utf-8")
 
-    # Table 3: Route A & Route B Structural Comparability
-    t3 = ["# Table 3. Structural Comparability, Bondi Clash Sensitivity, and hERG Boundary Condition", "",
-          "| Target | Drug | PDB | Type | Domain Cα RMSD (Å) | Native Clashes (0.75) | AFDB v6 Clashes (0.70 / 0.75 / 0.80) | BB Clashes (0.75) | Cross-PDB Mean (0.75) |",
-          "| --- | --- | --- | --- | ---: | ---: | --- | ---: | ---: |"]
+    # Table 3: Dual-Mode Route A Structural Comparability (Exact No-Cutoff Whole-Domain + KLIFS 85-res Pocket)
+    t3 = ["# Table 3. Route A Structural Comparability, Actual KLIFS Annotations, and Normalized Clash Metrics (Exact, No Cutoff)", "",
+          "| Target | Drug | PDB (Chain/CCD, Heavy) | Species (KLIFS ID) | Label | KLIFS DFG / aC | Domain RMSD (Å) | Domain Clashes s=0.75 (pairs; /HA; %at; Σov Å) | KLIFS 85-res RMSD (Å) | KLIFS 85-res Clashes s=0.75 (pairs; /HA; %at; Σov Å) | Native (0.75) |",
+          "| --- | --- | --- | --- | --- | --- | ---: | --- | ---: | --- | ---: |"]
     for tname in ("ABL1", "KDR"):
         for c in struct_comp.get("route_a_kinases", {}).get(tname, {}).get("complexes", []):
-            ch = c["afdb_transplant_clash_all_heavy"]
-            bb = c["afdb_transplant_clash_backbone"]["s_0.75"]["clash_pairs"]
-            cb = float(np.mean([b["clash_075_pairs"] for b in c.get("cross_pdb_experimental_baselines", [])]))
+            wd = c["afdb_transplant_clash_all_heavy"]["s_0.75"]
+            pm = c.get("klifs_85_pocket_mode") or {}
+            pk = (pm.get("afdb_transplant_clash_all_heavy") or {}).get("s_0.75") or {}
+            dfg_s = f"{c.get('klifs_dfg_annotation') or '—'} / {c.get('klifs_ac_helix_annotation') or '—'}"
+            sp_s = f"{c.get('klifs_species') or '—'} ({c.get('klifs_kinase_id') or '—'})"
+            wd_s = f"{wd['clash_pairs']}; {wd['clash_pairs_per_heavy_atom']:.3f}; {wd['clashing_ligand_atoms_pct']:.1f}%; {wd['sum_vdw_overlap_A']:.2f}"
+            pk_s = (
+                f"{pk['clash_pairs']}; {pk['clash_pairs_per_heavy_atom']:.3f}; {pk['clashing_ligand_atoms_pct']:.1f}%; {pk['sum_vdw_overlap_A']:.2f}"
+                if pk else "—"
+            )
+            pk_r = f"{pm['afdb_vs_pdb_ca_rmsd_A']:.3f}" if pm else "—"
             t3.append(
-                f"| {tname} | {c['drug']} | {c['pdb_id']} | {c['inhibitor_type']} | "
-                f"{c['afdb_vs_pdb_ca_rmsd_A']:.3f} | {c['native_pdb_clash_075']['clash_pairs']} | "
-                f"{ch['s_0.70']['clash_pairs']} / {ch['s_0.75']['clash_pairs']} / {ch['s_0.80']['clash_pairs']} | "
-                f"{bb} | {cb:.1f} |"
+                f"| {tname} | {c['drug']} | {c['pdb_id']} ({c['chain_id']}/{c['ligand_ccd']}, {c['ligand_heavy_atoms']}) | "
+                f"{sp_s} | {c['inhibitor_type']} | {dfg_s} | {c['afdb_vs_pdb_ca_rmsd_A']:.3f} | {wd_s} | {pk_r} | {pk_s} | "
+                f"{c['native_pdb_clash_075']['clash_pairs']} |"
             )
     (TAB_DIR / "table3_structural_comparability.md").write_text("\n".join(t3) + "\n", encoding="utf-8")
 
-    # Table 4: Group 8 Fault Injection Summary
-    t4 = ["# Table 4. Pytest Group 8 Controlled Fault-Injection Results", "",
-          "| Fault ID | Seeded Scenario | Detected? | Mitigated Response | Unmitigated Downstream Distortion |",
+    # Table 4: Group 8 Fault Injection Summary (with explicit scope classification)
+    guard_scopes = {
+        "FI-01": "Direct production unit guard (verify_sha256)",
+        "FI-02": "Synthetic post-hoc count check (no pipeline SQL)",
+        "FI-03": "Synthetic post-hoc count check (no pipeline SQL)",
+        "FI-04": "Synthetic post-hoc count check (no role_cod data)",
+        "FI-05": "Direct production unit guard (assert_klifs_eligible)",
+        "FI-06": "Direct production unit guard (zero-cell segregation)",
+        "FI-07": "Direct production unit guard (input validation)",
+        "FI-08": "Synthetic 20-pt RMSD threshold (no mmCIF guard)",
+    }
+    human_distortions = {
+        "FI-01": "Halted before ingestion (1-byte SHA-256 mismatch)",
+        "FI-02": "+5 cases; ΔROR +2.44 (+50.0%); ΔIC025 +0.52",
+        "FI-03": "Retained stale caseversion; ΔROR +0.9778",
+        "FI-04": "Included secondary-suspect cases; ΔROR -39.37%",
+        "FI-05": "Blocked non-kinase routing to KLIFS",
+        "FI-06": "Artifactual HA ROR 5,976.33 vs. Norén IC025 -10.32",
+        "FI-07": "Blocked negative/NaN table input",
+        "FI-08": "ΔRMSD 7.394 Å; Δclash pairs 0",
+    }
+    t4 = ["# Table 4. Pytest Group 8 Controlled Fault-Injection Results and Scope", "",
+          "| Fault ID | Seeded Scenario | Guard Scope | Detected? | Unmitigated Downstream Distortion |",
           "| --- | --- | --- | --- | --- |"]
     for s in fi.get("scenarios", []):
-        ud = s.get("unmitigated_distortion", {})
-        ud_str = ", ".join(f"{k}={v}" for k, v in ud.items() if k != "note")
-        t4.append(f"| {s['fault_id']} | {s['description']} | {'Yes' if s['mitigated_detected'] else 'No'} | {s['mitigated_response']} | {ud_str} |")
+        ud_str = human_distortions.get(s["fault_id"], "—")
+        t4.append(f"| {s['fault_id']} | {s['description']} | {guard_scopes.get(s['fault_id'], '—')} | {'Yes' if s['mitigated_detected'] else 'No'} | {ud_str} |")
     (TAB_DIR / "table4_fault_injection.md").write_text("\n".join(t4) + "\n", encoding="utf-8")
+
+    # Table 5: Complete All-Linked ChEMBL hERG (CHEMBL240) Assay-Level Table
+    herg_rows = load_json("bioactivity_audit.json").get("phase4a_chembl_herg", {}).get("assay_level_table", []) or bio_stats.get("phase4a_chembl_herg", {}).get("assay_level_table", [])
+    if herg_rows:
+        t5 = ["# Supplementary Table S1. Complete All-Linked ChEMBL hERG (CHEMBL240) Assay-Level Records Across Eight TKIs", "",
+              "| Drug | Record Form | Role | Assay ID (Type) | Type (Rel) | Values (Units) | n | Document (Year) | PMID / DOI |",
+              "| --- | --- | --- | --- | --- | --- | ---: | --- | --- |"]
+        for hr in herg_rows:
+            vals = ", ".join(str(v) for v in (hr.get("values") or [])) if hr.get("values") else "null"
+            units = hr.get("standard_units") or "—"
+            rel = hr.get("standard_relation") or "—"
+            pmid_doi = f"PMID:{hr['pubmed_id']} / {hr['doi']}" if hr.get("pubmed_id") and hr.get("doi") else (hr.get("doi") or "—")
+            vals_str = f"{vals} ({units})" if vals != "null" else "Qualitative"
+            role_lbl = "Parent" if hr["form_role"] == "queried_id" else ("Salt/Child" if hr["form_role"] == "salt_or_child_same_parent" else hr["form_role"])
+            t5.append(
+                f"| {hr['drug'].title()} | `{hr['record_chembl_id']}` | {role_lbl} | "
+                f"`{hr['assay_chembl_id']}` ({hr['assay_type']}) | {hr['standard_type']} ({rel}) | {vals_str} | "
+                f"{hr['measurement_count']} | `{hr['document_chembl_id']}` ({hr.get('year') or '—'}) | {pmid_doi} |"
+            )
+        (TAB_DIR / "tableS1_chembl_herg_assay_level.md").write_text("\n".join(t5) + "\n", encoding="utf-8")
+
+    # Table 6: Exploratory Temporal Signal Persistence Summary (Phase 6)
+    sps = temporal.get("signal_persistence_summary", [])
+    if sps:
+        key_outcomes = {
+            "primary_qt_tdp_broad": "QT/TdP (Broad)",
+            "secondary_heart_failure_broad": "HF/LVD (Broad)",
+            "secondary_arterial_occlusive_broad": "AOE (Broad)",
+            "pos_ctrl_pleural_effusion": "Pleural Effusion",
+            "neg_ctrl_inguinal_hernia": "Inguinal Hernia",
+        }
+        t6 = ["# Supplementary Table S2. Exploratory Temporal Signal Persistence (2023Q4-2026Q3, PS Only)", "",
+              "*All temporal outputs are EXPLORATORY descriptive stability checks.*", "",
+              "| Outcome | Drug | Pooled `a` | Qs IC025>0 | Qs `a<5` | Annual IC025>0 | Annual `a` (23Q4 / 24 / 25 / 26Q1-Q3) |",
+              "| --- | --- | ---: | --- | ---: | --- | --- |"]
+        for row in sps:
+            if row["outcome_key"] not in key_outcomes:
+                continue
+            aa = row.get("annual_a", {})
+            a_str = f"{aa.get('2023Q4_standalone',0)} / {aa.get('2024_full',0)} / {aa.get('2025_full',0)} / {aa.get('2026_Q1_Q3_partial',0)}"
+            t6.append(
+                f"| {key_outcomes[row['outcome_key']]} | {row['drug'].title()} | {row['pooled_a']} | "
+                f"{row['quarters_ic025_gt_0']} | {row['quarters_a_lt_5']} | {row['annual_buckets_ic025_gt_0']} | {a_str} |"
+            )
+        (TAB_DIR / "tableS2_temporal_persistence.md").write_text("\n".join(t6) + "\n", encoding="utf-8")
+
+
+def build_fig5_temporal(temporal: dict) -> None:
+    """Figure 5: exploratory quarterly IC with 95% interval, PS only, from temporal_stability_v2_1.json."""
+    rows = temporal.get("quarterly_results", [])
+    if not rows:
+        raise RuntimeError("temporal_stability_v2_1.json has no quarterly_results; Figure 5 not built")
+    quarters = sorted({r["period"] for r in rows})
+    panels = [
+        ("NILOTINIB", "primary_qt_tdp_broad", "Nilotinib, QT prolongation / TdP (broad)"),
+        ("PONATINIB", "secondary_arterial_occlusive_broad", "Ponatinib, arterial occlusive (broad)"),
+        ("DASATINIB", "pos_ctrl_pleural_effusion", "Dasatinib, pleural effusion (positive benchmark)"),
+        ("IMATINIB", "neg_ctrl_inguinal_hernia", "Imatinib, inguinal hernia (negative control)"),
+    ]
+    fig, axes = plt.subplots(2, 2, figsize=(10.5, 7.4), sharex=True)
+    x = np.arange(len(quarters))
+    for ax, (drug, okey, title) in zip(axes.flatten(), panels):
+        sub = {r["period"]: r for r in rows if r["drug"] == drug and r["outcome_key"] == okey}
+        for xi, q in enumerate(quarters):
+            r = sub.get(q)
+            if r is None:
+                continue
+            sparse = r["a"] < 5
+            ax.plot([xi, xi], [max(-6.0, r["ic025"]), min(8.0, r["ic975"])], color="black", lw=1.1,
+                    ls=":" if sparse else "-")
+            ax.plot(xi, r["ic"], marker="o", markersize=5, markerfacecolor="white" if sparse else "black",
+                    markeredgecolor="black", linestyle="none")
+            ax.annotate(str(r["a"]), (xi, min(8.0, r["ic975"])), textcoords="offset points", xytext=(0, 3),
+                        ha="center", fontsize=6.5)
+        ax.axhline(0, color="black", ls="--", lw=0.8)
+        for xb in (0.5, 4.5, 8.5):
+            ax.axvline(xb, color="0.6", ls="-", lw=0.5)
+        ax.set_title(title, fontsize=8.5, fontweight="bold")
+        ax.set_ylabel("IC (95% interval)", fontsize=8)
+        ax.set_ylim(-6.5, 9.5)
+        ax.set_xticks(x)
+        ax.set_xticklabels(quarters, rotation=60, ha="right", fontsize=7)
+        ax.grid(axis="y", linestyle=":", color="0.8", linewidth=0.5)
+    fig.suptitle("Exploratory quarterly IC, primary-suspect reports, 2023Q4-2026Q3 (numbers: quarterly case count a; open symbol and dotted bar: a < 5)",
+                 fontsize=8.5)
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    fig.savefig(FIG_DIR / "fig5_temporal_stability.pdf")
+    fig.savefig(FIG_DIR / "fig5_temporal_stability.png", dpi=300)
+    plt.close(fig)
+
+
+def _build_fig5_legacy_unused(temporal: dict) -> None:
+    """Figure 5: Exploratory quarterly signal stability (2023Q4-2026Q3, PS Only)."""
+    if not temporal:
+        return
+    quarters = temporal.get("quarters", [
+        "2023Q4", "2024Q1", "2024Q2", "2024Q3", "2024Q4",
+        "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"
+    ])
+    pairs = [
+        ("qt_tdp_broad", "nilotinib", "Nilotinib - QT/TdP (Broad)"),
+        ("arterial_occlusive_broad", "ponatinib", "Ponatinib - Arterial Occlusive (Broad)"),
+        ("hf_lvd_broad", "dasatinib", "Dasatinib - HF/LVD (Broad)"),
+        ("pos_ctrl_pleural_effusion", "dasatinib", "Dasatinib - Pleural Effusion (Pos Ctrl)"),
+    ]
+    fig, axes = plt.subplots(2, 2, figsize=(11, 7), sharex=True)
+    axes = axes.flatten()
+    x = np.arange(len(quarters))
+    q_data = temporal.get("quarterly_series", {})
+
+    for ax, (okey, drug, title) in zip(axes, pairs):
+        series_key = f"{drug}__{okey}"
+        pts = q_data.get(series_key, [])
+        if not pts:
+            # Fallback: search summary_per_series
+            for row in temporal.get("summary_per_series", []):
+                if row.get("drug") == drug and row.get("outcome_key") == okey:
+                    pts = row.get("quarterly", [])
+                    break
+        ic025_vals = [p.get("ic025", np.nan) if isinstance(p, dict) else np.nan for p in pts]
+        a_vals = [p.get("a", 0) if isinstance(p, dict) else 0 for p in pts]
+        if len(ic025_vals) == len(quarters):
+            ax.plot(x, ic025_vals, color="black", marker="o", markersize=4, linewidth=1.3, label="IC025")
+            for xi, yi, ai in zip(x, ic025_vals, a_vals):
+                if ai < 5 and not np.isnan(yi):
+                    ax.plot(xi, yi, marker="o", markersize=5, color="white", markeredgecolor="black", zorder=5)
+                if not np.isnan(yi):
+                    ax.annotate(str(ai), (xi, yi), textcoords="offset points", xytext=(0, 5),
+                                ha="center", fontsize=6.5, color="#333333")
+        ax.axhline(0, color="#666666", linestyle="--", linewidth=0.9)
+        ax.set_title(title, fontsize=9, fontweight="bold")
+        ax.set_ylabel("IC025 (PS)", fontsize=8)
+        ax.set_xticks(x)
+        ax.set_xticklabels(quarters, rotation=45, ha="right", fontsize=7)
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
+    fig.suptitle("Figure 5. Exploratory Quarterly Signal Stability (2023Q4-2026Q3, Open Circles: a < 5)",
+                 fontsize=10.5, fontweight="bold", y=0.98)
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    fig.savefig(FIG_DIR / "fig5_temporal_stability.pdf", dpi=300)
+    fig.savefig(FIG_DIR / "fig5_temporal_stability.png", dpi=300)
+    plt.close(fig)
 
 
 def main() -> None:
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     TAB_DIR.mkdir(parents=True, exist_ok=True)
-    mq_lin = load_json("multi_quarter_lineage.json")
-    mq_res = load_json("multi_quarter_results.json")
-    cohort = load_json("cohort_characteristics.json")
+    art_dir = Path(__file__).resolve().parents[1] / "artifacts"
+    mq_lin = load_json("multi_quarter_lineage_v2_1.json" if (art_dir / "multi_quarter_lineage_v2_1.json").exists() else "multi_quarter_lineage.json")
+    mq_res = load_json("multi_quarter_results_v2_1.json" if (art_dir / "multi_quarter_results_v2_1.json").exists() else "multi_quarter_results.json")
+    cohort = load_json("cohort_characteristics_v2_1.json" if (art_dir / "cohort_characteristics_v2_1.json").exists() else "cohort_characteristics.json")
     struct_comp = load_json("structural_comparison.json")
     triage = load_json("triage_rank_shifts.json")
     fi = load_json("fault_injection_impact.json")
+    bio_stats = load_json("audit_phase4_5_bio_stats.json")
+    temporal = load_json("temporal_stability_v2_1.json")
 
     build_fig1_architecture(mq_lin, struct_comp)
     build_fig2_forest(mq_res)
     build_fig3_route_a(struct_comp, triage)
     build_fig4_herg_and_faults(struct_comp, fi)
-    build_tables(mq_res, cohort, struct_comp, triage, fi)
+    build_fig5_temporal(temporal)
+    build_tables(mq_res, cohort, struct_comp, triage, fi, bio_stats, temporal)
     print("Built all figures and tables under manuscript/.", flush=True)
 
 

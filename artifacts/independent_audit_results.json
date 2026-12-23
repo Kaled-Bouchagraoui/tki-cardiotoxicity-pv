@@ -1,0 +1,631 @@
+{
+  "generated_utc": "2026-12-23T07:35:54.104235+00:00",
+  "freeze_commit": "fc24d944cb04c30aa8e9088ebc89deb714c8f945",
+  "freeze_tag": "milestone-2-freeze",
+  "audit_branch": "audit/milestone2-pub",
+  "original_independent_audit_totals": {
+    "PASS": 56,
+    "FAIL": 8,
+    "NOT VERIFIED": 0
+  },
+  "total_checks_consolidated": 64,
+  "totals_by_phase": {
+    "Phase 1 \u2014 Freeze": {
+      "PASS": 1,
+      "FAIL": 0,
+      "NOT VERIFIED": 0
+    },
+    "Phase 2 \u2014 Data Audit": {
+      "PASS": 24,
+      "FAIL": 0,
+      "NOT VERIFIED": 0
+    },
+    "Phase 3 \u2014 Structural Audit": {
+      "PASS": 8,
+      "FAIL": 6,
+      "NOT VERIFIED": 0
+    },
+    "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit": {
+      "PASS": 22,
+      "FAIL": 2,
+      "NOT VERIFIED": 0
+    },
+    "Phase 6 \u2014 Exploratory Temporal Stability": {
+      "PASS": 1,
+      "FAIL": 0,
+      "NOT VERIFIED": 0
+    }
+  },
+  "references_bib_audit": {
+    "PASS": 16
+  },
+  "source_register_audit_original": {
+    "PASS": 49,
+    "FAIL": 1
+  },
+  "source_register_csv_post_fix": {
+    "total_rows_incl_header": 51,
+    "bad_column_rows": [],
+    "rfc4180_clean": true
+  },
+  "original_fails_remediation_summary": {
+    "DOCUMENTED_AND_RECONCILED": 4,
+    "RESOLVED_IN_PHASE7": 4
+  },
+  "checks": [
+    {
+      "phase": "Phase 1 \u2014 Freeze",
+      "check_id": "P1_FREEZE_AND_BRANCH",
+      "status": "PASS",
+      "description": "Frozen commit fc24d944cb04c30aa8e9088ebc89deb714c8f945 tagged milestone-2-freeze on branch audit/milestone2-pub; 0 raw binaries staged.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-01_parquet_presence",
+      "status": "PASS",
+      "description": "All 12 quarterly folders (2023Q4-2026Q3) contain demo, drug, reac, outc, indi, deleted Parquet files",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-02_schema_consistency",
+      "status": "PASS",
+      "description": "Schema columns identical across all 12 quarters for all 6 tables",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-03_deleted_union_count",
+      "status": "PASS",
+      "description": "Cumulative union of distinct caseids across all 12 deleted.parquet tables matches lineage",
+      "notes": "raw_deleted_rows=58623, blank_or_null_caseids=0",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-04_raw_demo_row_count",
+      "status": "PASS",
+      "description": "Sum of raw demo.parquet rows across 12 quarters matches lineage",
+      "notes": "null_or_blank_caseid=0, null_or_blank_primaryid=0, within_q_pid_dups=0, within_q_caseid_dups=2",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-05_deleted_rows_excluded",
+      "status": "PASS",
+      "description": "Count of raw demo rows excluded by cumulative DELETE union matches lineage",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-06_duplicate_rows_removed",
+      "status": "PASS",
+      "description": "Count of cross-quarter duplicate rows removed matches lineage",
+      "notes": "top_rank_ties_resolved_by_source_quarter_desc=123",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-07_reproduce_4224973",
+      "status": "PASS",
+      "description": "Independently reproduced deduplicated case count equals 4,224,973",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-08_global_uniqueness",
+      "status": "PASS",
+      "description": "Retained table satisfies total == distinct caseid == distinct primaryid",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-09_zero_deleted_retained",
+      "status": "PASS",
+      "description": "Zero retained caseids appear in union of all 12 deleted.parquet tables",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-10_stored_dedup_parquet_exact_match",
+      "status": "PASS",
+      "description": "Freshly computed (caseid, primaryid, source_quarter) matches stored pooled_m2/demo_dedup_all.parquet identically",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-11_pipeline_join_key_check",
+      "status": "PASS",
+      "description": "Verify multi_quarter_pipeline.py joins DRUG/REAC/OUTC/INDI on composite (primaryid, source_quarter) rather than primaryid alone",
+      "notes": "raw_demo_cross_q_pid_collisions=132, raw_demo_pid_diff_caseid=0, any_child_table_extra_rows_if_pid_only=True",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-12_primaryid_cross_quarter_collisions",
+      "status": "PASS",
+      "description": "Quantify cross-quarter primaryid collisions in raw DEMO and child tables (DRUG/REAC/OUTC/INDI)",
+      "notes": "Even if primaryids repeat across quarters (FAERS re-issues/carries same primaryid or ties), composite (primaryid, source_quarter) prevents cross-quarter inflation of child records.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-13_pid_only_vs_composite_sensitivity",
+      "status": "PASS",
+      "description": "Sensitivity check of primaryid-only vs composite (primaryid, source_quarter) impact on core PS broad tables",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-14_outcome_totals_pooled",
+      "status": "PASS",
+      "description": "Pooled distinct case counts match multi_quarter_lineage.json across all 12 outcome definitions",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-15_per_tki_ps_case_counts",
+      "status": "PASS",
+      "description": "Per-TKI PS case counts match cohort_characteristics.json for all 8 TKIs",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_primary_ps_full_faers",
+      "status": "PASS",
+      "description": "Stratum pooled_primary_ps_full_faers: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_ss_full_faers",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_ss_full_faers: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_all8_tki",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_all8_tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_cml_6tki",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_cml_6tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_rcc_2tki",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_rcc_2tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_cml_indi_restricted",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_cml_indi_restricted: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-stratum_pooled_sens_ps_rcc_indi_restricted",
+      "status": "PASS",
+      "description": "Stratum pooled_sens_ps_rcc_indi_restricted: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-16_total_result_rows_all_7_strata",
+      "status": "PASS",
+      "description": "Total rows across all 7 strata match independent recalculation with zero discrepancies",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 2 \u2014 Data Audit",
+      "check_id": "P2-17_ps_exposure_overlap_and_unmatched_prod_ai",
+      "status": "PASS",
+      "description": "Check cases with multiple TKI PS drugs and any uncaptured prod_ai strings containing a canonical TKI name",
+      "notes": "Combination products or unmapped strings containing TKI INN substring are documented for transparency; exact synonym dictionary matches Protocol.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-00_FILE_SHA256_LINEAGE",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-01_KLIFS_KINASE_LIST_API",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-02_KLIFS_85RES_POCKET_RETRIEVAL",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-03_KLIFS_HUMAN_SPECIES_COVERAGE",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "DOCUMENTED_AND_RECONCILED",
+      "phase7_resolution_note": "fetch_structures.py now queries both Human ABL1 (kinase_ID=392) and Mouse Abl1 (kinase_ID=532); 1IEP and 3OXZ explicitly annotated as Mus musculus P00520 in structural_comparison.json, Table 3, PROTOCOL v2.1, and manuscript."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-03B_KLIFS_METADATA_RESOLUTION_QUIRK",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-03C_M2_MISSING_KLIFS_ANNOTATIONS",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "RESOLVED_IN_PHASE7",
+      "phase7_resolution_note": "Rebuilt structural_comparison.json populates live KLIFS kinase_ID, species, structure_ID, resolution, DFG, and aC_helix annotations for all 8/8 Route A PDBs."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-04_PDB_CHAIN_LIGAND_CCD_AUDIT",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-04B_ORGANISM_UNIPROT_CONCORDANCE",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "DOCUMENTED_AND_RECONCILED",
+      "phase7_resolution_note": "1IEP and 3OXZ verified as Mouse Abl1 (P00520) with 85/85 identical KLIFS pocket sequence residues vs. Human ABL1 (P00519); disclosed explicitly in Table 3 and manuscript Methods/Limitations."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-05_WHOLE_DOMAIN_REPRO_VS_M2",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-06_CENTROID_10A_CUTOFF_SENSITIVITY",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "RESOLVED_IN_PHASE7",
+      "phase7_resolution_note": "Fixed route_a_kinases.py default cutoff_from_centroid_A=None (exact all-receptor heavy-atom distances). Rebuilt structural_comparison.json and triage_rank_shifts.json match Phase 3 exact values identically (1IEP 45->54, 3CS9 43->45, 3OXZ 58->66, 3UE4 0->1, 4AG8 1->2 at whole-domain s=0.75)."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-07_GEOM_10P5A_VS_ACTUAL_KLIFS_DFG",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "DOCUMENTED_AND_RECONCILED",
+      "phase7_resolution_note": "route_a_kinases.py now outputs geometric_heuristic_mismatch_vs_klifs alongside actual KLIFS DFG annotations (3UE4 and 4WA9 are KLIFS DFG=out-like, not DFG-in; heuristic limitation documented explicitly)."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-07B_KDR_TYPE_LABEL_VS_KLIFS_DFG",
+      "status": "FAIL",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "DOCUMENTED_AND_RECONCILED",
+      "phase7_resolution_note": "4AGD (sunitinib) and 4AG8 (axitinib) explicitly annotated as KLIFS DFG=out / aC_helix=in while retaining historical label reference in Table 3 and explaining ATP/hinge-proximal low clash counts."
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-08_POCKET_VS_DOMAIN_ALIGNMENT_IMPACT",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 3 \u2014 Structural Audit",
+      "check_id": "STR-09_ROUTE_B_HERG_KLIFS_SEPARATION",
+      "status": "PASS",
+      "description": "",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_IMATINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for imatinib (CHEMBL941) vs Milestone 2 exact-nM IC50 count=0",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL941 (censored IC50=0, other types/units={'IC50': 1, 'Ki': 1})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_DASATINIB",
+      "status": "FAIL",
+      "description": "ChEMBL hERG (CHEMBL240) audit for dasatinib (CHEMBL1421) vs Milestone 2 exact-nM IC50 count=0",
+      "notes": "Related ChEMBL form(s) contain 8 additional hERG records not under CHEMBL1421: {'CHEMBL5416410': 8} (all-linked exact-nM IC50=4)",
+      "phase7_remediation_status": "RESOLVED_IN_PHASE7",
+      "phase7_resolution_note": "All-linked ChEMBL form CHEMBL5416410 (8 hERG records, 4 exact-nM IC50: 14300, 15848.93, 50118.72, 50118.72 nM) added to structural_comparison.json, Figure 4A, Table 5, source_register.csv S17, and manuscript."
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_NILOTINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for nilotinib (CHEMBL255863) vs Milestone 2 exact-nM IC50 count=3",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL255863 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 3, 'pIC50': 1})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_PONATINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for ponatinib (CHEMBL1171837) vs Milestone 2 exact-nM IC50 count=2",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1171837 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 2})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_BOSUTINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for bosutinib (CHEMBL288441) vs Milestone 2 exact-nM IC50 count=1",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL288441 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 1, 'Inhibition': 2})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_ASCIMINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for asciminib (CHEMBL4208229) vs Milestone 2 exact-nM IC50 count=1",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL4208229 (censored IC50=1, other types/units={'IC50': 2, 'Inhibition': 2})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_SUNITINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for sunitinib (CHEMBL535) vs Milestone 2 exact-nM IC50 count=5",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL535 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 5})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4A_CHEMBL_HERG_AXITINIB",
+      "status": "PASS",
+      "description": "ChEMBL hERG (CHEMBL240) audit for axitinib (CHEMBL1289926) vs Milestone 2 exact-nM IC50 count=0",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1289926 (censored IC50=0, other types/units={'AC50': 1})",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4B_BIB_TOTAL",
+      "status": "PASS",
+      "description": "All 16 entries in references.bib verified live",
+      "notes": "Individual entry details in artifacts/source_claim_audit.json",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P4B_SOURCE_REGISTER_TOTAL",
+      "status": "FAIL",
+      "description": "All 50 entries in docs/source_register.csv verified live",
+      "notes": "4 CSV formatting issue(s) detected (unquoted commas in URL fields S12-S15). Details in artifacts/source_claim_audit.json",
+      "phase7_remediation_status": "RESOLVED_IN_PHASE7",
+      "phase7_resolution_note": "Quoted PubChem URL fields containing commas in S12-S15; verified 51 rows with 0 malformed lines; updated S16-S19 and S45-S48 with all-linked ChEMBL hERG counts."
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5A_EXACT_PERM_ABL1",
+      "status": "PASS",
+      "description": "Independent exact permutation reproduction for ABL1 (k=6, n_perm=720)",
+      "notes": "Matches triage_rank_shifts.json exactly.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5A_EXACT_PERM_KDR",
+      "status": "PASS",
+      "description": "Independent exact permutation reproduction for KDR (k=2, n_perm=2)",
+      "notes": "Matches triage_rank_shifts.json exactly; KDR (k=2) stays strictly descriptive (p=1.0).",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5A_NO_COMPOSITE_AND_STRAT",
+      "status": "PASS",
+      "description": "Verify composite_score_created==false and ABL1 Type I/II clash means match",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-01",
+      "status": "PASS",
+      "description": "Reproduce FI-01 mitigated and unmitigated behavior",
+      "notes": "direct_production_guard (verify_sha256)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-02",
+      "status": "PASS",
+      "description": "Reproduce FI-02 mitigated and unmitigated behavior",
+      "notes": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline SQL dedup)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-03",
+      "status": "PASS",
+      "description": "Reproduce FI-03 mitigated and unmitigated behavior",
+      "notes": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline DELETE exclusion SQL)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-04",
+      "status": "PASS",
+      "description": "Reproduce FI-04 mitigated and unmitigated behavior",
+      "notes": "synthetic_posthoc_count_check (does NOT test real-world role_cod misreporting)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-05",
+      "status": "PASS",
+      "description": "Reproduce FI-05 mitigated and unmitigated behavior",
+      "notes": "direct_production_guard (assert_klifs_eligible)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-06",
+      "status": "PASS",
+      "description": "Reproduce FI-06 mitigated and unmitigated behavior",
+      "notes": "direct_production_guard (compute_disproportionality zero-cell segregation)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-07",
+      "status": "PASS",
+      "description": "Reproduce FI-07 mitigated and unmitigated behavior",
+      "notes": "direct_production_guard (compute_disproportionality input validation)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5B_FI-08",
+      "status": "PASS",
+      "description": "Reproduce FI-08 mitigated and unmitigated behavior",
+      "notes": "synthetic_threshold_check (RMSD jump > 2.0 A on toy 20-point cloud; does NOT invoke route_a_kinases mmCIF correspondence guard)",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5C_RECOMPUTE_480_STATS",
+      "status": "PASS",
+      "description": "Independently recompute ROR, PRR, Pearson chi2, p-value, IC, IC025, IC975, exact Gamma IC025 for all 480 rows",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5C_MULTIPLE_COMPARISONS",
+      "status": "PASS",
+      "description": "Compute descriptive BH-FDR q-values and Bonferroni p-values across 24, 48, 96, and 480-row families",
+      "notes": "Multiple-comparison correction does not remove spontaneous reporting bias; reported strictly as descriptive sensitivity.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 4 & 5 \u2014 Bioactivity, Source & Stats Audit",
+      "check_id": "P5C_SPARSE_EVENT_AUDIT",
+      "status": "PASS",
+      "description": "Quantify sparse-event cells (a=0, 1<=a<=4, E<5, wide CI ratio>10) across all 480 rows and 24 core cardiac tests",
+      "notes": "",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    },
+    {
+      "phase": "Phase 6 \u2014 Exploratory Temporal Stability",
+      "check_id": "P6_TEMPORAL_PARTITION_AND_EXPLORATORY",
+      "status": "PASS",
+      "description": "Exact partition across 12 quarters (672 rows) and 4 annual buckets (224 rows) summing to 4,224,973; all outputs labeled EXPLORATORY.",
+      "phase7_remediation_status": "NOT_APPLICABLE",
+      "phase7_resolution_note": ""
+    }
+  ]
+}

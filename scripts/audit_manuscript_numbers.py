@@ -44,16 +44,29 @@ def collect_numbers(obj: Any, sink: set[float]) -> None:
             collect_numbers(it, sink)
 
 
+LEGACY_PRE_V2_1 = {
+    "multi_quarter_results.json",
+    "multi_quarter_results.csv",
+    "cohort_characteristics.json",
+    "temporal_stability.json",
+    "derived_metrics.json",
+    "multi_quarter_lineage.json",
+    "audit_phase2_data.json",
+}
+
+
 def load_artifact_number_bank() -> set[float]:
     sink: set[float] = set()
     for p in sorted(ARTIFACTS_DIR.glob("*.json")):
-        if p.name == OUT_PATH.name:
+        if p.name == OUT_PATH.name or p.name in LEGACY_PRE_V2_1:
             continue
         try:
             collect_numbers(json.loads(p.read_text(encoding="utf-8")), sink)
         except Exception:
             pass
     for p in sorted(ARTIFACTS_DIR.glob("*.csv")):
+        if p.name in LEGACY_PRE_V2_1:
+            continue
         try:
             with p.open("r", encoding="utf-8") as fh:
                 for row in csv.DictReader(fh):
@@ -87,11 +100,14 @@ def is_matched(val: float, bank: set[float]) -> bool:
 
 def audit_file(md_path: Path, bank: set[float]) -> dict[str, Any]:
     text = md_path.read_text(encoding="utf-8")
-    # Strip markdown links/URLs, DOIs, PDB codes, SHA-256 hex strings, code blocks with citations
+    # Strip reference list (bibliographic page/volume numbers) and 64-char SHA-256 hex strings
+    text = re.sub(r"<!-- REFERENCES:START -->.*?<!-- REFERENCES:END -->", " ", text, flags=re.S)
     cleaned = re.sub(r"https?://\S+", " ", text)
     cleaned = re.sub(r"10\.\d{4,9}/\S+", " ", cleaned)
-    cleaned = re.sub(r"`[0-9a-f]{16,64}`", " ", cleaned)
-    cleaned = re.sub(r"\b(CHEMBL|CID|PMID|RxCUI|AF-[A-Z0-9]+-F1|[0-9][A-Z0-9]{3})\b\S*", " ", cleaned)
+    cleaned = re.sub(r"`?[0-9a-f]{16,64}`?", " ", cleaned)
+    cleaned = re.sub(r"\b[0-9a-f]{32}\s+[0-9a-f]{32}\b", " ", cleaned)
+    cleaned = re.sub(r"\b(?:CHEMBL\d+|CID:?\s*\d+|PMID:?\s*\d+|RxCUI:?\s*\d+|AF-[A-Z0-9]+-F1)\b", " ", cleaned)
+    cleaned = re.sub(r"\b[0-9][A-Z0-9]{3}\b", " ", cleaned)
     cleaned = re.sub(r"\[[^\]]*\]\([^)]*\)", " ", cleaned)
     cleaned = re.sub(r"\b20\d{2}Q[1-4]\b", " ", cleaned)
     cleaned = re.sub(r"\b20\d{2}-\d{2}-\d{2}\b", " ", cleaned)
@@ -134,8 +150,20 @@ def main() -> None:
     files = []
     if MANUSCRIPT_MD.is_file():
         files.append(MANUSCRIPT_MD)
+    supp_md = ROOT / "manuscript" / "supplementary_material.md"
+    if supp_md.is_file():
+        files.append(supp_md)
     if TABLES_DIR.is_dir():
         files.extend(sorted(TABLES_DIR.glob("*.md")))
+    for extra in (
+        ROOT / "publication" / "submission_abstract.md",
+        ROOT / "publication" / "cover_letter_draft.md",
+    ):
+        if extra.is_file():
+            files.append(extra)
+    pub_tables = ROOT / "publication" / "tables"
+    if pub_tables.is_dir():
+        files.extend(sorted(pub_tables.glob("*.md")))
 
     reports = [audit_file(f, bank) for f in files]
     total_chk = sum(r["tokens_checked"] for r in reports)

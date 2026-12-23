@@ -89,3 +89,26 @@ Chronological record of scientific, methodological, and engineering decisions du
 - **Context:** Initial `scripts/fetch_all_quarters.py` used `ROOT = Path(__file__).resolve().parents[2]` (writing to `scratch/data/raw/` instead of `tki-cardiotoxicity-pv/data/raw/`) and wiped partial `.part` files on DNS `curl rc=6` exhaustion.
 - **Decision:** Corrected `ROOT = parents[1]`, preserved partial `faers_ascii_2024q1.zip.part`, updated retry logic so only CRC/zlib failures trigger clean restarts from byte 0, and relaunched with verified `2026Q3` pre-seeded.
 
+## D025 — Pre-Publication Freeze and Independent Multi-Agent Audit (2026-12-23)
+- **Context:** Prior to publication-grade submission, Milestone 2 was frozen at commit `fc24d944cb04c30aa8e9088ebc89deb714c8f945` (tag `milestone-2-freeze`, branch `audit/milestone2-pub`, manifest `artifacts/freeze_manifest.json`) and audited independently across data SQL, structural alignment, ChEMBL/sources, statistics/fault-injection, and exploratory temporal stability.
+- **Decision:** Preserved all original `PASS`/`FAIL`/`NOT VERIFIED` findings verbatim (`56 PASS`, `8 FAIL`, `0 NOT VERIFIED`) in `artifacts/independent_audit_results.json` and `artifacts/independent_audit_report.md` without hiding defects.
+
+## D026 — Removal of `10.0 A` Centroid Cutoff Bug and Addition of KLIFS 85-Residue Pocket Mode (2026-12-23)
+- **Context:** Phase 3 audit (`STR-06`) identified that `count_bondi_clashes` clipped clashes in 29 evaluations because 5 co-crystallized ligands exceed `10.0 A` radius from centroid (`1IEP` `11.321 A`, `3UE4` `10.903 A`, `3OXZ` `10.844 A`, `3CS9` `10.172 A`, `2GQG` `10.114 A`).
+- **Decision:** Changed `cutoff_from_centroid_A` default in `src/structural_layer/route_a_kinases.py` to `None` (exact all-receptor distances), added normalized clash metrics (`clash_pairs_per_heavy_atom`, `clashing_ligand_atoms_pct`, `sum_vdw_overlap_A`), implemented dual-mode KLIFS 85-residue pocket alignment alongside whole-domain alignment, and rebuilt `artifacts/structural_comparison.json` and `artifacts/triage_rank_shifts.json`.
+
+## D027 — Live KLIFS `DFG`, `aC_helix`, and Species Reconciliation (2026-12-23)
+- **Context:** Phase 3 audit (`STR-03`, `STR-03C`, `STR-04B`, `STR-07`, `STR-07B`) found `null` KLIFS annotations in Milestone 2 outputs, *Mus musculus* species for `1IEP`/`3OXZ` (`P00520`, KLIFS `kinase_ID=532`), `DFG=out-like` for `3UE4`/`4WA9` (called `DFG-in_like` by the `10.5 A` heuristic), and `DFG=out`/`aC_helix=in` for KDR `4AGD`/`4AG8` (labeled `Type I`).
+- **Decision:** Updated `fetch_structures.py` to query both Human `392` and Mouse `532` (plus KDR `485`) with explicit preferred chains (`3CS9` chain A, `4WA9` chain B), populated live annotations for all 8/8 PDBs, and flagged heuristic-vs-KLIFS mismatches explicitly in code and manuscript.
+
+## D028 — All-Linked ChEMBL hERG Records and `source_register.csv` RFC-4180 Fix (2026-12-23)
+- **Context:** Phase 4A found that dasatinib parent `CHEMBL1421` has `0` hERG records, whereas linked child form `CHEMBL5416410` carries `8` records (`4` exact-nM `IC50`: `14300.0`–`50118.72 nM`, median `32.98 uM`). Phase 4B found unquoted commas in PubChem URLs `S12`–`S15` breaking naive CSV parsing.
+- **Decision:** Quoted URLs `S12`–`S15`, updated `S16`–`S19`/`S45`–`S48`, populated `structural_comparison.json` and Figure 4A with all-linked exact-nM `IC50` coverage (`6/8` TKIs), and added the complete 33-row assay-level table (`Table 5`).
+
+## D029 — Multiplicity, Sparsity, Synthetic Benchmark Scope, and Exploratory Temporal Stability (2026-12-23)
+- **Context:** Phases 5 and 6 quantified multiple-comparison sensitivities (core `24`: raw `15`, BH-FDR `15`, Bonferroni `12`), sparse-event rates (`48.75%` of `480` rows have `a<5`), Group 8 guard scope (`4` production unit guards vs. `4` synthetic checks), and quarterly/annual `PS` temporal persistence (`artifacts/temporal_stability.json`).
+- **Decision:** Reported all temporal analyses strictly as `EXPLORATORY`, disclosed multiplicity/sparsity limits and `prod_ai` uncaptured variants (`102` `PS` cases), and recorded `FI-01`–`FI-08` guard scope verbatim in Table 4 and Methods/Discussion.
+
+## D030 — Single-Source Derived Metrics and Publication Asset Rebuild (2026-12-23)
+- **Decision:** Created `artifacts/derived_metrics.json` via `scripts/build_audit_synthesis.py` so derived ratios, fold changes, and attenuations trace programmatically to executed JSON artifacts, updated `scripts/build_publication_assets.py` (B&W Figures 1–4, Tables 1–6), and re-audited all manuscript numbers via `scripts/audit_manuscript_numbers.py`.
+

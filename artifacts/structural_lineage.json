@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T16:24:14.165574+00:00",
+  "generated_utc": "2026-12-23T07:34:34.622869+00:00",
   "afdb_release": "v6",
   "files": [
     {
@@ -8,7 +8,7 @@
       "reused": true,
       "size_bytes": 1030474,
       "sha256": "02acc81440ec671725bb7cea2aa95daa97d8cf17bad350bd443d76af8e1e5443",
-      "verified_utc": "2026-12-22T16:24:14.063810+00:00"
+      "verified_utc": "2026-12-23T07:34:34.556505+00:00"
     },
     {
       "url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.json",
@@ -16,7 +16,7 @@
       "reused": true,
       "size_bytes": 3640814,
       "sha256": "521524c73a4fa29a5db016071318652ef12043f5e07b59578319b2f68b096781",
-      "verified_utc": "2026-12-22T16:24:14.077520+00:00"
+      "verified_utc": "2026-12-23T07:34:34.566274+00:00"
     },
     {
       "url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-model_v6.cif",
@@ -24,7 +24,7 @@
       "reused": true,
       "size_bytes": 1280240,
       "sha256": "c915d5ab49bb3a3378ec4873222761ade9c43372998bebab999814267e7c9bc4",
-      "verified_utc": "2026-12-22T16:24:14.083728+00:00"
+      "verified_utc": "2026-12-23T07:34:34.570521+00:00"
     },
     {
       "url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-predicted_aligned_error_v6.json",
@@ -32,7 +32,7 @@
       "reused": true,
       "size_bytes": 5357398,
       "sha256": "d37a2e9a2d40fd307169dd34340e37221e87127ac5a0ea28cf4ffb4435772a1f",
-      "verified_utc": "2026-12-22T16:24:14.101845+00:00"
+      "verified_utc": "2026-12-23T07:34:34.582819+00:00"
     },
     {
       "url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-model_v6.cif",
@@ -40,7 +40,7 @@
       "reused": true,
       "size_bytes": 1060877,
       "sha256": "e09a69766c0fc60c3f5fee9124f64e01f16f98b59c641dd5e8c0d6d253b42970",
-      "verified_utc": "2026-12-22T16:24:14.109347+00:00"
+      "verified_utc": "2026-12-23T07:34:34.588972+00:00"
     },
     {
       "url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-predicted_aligned_error_v6.json",
@@ -48,7 +48,7 @@
       "reused": true,
       "size_bytes": 3872955,
       "sha256": "8144b5aafe8ed046606369dbf0f1fc65b61e61697d47acda3a2c7afdaa00d31b",
-      "verified_utc": "2026-12-22T16:24:14.121415+00:00"
+      "verified_utc": "2026-12-23T07:34:34.599501+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/1IEP.cif",
@@ -56,7 +56,7 @@
       "reused": true,
       "size_bytes": 526113,
       "sha256": "0929a6fae4aa67875ed0c8d06b650f0a4ec7bb104011abfc7c8ee402c672ca27",
-      "verified_utc": "2026-12-22T16:24:14.126391+00:00"
+      "verified_utc": "2026-12-23T07:34:34.601667+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/2GQG.cif",
@@ -64,7 +64,7 @@
       "reused": true,
       "size_bytes": 538171,
       "sha256": "811b5256aa68712b6b6cc0f61f64438b1d2a1d7dbec121e84e6d621d7e3802b3",
-      "verified_utc": "2026-12-22T16:24:14.130057+00:00"
+      "verified_utc": "2026-12-23T07:34:34.604845+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/3CS9.cif",
@@ -72,7 +72,7 @@
       "reused": true,
       "size_bytes": 900805,
       "sha256": "78d740d81dc4c7f922b77bc388c4711f9ebb99ef37a3657674fcc4ccca5e391a",
-      "verified_utc": "2026-12-22T16:24:14.135004+00:00"
+      "verified_utc": "2026-12-23T07:34:34.607400+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/3OXZ.cif",
@@ -80,7 +80,7 @@
       "reused": true,
       "size_bytes": 279518,
       "sha256": "f14a10a3bbc84de5b0ca78212ea2c05361384b170f5fa1076f7ff3e3a7c391bd",
-      "verified_utc": "2026-12-22T16:24:14.138688+00:00"
+      "verified_utc": "2026-12-23T07:34:34.609109+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/3UE4.cif",
@@ -88,7 +88,7 @@
       "reused": true,
       "size_bytes": 887231,
       "sha256": "b3f42f42759f1001425969718310c4a5ef6b0bfc1a1c5a8e0fcda6695510aab8",
-      "verified_utc": "2026-12-22T16:24:14.143027+00:00"
+      "verified_utc": "2026-12-23T07:34:34.611921+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/4WA9.cif",
@@ -96,7 +96,7 @@
       "reused": true,
       "size_bytes": 892166,
       "sha256": "37f4ddf0d249d79d24fe903038df125a0ede978617de2cb4a3c99ec771945c1e",
-      "verified_utc": "2026-12-22T16:24:14.146958+00:00"
+      "verified_utc": "2026-12-23T07:34:34.614787+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/4AGD.cif",
@@ -104,7 +104,7 @@
       "reused": true,
       "size_bytes": 315501,
       "sha256": "c863dbad8cdd4a4d2cd072588011b2b9bf5f53a47bfd278cb2b0acec1d01e2ea",
-      "verified_utc": "2026-12-22T16:24:14.150240+00:00"
+      "verified_utc": "2026-12-23T07:34:34.617158+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/4AG8.cif",
@@ -112,7 +112,7 @@
       "reused": true,
       "size_bytes": 328834,
       "sha256": "f6dcf723fdf2165887a22147697791a4f43bbdc7f006fe530c127fa52b52e835",
-      "verified_utc": "2026-12-22T16:24:14.153968+00:00"
+      "verified_utc": "2026-12-23T07:34:34.619771+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/5VA1.cif",
@@ -120,7 +120,7 @@
       "reused": true,
       "size_bytes": 491508,
       "sha256": "e2f4b10d564896e2bd56e7de245a7a09007037329b3fa477abc07a92bd41afcf",
-      "verified_utc": "2026-12-22T16:24:14.158379+00:00"
+      "verified_utc": "2026-12-23T07:34:34.620851+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/5VA2.cif",
@@ -128,7 +128,7 @@
       "reused": true,
       "size_bytes": 493914,
       "sha256": "734a6214f786327140ceb33a7bfd8dde0fbda3382862f6fb2c709e1b45bf3e7e",
-      "verified_utc": "2026-12-22T16:24:14.161486+00:00"
+      "verified_utc": "2026-12-23T07:34:34.622869+00:00"
     },
     {
       "url": "https://files.rcsb.org/download/5VA3.cif",
@@ -136,7 +136,7 @@
       "reused": true,
       "size_bytes": 491424,
       "sha256": "0692bd36dd0146ffa875946e03f5711127f52d71c645b120873fdac04e536d80",
-      "verified_utc": "2026-12-22T16:24:14.165574+00:00"
+      "verified_utc": "2026-12-23T07:34:34.622869+00:00"
     }
   ]
 }

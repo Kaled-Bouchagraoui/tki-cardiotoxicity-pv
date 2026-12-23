@@ -1,0 +1,126 @@
+{
+  "created_utc": "2026-12-23T07:19:04.726332+00:00",
+  "git_commit": "fc24d944cb04c30aa8e9088ebc89deb714c8f945",
+  "git_tag": "milestone-2-freeze",
+  "git_branch": "audit/milestone2-pub",
+  "git_status_at_freeze": "",
+  "python_version": "3.12.10",
+  "python_executable": "CPython",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "colorama": "0.4.6",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "duckdb": "2.0.1",
+    "fonttools": "4.69.1",
+    "gemmi": "0.7.5",
+    "idna": "3.22",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pandas": "3.1.2",
+    "pillow": "13.0.0",
+    "pluggy": "1.7.0",
+    "pyarrow": "27.0.0",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.4",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "requests": "2.34.2",
+    "scipy": "1.18.1",
+    "tki-cardiotoxicity-pv": "0.1.0",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.1"
+  },
+  "artifact_checksums_sha256": {
+    "artifacts/added_tkis_preflight.json": {
+      "sha256": "eb6dd5c1b8dc3a9cad27c118333602216d410891fe1dc2b46f716fd2c3cae763",
+      "size_bytes": 19017
+    },
+    "artifacts/cohort_characteristics.json": {
+      "sha256": "830659c9a6d89a4a9aa35848c623f18979f205d3ee353f9937f45065fa1994a9",
+      "size_bytes": 4818
+    },
+    "artifacts/fault_injection_impact.json": {
+      "sha256": "4083baf757de8db9947717c910a83120e068f5ed99c52cc10ecd31cc60e46915",
+      "size_bytes": 3727
+    },
+    "artifacts/input_lineage.json": {
+      "sha256": "27cfe23403d435cd3443f63e02ea891135a28af71b07c7a8a4e541ae23257d07",
+      "size_bytes": 16075
+    },
+    "artifacts/manuscript_number_audit.json": {
+      "sha256": "8284913ef6c2f66bcb2ff8c509718cb36c0778f5aba0a4ba039cd885d09b2d70",
+      "size_bytes": 1652
+    },
+    "artifacts/multi_quarter_lineage.json": {
+      "sha256": "b23b83fbfc9a4ea73d4e31821a6ee0a593c8beffe053ac109accf7363a512bc1",
+      "size_bytes": 2780
+    },
+    "artifacts/multi_quarter_results.csv": {
+      "sha256": "1dc710d86256a4f68163a222c5cbf4a89b219e0252c271a91b62bd420bad45ea",
+      "size_bytes": 238310
+    },
+    "artifacts/multi_quarter_results.json": {
+      "sha256": "1624c1b772fb31952451c77f3ec12b344c1555dee685127d1dc01b9a6b6d4858",
+      "size_bytes": 612812
+    },
+    "artifacts/pilot_results.csv": {
+      "sha256": "07ff6359e35f025d0200d5de583ceca1949ea2403d849a2bfca8d7ece70ff8d2",
+      "size_bytes": 55919
+    },
+    "artifacts/pilot_results.json": {
+      "sha256": "9a81c3cdeafbc026ad8f2bb5821a1d88661b155b3db3c0e48a235c9a0f6af8d8",
+      "size_bytes": 149325
+    },
+    "artifacts/preflight_report.json": {
+      "sha256": "77d27043562fb9c8df8c36baf6cca02cfb228cb284c651aa831e3ddde4a7526e",
+      "size_bytes": 51083
+    },
+    "artifacts/schema_drift_audit.json": {
+      "sha256": "170c3ec555abc5422fa82540b0c8c22a3be51647eb5938fa2735e91cce4a3f25",
+      "size_bytes": 2188
+    },
+    "artifacts/structural_comparison.json": {
+      "sha256": "a6eacfc382a1897840030649a444449027d41562b2e5a9fca39928557028a466",
+      "size_bytes": 39331
+    },
+    "artifacts/structural_lineage.json": {
+      "sha256": "7e2073fb20a8a1000586b00bf179287189ee88230ed53eacdc578d8fa0b6ba86",
+      "size_bytes": 7530
+    },
+    "artifacts/triage_rank_shifts.json": {
+      "sha256": "c50f65783c063d1ba7fe3359fdd20c97df91a3207c3e16831c9cb52e5cf9913f",
+      "size_bytes": 8609
+    },
+    "artifacts/verification_results.json": {
+      "sha256": "3c1878ddbf08fdd95eb15758058233e4fb392d2d76a498a0f5ccd634bf0536a4",
+      "size_bytes": 27883
+    },
+    "manuscript/manuscript.md": {
+      "sha256": "8cbdcce885029d80cf31d9a1ae9e6076a927f28a778a6a17eb588fa19402d33a",
+      "size_bytes": 22904
+    },
+    "manuscript/tables/table1_cohort_characteristics.md": {
+      "sha256": "91b88af9627e5fc9ad1028e7bef6170823d4028f9ef6e7c3711eada9ab088801",
+      "size_bytes": 670
+    },
+    "manuscript/tables/table2_primary_disproportionality.md": {
+      "sha256": "705c5132f743b88d5e919a0c0307fd43999f192a2ceaa25bb8d5611a61e1ff0c",
+      "size_bytes": 6437
+    },
+    "manuscript/tables/table3_structural_comparability.md": {
+      "sha256": "6905e25996350c060c1b4b50b6f36fbb00d228f19092ae54d425350cb9150ee5",
+      "size_bytes": 905
+    },
+    "manuscript/tables/table4_fault_injection.md": {
+      "sha256": "cf4d1baec885290f5f4adb15433522b6337d712d74fc109cf5508484fe1c0ff6",
+      "size_bytes": 1826
+    }
+  },
+  "raw_binaries_staged": false
+}

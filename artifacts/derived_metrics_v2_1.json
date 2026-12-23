@@ -1,0 +1,2103 @@
+{
+  "generated_utc": "2026-12-23T08:52:51.389125+00:00",
+  "purpose": "v2.1-only derived ratios, multiplicity, sparsity, temporal and normalization summaries.",
+  "deduplication": {
+    "raw_demo_rows": 4893575,
+    "deleted_rows_excluded": 27088,
+    "deleted_pct_of_raw": 0.55,
+    "duplicates_removed": 641514,
+    "duplicates_pct_of_raw": 13.11,
+    "retained_unique_cases": 4224973,
+    "retained_pct_of_raw": 86.34,
+    "deleted_distinct_caseids": 58402
+  },
+  "normalization_v2_1": {
+    "ps_cases_added_per_drug": {
+      "IMATINIB": 0,
+      "DASATINIB": 0,
+      "NILOTINIB": 4,
+      "PONATINIB": 97,
+      "BOSUTINIB": 0,
+      "ASCIMINIB": 0,
+      "SUNITINIB": 1,
+      "AXITINIB": 0
+    },
+    "ps_cases_added_total": 102,
+    "all8_ps_total_v2_1": 23456,
+    "ps_cases_added_pct_of_all8_v2_1": 0.43,
+    "result_rows_total": 480,
+    "result_rows_with_changed_2x2_vs_v2_0": 336
+  },
+  "pv_attenuations": {
+    "asciminib_aoe_ror_full": 4.024558911447095,
+    "asciminib_aoe_ror_cml_indi": 1.1276562358452717,
+    "asciminib_aoe_ror_pct_attenuation": -71.98,
+    "nilotinib_aoe_ror_full": 11.263226937341242,
+    "nilotinib_aoe_ror_cml_indi": 4.742688188184921,
+    "nilotinib_aoe_ror_pct_attenuation": -57.89,
+    "nilotinib_qt_ror_full": 11.714281362187396,
+    "nilotinib_qt_ror_cml_indi": 15.62852951961863,
+    "nilotinib_qt_ror_pct_change": 33.41
+  },
+  "multiplicity": {
+    "core_24_broad_cardiac_ps": {
+      "tests": [
+        {
+          "drug": "IMATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.3419397820246503,
+          "bh_fdr_q": 0.39078832231388605,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "DASATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.02814333724922585,
+          "bh_fdr_q": 0.045029339598761355,
+          "bonferroni_p": 0.6754400939814204
+        },
+        {
+          "drug": "NILOTINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 1.650115714954719e-105,
+          "bh_fdr_q": 1.9801388579456626e-104,
+          "bonferroni_p": 3.960277715891325e-104
+        },
+        {
+          "drug": "PONATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.23337555539589022,
+          "bh_fdr_q": 0.28005066647506827,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "BOSUTINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.20234681528876772,
+          "bh_fdr_q": 0.26979575371835696,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "ASCIMINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.024493342542049764,
+          "bh_fdr_q": 0.041988587214942454,
+          "bonferroni_p": 0.5878402210091943
+        },
+        {
+          "drug": "SUNITINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.7080799698323756,
+          "bh_fdr_q": 0.7231739313247534,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "AXITINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "chi2_p_value": 0.018460413569218324,
+          "bh_fdr_q": 0.034080763512403064,
+          "bonferroni_p": 0.4430499256612398
+        },
+        {
+          "drug": "IMATINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 4.11131704085045e-23,
+          "bh_fdr_q": 1.9734321796082158e-22,
+          "bonferroni_p": 9.86716089804108e-22
+        },
+        {
+          "drug": "DASATINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 7.445603721962755e-05,
+          "bh_fdr_q": 0.0001489120744392551,
+          "bonferroni_p": 0.0017869448932710612
+        },
+        {
+          "drug": "NILOTINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 5.684702655377474e-11,
+          "bh_fdr_q": 1.3643286372905938e-10,
+          "bonferroni_p": 1.3643286372905938e-09
+        },
+        {
+          "drug": "PONATINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 5.3752221704873395e-15,
+          "bh_fdr_q": 1.433392578796624e-14,
+          "bonferroni_p": 1.2900533209169616e-13
+        },
+        {
+          "drug": "BOSUTINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 8.016269417362644e-17,
+          "bh_fdr_q": 2.404880825208793e-16,
+          "bonferroni_p": 1.9239046601670345e-15
+        },
+        {
+          "drug": "ASCIMINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 0.21591895725940705,
+          "bh_fdr_q": 0.2727397354855668,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "SUNITINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 0.0518336058038484,
+          "bh_fdr_q": 0.0777504087057726,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "AXITINIB",
+          "outcome_key": "secondary_heart_failure_broad",
+          "chi2_p_value": 0.7231739313247534,
+          "bh_fdr_q": 0.7231739313247534,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "IMATINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 1.389812720671016e-17,
+          "bh_fdr_q": 4.7650721851577685e-17,
+          "bonferroni_p": 3.335550529610438e-16
+        },
+        {
+          "drug": "DASATINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 0.13858263589842673,
+          "bh_fdr_q": 0.1956460742095436,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "NILOTINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 0.0,
+          "bh_fdr_q": 0.0,
+          "bonferroni_p": 0.0
+        },
+        {
+          "drug": "PONATINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 6.505044769957362e-63,
+          "bh_fdr_q": 5.20403581596589e-62,
+          "bonferroni_p": 1.5612107447897668e-61
+        },
+        {
+          "drug": "BOSUTINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 4.655901237005466e-19,
+          "bh_fdr_q": 1.8623604948021865e-18,
+          "bonferroni_p": 1.1174162968813119e-17
+        },
+        {
+          "drug": "ASCIMINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 1.0075911664397805e-58,
+          "bh_fdr_q": 6.045546998638683e-58,
+          "bonferroni_p": 2.418218799455473e-57
+        },
+        {
+          "drug": "SUNITINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 0.6577671512138994,
+          "bh_fdr_q": 0.7175641649606175,
+          "bonferroni_p": 1.0
+        },
+        {
+          "drug": "AXITINIB",
+          "outcome_key": "secondary_arterial_occlusive_broad",
+          "chi2_p_value": 4.473723335208213e-10,
+          "bh_fdr_q": 9.760850913181557e-10,
+          "bonferroni_p": 1.0736936004499712e-08
+        }
+      ],
+      "m_valid": 24,
+      "raw_sig": 15,
+      "bh_sig": 15,
+      "bonf_sig": 12,
+      "raw_sig_positive": 13,
+      "bh_sig_positive": 13,
+      "bonf_sig_positive": 12
+    },
+    "broad_and_narrow_48_ps": {
+      "m_valid": 48,
+      "raw_sig": 31,
+      "bh_sig": 28,
+      "bonf_sig": 23,
+      "raw_sig_positive": 27,
+      "bh_sig_positive": 25,
+      "bonf_sig_positive": 23
+    },
+    "primary_ps_96": {
+      "m_valid": 96,
+      "raw_sig": 41,
+      "bh_sig": 33,
+      "bonf_sig": 29,
+      "raw_sig_positive": 37,
+      "bh_sig_positive": 33,
+      "bonf_sig_positive": 29
+    },
+    "all_480_rows": {
+      "m_valid": 466,
+      "raw_sig": 204,
+      "bh_sig": 164,
+      "bonf_sig": 111,
+      "raw_sig_positive": 123,
+      "bh_sig_positive": 110,
+      "bonf_sig_positive": 82
+    }
+  },
+  "sparsity": {
+    "all_480": {
+      "rows": 480,
+      "a_lt_5": 234,
+      "a_lt_5_pct": 48.75,
+      "a_zero": 109,
+      "a_1_to_4": 125,
+      "expected_lt_5": 232,
+      "ci_width_ratio_gt_10": 114
+    },
+    "primary_ps_96": {
+      "rows": 96,
+      "a_lt_5": 48,
+      "a_lt_5_pct": 50.0,
+      "a_zero": 20,
+      "a_1_to_4": 28,
+      "expected_lt_5": 52,
+      "ci_width_ratio_gt_10": 24
+    },
+    "core_24": {
+      "rows": 24,
+      "a_lt_5": 5,
+      "a_lt_5_pct": 20.83,
+      "a_zero": 1,
+      "a_1_to_4": 4,
+      "expected_lt_5": 5,
+      "ci_width_ratio_gt_10": 3,
+      "ci_width_ratio_gt_10_detail": [
+        {
+          "drug": "PONATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "ratio": 16.01
+        },
+        {
+          "drug": "BOSUTINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "ratio": 50.47
+        },
+        {
+          "drug": "SUNITINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "ratio": 16.03
+        }
+      ]
+    }
+  },
+  "temporal_summary_exploratory": {
+    "total_quarterly_rows": 672,
+    "total_annual_rows": 224,
+    "quarters_partition_sum": 4224973,
+    "annual_partition_sum": 4224973,
+    "annual_buckets_n_cases": {
+      "2023Q4_standalone": {
+        "quarters": [
+          "2023Q4"
+        ],
+        "completeness": "standalone_single_quarter",
+        "n_cases": 338980
+      },
+      "2024_full": {
+        "quarters": [
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2024Q4"
+        ],
+        "completeness": "full_year_4_quarters",
+        "n_cases": 1337545
+      },
+      "2025_full": {
+        "quarters": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "completeness": "full_year_4_quarters",
+        "n_cases": 1379057
+      },
+      "2026_Q1_Q3_partial": {
+        "quarters": [
+          "2026Q1",
+          "2026Q2",
+          "2026Q3"
+        ],
+        "completeness": "partial_year_3_quarters",
+        "n_cases": 1169391
+      }
+    },
+    "inguinal_hernia_drugs_with_any_q_ic025_gt_0": 0,
+    "inguinal_hernia_drugs_with_any_annual_ic025_gt_0": 0,
+    "persistence": {
+      "IMATINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 16,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 3,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -3.784584,
+          "2024_full": -1.879317,
+          "2025_full": -0.700477,
+          "2026_Q1_Q3_partial": -1.335949
+        },
+        "annual_a": {
+          "2023Q4_standalone": 1,
+          "2024_full": 4,
+          "2025_full": 7,
+          "2026_Q1_Q3_partial": 4
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 0.998454,
+          "2024_full": 0.914927,
+          "2025_full": 1.579296,
+          "2026_Q1_Q3_partial": 1.409274
+        }
+      },
+      "DASATINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 3,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 9,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -12.015889,
+          "2024_full": -5.60311,
+          "2025_full": -4.841603,
+          "2026_Q1_Q3_partial": -4.095612
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 0.20787,
+          "2025_full": 0.380362,
+          "2026_Q1_Q3_partial": 0.73329
+        }
+      },
+      "NILOTINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 50,
+        "quarters_ic025_gt_0": "8/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 8,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.224312,
+          "2024_full": 2.021957,
+          "2025_full": 2.15364,
+          "2026_Q1_Q3_partial": 2.770879
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 15,
+          "2025_full": 14,
+          "2026_Q1_Q3_partial": 18
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 6.417846,
+          "2024_full": 9.664623,
+          "2025_full": 11.566411,
+          "2026_Q1_Q3_partial": 17.564273
+        }
+      },
+      "PONATINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 2,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 10,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -11.031804,
+          "2024_full": -4.391344,
+          "2025_full": -4.388032,
+          "2026_Q1_Q3_partial": -11.571233
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 0.559063,
+          "2025_full": 0.560695,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "BOSUTINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -11.103003,
+          "2024_full": -12.185294,
+          "2025_full": -3.927388,
+          "2026_Q1_Q3_partial": -11.329365
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": 0.863427,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "ASCIMINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 9,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 5,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -2.790448,
+          "2024_full": -1.962788,
+          "2025_full": -0.173451,
+          "2026_Q1_Q3_partial": -4.089687
+        },
+        "annual_a": {
+          "2023Q4_standalone": 1,
+          "2024_full": 2,
+          "2025_full": 5,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 3.967073,
+          "2024_full": 1.796967,
+          "2025_full": 3.141976,
+          "2026_Q1_Q3_partial": 0.737429
+        }
+      },
+      "SUNITINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 2,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 10,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -2.767674,
+          "2024_full": -11.762404,
+          "2025_full": -11.835526,
+          "2026_Q1_Q3_partial": -3.317118
+        },
+        "annual_a": {
+          "2023Q4_standalone": 1,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 4.162248,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 1.709209
+        }
+      },
+      "AXITINIB|primary_qt_tdp_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "primary_qt_tdp_broad",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -11.746201,
+          "2024_full": -12.887444,
+          "2025_full": -12.324067,
+          "2026_Q1_Q3_partial": -11.63698
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "IMATINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 110,
+        "quarters_ic025_gt_0": "6/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 3,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -1.70072,
+          "2024_full": 1.012736,
+          "2025_full": 0.444245,
+          "2026_Q1_Q3_partial": 0.896131
+        },
+        "annual_a": {
+          "2023Q4_standalone": 4,
+          "2024_full": 45,
+          "2025_full": 32,
+          "2026_Q1_Q3_partial": 29
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.052166,
+          "2024_full": 2.953937,
+          "2025_full": 2.101935,
+          "2026_Q1_Q3_partial": 3.001504
+        }
+      },
+      "DASATINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 58,
+        "quarters_ic025_gt_0": "1/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 6,
+        "annual_buckets_ic025_gt_0": "1/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -1.346679,
+          "2024_full": 0.303325,
+          "2025_full": -0.76119,
+          "2026_Q1_Q3_partial": -0.064958
+        },
+        "annual_a": {
+          "2023Q4_standalone": 5,
+          "2024_full": 32,
+          "2025_full": 11,
+          "2026_Q1_Q3_partial": 10
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.182081,
+          "2024_full": 1.897161,
+          "2025_full": 1.213298,
+          "2026_Q1_Q3_partial": 2.142548
+        }
+      },
+      "NILOTINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 41,
+        "quarters_ic025_gt_0": "2/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 10,
+        "annual_buckets_ic025_gt_0": "2/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -2.473308,
+          "2024_full": 0.340521,
+          "2025_full": 1.049571,
+          "2026_Q1_Q3_partial": -0.187794
+        },
+        "annual_a": {
+          "2023Q4_standalone": 2,
+          "2024_full": 14,
+          "2025_full": 17,
+          "2026_Q1_Q3_partial": 8
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.111599,
+          "2024_full": 2.518038,
+          "2025_full": 4.045541,
+          "2026_Q1_Q3_partial": 2.19369
+        }
+      },
+      "PONATINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 47,
+        "quarters_ic025_gt_0": "3/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 7,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -1.030139,
+          "2024_full": 0.429634,
+          "2025_full": 0.778212,
+          "2026_Q1_Q3_partial": 0.586595
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 16,
+          "2025_full": 19,
+          "2026_Q1_Q3_partial": 9
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 2.523808,
+          "2024_full": 2.556901,
+          "2025_full": 3.13413,
+          "2026_Q1_Q3_partial": 3.868247
+        }
+      },
+      "BOSUTINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 40,
+        "quarters_ic025_gt_0": "2/12",
+        "quarters_a_eq_0": 1,
+        "quarters_a_lt_5": 10,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 1.769933,
+          "2024_full": 0.295538,
+          "2025_full": 0.142949,
+          "2026_Q1_Q3_partial": 0.121939
+        },
+        "annual_a": {
+          "2023Q4_standalone": 12,
+          "2024_full": 12,
+          "2025_full": 10,
+          "2026_Q1_Q3_partial": 6
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 9.415787,
+          "2024_full": 2.601701,
+          "2025_full": 2.52511,
+          "2026_Q1_Q3_partial": 3.507325
+        }
+      },
+      "ASCIMINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 20,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 1,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.811869,
+          "2024_full": -0.869327,
+          "2025_full": -0.98982,
+          "2026_Q1_Q3_partial": -1.967989
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 6,
+          "2025_full": 7,
+          "2026_Q1_Q3_partial": 4
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 3.165076,
+          "2024_full": 1.523872,
+          "2025_full": 1.266391,
+          "2026_Q1_Q3_partial": 0.853924
+        }
+      },
+      "SUNITINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 15,
+        "quarters_ic025_gt_0": "1/12",
+        "quarters_a_eq_0": 6,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.766994,
+          "2024_full": -3.091583,
+          "2025_full": -0.603763,
+          "2026_Q1_Q3_partial": -0.930545
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 2,
+          "2025_full": 6,
+          "2026_Q1_Q3_partial": 4
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 3.323389,
+          "2024_full": 0.657983,
+          "2025_full": 1.885288,
+          "2026_Q1_Q3_partial": 1.990363
+        }
+      },
+      "AXITINIB|secondary_heart_failure_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "secondary_heart_failure_broad",
+        "pooled_a": 21,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 3,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -1.479126,
+          "2024_full": -1.32772,
+          "2025_full": -0.904651,
+          "2026_Q1_Q3_partial": -2.886437
+        },
+        "annual_a": {
+          "2023Q4_standalone": 4,
+          "2024_full": 8,
+          "2025_full": 7,
+          "2026_Q1_Q3_partial": 2
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.256438,
+          "2024_full": 0.918298,
+          "2025_full": 1.351711,
+          "2026_Q1_Q3_partial": 0.778914
+        }
+      },
+      "IMATINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 174,
+        "quarters_ic025_gt_0": "5/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 0,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 0.606988,
+          "2024_full": 0.11101,
+          "2025_full": 0.339987,
+          "2026_Q1_Q3_partial": 0.745891
+        },
+        "annual_a": {
+          "2023Q4_standalone": 21,
+          "2024_full": 49,
+          "2025_full": 54,
+          "2026_Q1_Q3_partial": 50
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 2.701522,
+          "2024_full": 1.521518,
+          "2025_full": 1.764999,
+          "2026_Q1_Q3_partial": 2.405149
+        }
+      },
+      "DASATINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 60,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 5,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -3.496506,
+          "2024_full": -0.974102,
+          "2025_full": -0.815662,
+          "2026_Q1_Q3_partial": -0.918435
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 28,
+          "2025_full": 18,
+          "2026_Q1_Q3_partial": 11
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 0.332722,
+          "2024_full": 0.782699,
+          "2025_full": 0.983288,
+          "2026_Q1_Q3_partial": 1.081261
+        }
+      },
+      "NILOTINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 313,
+        "quarters_ic025_gt_0": "12/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 0,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 1.677116,
+          "2024_full": 3.004247,
+          "2025_full": 3.107148,
+          "2026_Q1_Q3_partial": 2.68561
+        },
+        "annual_a": {
+          "2023Q4_standalone": 22,
+          "2024_full": 121,
+          "2025_full": 99,
+          "2026_Q1_Q3_partial": 71
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 6.312769,
+          "2024_full": 11.992873,
+          "2025_full": 13.60928,
+          "2026_Q1_Q3_partial": 10.112762
+        }
+      },
+      "PONATINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 129,
+        "quarters_ic025_gt_0": "8/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 0,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.702331,
+          "2024_full": 1.500943,
+          "2025_full": 1.561633,
+          "2026_Q1_Q3_partial": 1.020305
+        },
+        "annual_a": {
+          "2023Q4_standalone": 5,
+          "2024_full": 53,
+          "2025_full": 52,
+          "2026_Q1_Q3_partial": 19
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 2.008073,
+          "2024_full": 4.188748,
+          "2025_full": 4.405331,
+          "2026_Q1_Q3_partial": 3.853339
+        }
+      },
+      "BOSUTINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 68,
+        "quarters_ic025_gt_0": "6/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 4,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.144203,
+          "2024_full": 0.568716,
+          "2025_full": 0.594461,
+          "2026_Q1_Q3_partial": 1.109231
+        },
+        "annual_a": {
+          "2023Q4_standalone": 7,
+          "2024_full": 24,
+          "2025_full": 21,
+          "2026_Q1_Q3_partial": 16
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 2.506875,
+          "2024_full": 2.508849,
+          "2025_full": 2.666781,
+          "2026_Q1_Q3_partial": 4.461318
+        }
+      },
+      "ASCIMINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 122,
+        "quarters_ic025_gt_0": "9/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 0,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 0.771201,
+          "2024_full": 1.127157,
+          "2025_full": 1.468341,
+          "2026_Q1_Q3_partial": 1.360786
+        },
+        "annual_a": {
+          "2023Q4_standalone": 9,
+          "2024_full": 29,
+          "2025_full": 45,
+          "2026_Q1_Q3_partial": 39
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 4.702933,
+          "2024_full": 3.640188,
+          "2025_full": 4.231692,
+          "2026_Q1_Q3_partial": 4.023252
+        }
+      },
+      "SUNITINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 21,
+        "quarters_ic025_gt_0": "1/12",
+        "quarters_a_eq_0": 2,
+        "quarters_a_lt_5": 11,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -2.554043,
+          "2024_full": -1.492104,
+          "2025_full": -2.393605,
+          "2026_Q1_Q3_partial": -0.177778
+        },
+        "annual_a": {
+          "2023Q4_standalone": 2,
+          "2024_full": 6,
+          "2025_full": 4,
+          "2026_Q1_Q3_partial": 9
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.035094,
+          "2024_full": 0.943088,
+          "2025_full": 0.615915,
+          "2026_Q1_Q3_partial": 2.087468
+        }
+      },
+      "AXITINIB|secondary_arterial_occlusive_broad": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "secondary_arterial_occlusive_broad",
+        "pooled_a": 80,
+        "quarters_ic025_gt_0": "3/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 3,
+        "annual_buckets_ic025_gt_0": "2/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.351134,
+          "2024_full": 0.092285,
+          "2025_full": -0.037636,
+          "2026_Q1_Q3_partial": 1.097739
+        },
+        "annual_a": {
+          "2023Q4_standalone": 11,
+          "2024_full": 30,
+          "2025_full": 18,
+          "2026_Q1_Q3_partial": 21
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 1.657237,
+          "2024_full": 1.660674,
+          "2025_full": 1.73968,
+          "2026_Q1_Q3_partial": 3.946857
+        }
+      },
+      "IMATINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 160,
+        "quarters_ic025_gt_0": "11/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 1,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.460252,
+          "2024_full": 2.594967,
+          "2025_full": 3.101259,
+          "2026_Q1_Q3_partial": 2.924528
+        },
+        "annual_a": {
+          "2023Q4_standalone": 4,
+          "2024_full": 50,
+          "2025_full": 63,
+          "2026_Q1_Q3_partial": 43
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 3.052534,
+          "2024_full": 9.345044,
+          "2025_full": 13.092031,
+          "2026_Q1_Q3_partial": 12.691927
+        }
+      },
+      "DASATINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 406,
+        "quarters_ic025_gt_0": "12/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 0,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 3.701602,
+          "2024_full": 4.750478,
+          "2025_full": 4.27972,
+          "2026_Q1_Q3_partial": 4.744116
+        },
+        "annual_a": {
+          "2023Q4_standalone": 37,
+          "2024_full": 207,
+          "2025_full": 86,
+          "2026_Q1_Q3_partial": 76
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 27.955169,
+          "2024_full": 39.561367,
+          "2025_full": 31.780331,
+          "2026_Q1_Q3_partial": 51.499507
+        }
+      },
+      "NILOTINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 51,
+        "quarters_ic025_gt_0": "7/12",
+        "quarters_a_eq_0": 0,
+        "quarters_a_lt_5": 7,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.432758,
+          "2024_full": 1.985759,
+          "2025_full": 2.26876,
+          "2026_Q1_Q3_partial": 2.216751
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 17,
+          "2025_full": 16,
+          "2026_Q1_Q3_partial": 15
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 4.85606,
+          "2024_full": 8.661851,
+          "2025_full": 11.692394,
+          "2026_Q1_Q3_partial": 11.679484
+        }
+      },
+      "PONATINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 23,
+        "quarters_ic025_gt_0": "3/12",
+        "quarters_a_eq_0": 2,
+        "quarters_a_lt_5": 11,
+        "annual_buckets_ic025_gt_0": "2/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -1.147642,
+          "2024_full": 1.033189,
+          "2025_full": 0.775257,
+          "2026_Q1_Q3_partial": -3.63502
+        },
+        "annual_a": {
+          "2023Q4_standalone": 2,
+          "2024_full": 11,
+          "2025_full": 9,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 4.841492,
+          "2024_full": 4.922744,
+          "2025_full": 4.501375,
+          "2026_Q1_Q3_partial": 1.171945
+        }
+      },
+      "BOSUTINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 59,
+        "quarters_ic025_gt_0": "11/12",
+        "quarters_a_eq_0": 1,
+        "quarters_a_lt_5": 5,
+        "annual_buckets_ic025_gt_0": "4/4",
+        "annual_ic025": {
+          "2023Q4_standalone": 1.325651,
+          "2024_full": 2.956,
+          "2025_full": 2.224684,
+          "2026_Q1_Q3_partial": 2.493977
+        },
+        "annual_a": {
+          "2023Q4_standalone": 6,
+          "2024_full": 26,
+          "2025_full": 15,
+          "2026_Q1_Q3_partial": 12
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 13.180934,
+          "2024_full": 16.306526,
+          "2025_full": 11.766536,
+          "2026_Q1_Q3_partial": 20.116348
+        }
+      },
+      "ASCIMINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 38,
+        "quarters_ic025_gt_0": "4/12",
+        "quarters_a_eq_0": 1,
+        "quarters_a_lt_5": 10,
+        "annual_buckets_ic025_gt_0": "3/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.001664,
+          "2024_full": 1.563956,
+          "2025_full": 1.872019,
+          "2026_Q1_Q3_partial": 0.982229
+        },
+        "annual_a": {
+          "2023Q4_standalone": 3,
+          "2024_full": 11,
+          "2025_full": 15,
+          "2026_Q1_Q3_partial": 9
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 9.175599,
+          "2024_full": 7.94859,
+          "2025_full": 8.444445,
+          "2026_Q1_Q3_partial": 5.415694
+        }
+      },
+      "SUNITINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 9,
+        "quarters_ic025_gt_0": "1/12",
+        "quarters_a_eq_0": 6,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -0.983622,
+          "2024_full": -1.93395,
+          "2025_full": -1.903479,
+          "2026_Q1_Q3_partial": -0.558316
+        },
+        "annual_a": {
+          "2023Q4_standalone": 2,
+          "2024_full": 2,
+          "2025_full": 2,
+          "2026_Q1_Q3_partial": 3
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 6.362676,
+          "2024_full": 1.85092,
+          "2025_full": 1.909348,
+          "2026_Q1_Q3_partial": 4.155118
+        }
+      },
+      "AXITINIB|pos_ctrl_pleural_effusion": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "pos_ctrl_pleural_effusion",
+        "pooled_a": 7,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 6,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -3.883856,
+          "2024_full": -1.447341,
+          "2025_full": -4.336853,
+          "2026_Q1_Q3_partial": -3.70651
+        },
+        "annual_a": {
+          "2023Q4_standalone": 1,
+          "2024_full": 4,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 0.901777,
+          "2024_full": 1.287324,
+          "2025_full": 0.586887,
+          "2026_Q1_Q3_partial": 1.084324
+        }
+      },
+      "IMATINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 6,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 8,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.705946,
+          "2024_full": -1.349652,
+          "2025_full": -1.317561,
+          "2026_Q1_Q3_partial": -1.102423
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 2,
+          "2025_full": 2,
+          "2026_Q1_Q3_partial": 2
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 3.615344,
+          "2025_full": 3.772854,
+          "2026_Q1_Q3_partial": 5.165814
+        }
+      },
+      "DASATINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.743706,
+          "2024_full": -11.474413,
+          "2025_full": -11.028134,
+          "2026_Q1_Q3_partial": -2.656175
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 5.37269
+        }
+      },
+      "NILOTINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -2.391737,
+          "2024_full": -10.812958,
+          "2025_full": -10.700192,
+          "2026_Q1_Q3_partial": -10.693397
+        },
+        "annual_a": {
+          "2023Q4_standalone": 1,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": 14.109958,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "PONATINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.455929,
+          "2024_full": -2.738666,
+          "2025_full": -10.837031,
+          "2026_Q1_Q3_partial": -10.572787
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 4.414248,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "BOSUTINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.472309,
+          "2024_full": -10.740633,
+          "2025_full": -10.677318,
+          "2026_Q1_Q3_partial": -2.384847
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 14.571115
+        }
+      },
+      "ASCIMINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.430606,
+          "2024_full": -10.684049,
+          "2025_full": -10.79249,
+          "2026_Q1_Q3_partial": -2.653975
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 5.40302
+        }
+      },
+      "SUNITINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 2,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 10,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.425807,
+          "2024_full": -2.48217,
+          "2025_full": -10.61308,
+          "2026_Q1_Q3_partial": -2.413094
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 9.23489,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 12.523079
+        }
+      },
+      "AXITINIB|neg_ctrl_inguinal_hernia": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "neg_ctrl_inguinal_hernia",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.650816,
+          "2024_full": -11.024036,
+          "2025_full": -10.767258,
+          "2026_Q1_Q3_partial": -10.591095
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "IMATINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 6,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 8,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.872177,
+          "2024_full": -3.851305,
+          "2025_full": -0.937538,
+          "2026_Q1_Q3_partial": -1.730325
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 3,
+          "2026_Q1_Q3_partial": 2
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 0.932166,
+          "2025_full": 2.743993,
+          "2026_Q1_Q3_partial": 2.291818
+        }
+      },
+      "DASATINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.923249,
+          "2024_full": -3.944091,
+          "2025_full": -11.523151,
+          "2026_Q1_Q3_partial": -11.202625
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 0.849266,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "NILOTINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.609427,
+          "2024_full": -11.154692,
+          "2025_full": -11.014438,
+          "2026_Q1_Q3_partial": -11.051142
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "PONATINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.520726,
+          "2024_full": -3.10651,
+          "2025_full": -11.234536,
+          "2026_Q1_Q3_partial": -10.832684
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 2.284086,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "BOSUTINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.544543,
+          "2024_full": -2.917466,
+          "2025_full": -10.976347,
+          "2026_Q1_Q3_partial": -10.713538
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 1,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 3.100376,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "ASCIMINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.48366,
+          "2024_full": -10.953552,
+          "2025_full": -11.164271,
+          "2026_Q1_Q3_partial": -11.198933
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "SUNITINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.476603,
+          "2024_full": -10.829473,
+          "2025_full": -10.867134,
+          "2026_Q1_Q3_partial": -10.768125
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "AXITINIB|neg_ctrl_appendicitis": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "neg_ctrl_appendicitis",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.796741,
+          "2024_full": -11.464883,
+          "2025_full": -2.998276,
+          "2026_Q1_Q3_partial": -10.866823
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": 2.702842,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "IMATINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "IMATINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -11.031867,
+          "2024_full": -12.24948,
+          "2025_full": -12.205302,
+          "2026_Q1_Q3_partial": -3.630349
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 1.177827
+        }
+      },
+      "DASATINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "DASATINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -11.094262,
+          "2024_full": -12.34946,
+          "2025_full": -11.694545,
+          "2026_Q1_Q3_partial": -3.057715
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 2.459706
+        }
+      },
+      "NILOTINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "NILOTINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 4,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 8,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.702297,
+          "2024_full": -11.335459,
+          "2025_full": -1.079524,
+          "2026_Q1_Q3_partial": -0.981794
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 2,
+          "2026_Q1_Q3_partial": 2
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": 5.349129,
+          "2026_Q1_Q3_partial": 6.318862
+        }
+      },
+      "PONATINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "PONATINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 3,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 9,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.587311,
+          "2024_full": -1.371634,
+          "2025_full": -3.252435,
+          "2026_Q1_Q3_partial": -10.820145
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 2,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": 3.507097,
+          "2025_full": 1.859513,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "BOSUTINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "BOSUTINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 2,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 10,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.618393,
+          "2024_full": -11.2062,
+          "2025_full": -2.963498,
+          "2026_Q1_Q3_partial": -2.577939
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 1,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": 2.863506,
+          "2026_Q1_Q3_partial": 6.670897
+        }
+      },
+      "ASCIMINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "ASCIMINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 1,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 11,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.538622,
+          "2024_full": -11.101308,
+          "2025_full": -11.300022,
+          "2026_Q1_Q3_partial": -3.054083
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 1
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": 2.473591
+        }
+      },
+      "SUNITINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "SUNITINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.529307,
+          "2024_full": -10.953998,
+          "2025_full": -10.964915,
+          "2026_Q1_Q3_partial": -10.756948
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      },
+      "AXITINIB|neg_ctrl_carpal_tunnel": {
+        "analysis_status": "EXPLORATORY",
+        "drug": "AXITINIB",
+        "outcome_key": "neg_ctrl_carpal_tunnel",
+        "pooled_a": 0,
+        "quarters_ic025_gt_0": "0/12",
+        "quarters_a_eq_0": 12,
+        "quarters_a_lt_5": 12,
+        "annual_buckets_ic025_gt_0": "0/4",
+        "annual_ic025": {
+          "2023Q4_standalone": -10.938777,
+          "2024_full": -11.687248,
+          "2025_full": -11.25499,
+          "2026_Q1_Q3_partial": -10.853587
+        },
+        "annual_a": {
+          "2023Q4_standalone": 0,
+          "2024_full": 0,
+          "2025_full": 0,
+          "2026_Q1_Q3_partial": 0
+        },
+        "annual_ror": {
+          "2023Q4_standalone": null,
+          "2024_full": null,
+          "2025_full": null,
+          "2026_Q1_Q3_partial": null
+        }
+      }
+    }
+  },
+  "temporal_vs_pipeline_pooled_a_crosscheck": {
+    "compared": 56,
+    "equal": 56
+  },
+  "independent_sql_audit_v2_1": {
+    "checks_summary": {
+      "PASS": 24,
+      "FAIL": 0,
+      "NOT VERIFIED": 0
+    },
+    "dedup_reproduced_exactly": true,
+    "deduplication_reconciliation": {
+      "raw_deleted_rows_sum": 58623,
+      "deleted_all_distinct_caseids": 58402,
+      "raw_demo_rows_sum": 4893575,
+      "demo_rows_excluded_by_deleted": 27088,
+      "cross_quarter_duplicates_removed": 641514,
+      "dedup_demo_rows": 4224973,
+      "dedup_distinct_caseids": 4224973,
+      "dedup_distinct_primaryids": 4224973,
+      "retained_caseids_in_deleted_union": 0,
+      "null_or_blank_caseid_raw": 0,
+      "null_or_blank_primaryid_raw": 0,
+      "within_quarter_primaryid_dups": 0,
+      "within_quarter_caseid_dups": 2,
+      "top_rank_ties_broken_by_source_quarter": 123,
+      "stored_pooled_parquet_symmetric_diff": 0
+    },
+    "primaryid_collision_audit": {
+      "pipeline_uses_composite_primaryid_source_quarter": true,
+      "raw_demo_primaryids_in_multiple_quarters": 132,
+      "raw_demo_primaryids_mapped_to_multiple_caseids": 0,
+      "child_tables": {
+        "drug": {
+          "raw_cross_quarter_retained_pid_collisions": 123,
+          "matched_rows_composite_key": 16743794,
+          "matched_rows_primaryid_only": 16744723,
+          "extra_rows_if_primaryid_only": 929
+        },
+        "reac": {
+          "raw_cross_quarter_retained_pid_collisions": 123,
+          "matched_rows_composite_key": 13244687,
+          "matched_rows_primaryid_only": 13245093,
+          "extra_rows_if_primaryid_only": 406
+        },
+        "outc": {
+          "raw_cross_quarter_retained_pid_collisions": 80,
+          "matched_rows_composite_key": 3032965,
+          "matched_rows_primaryid_only": 3033071,
+          "extra_rows_if_primaryid_only": 106
+        },
+        "indi": {
+          "raw_cross_quarter_retained_pid_collisions": 105,
+          "matched_rows_composite_key": 11199131,
+          "matched_rows_primaryid_only": 11199589,
+          "extra_rows_if_primaryid_only": 458
+        }
+      },
+      "pid_only_sensitivity_core_ps_broad": {
+        "tested": true,
+        "differences_found": 0,
+        "examples": []
+      }
+    },
+    "strata_exact_matched_rows": {
+      "pooled_primary_ps_full_faers": 96,
+      "pooled_sens_ps_ss_full_faers": 96,
+      "pooled_sens_ps_all8_tki": 96,
+      "pooled_sens_ps_cml_6tki": 72,
+      "pooled_sens_ps_rcc_2tki": 24,
+      "pooled_sens_ps_cml_indi_restricted": 72,
+      "pooled_sens_ps_rcc_indi_restricted": 24
+    }
+  },
+  "structural_abl1_ratios_and_means": {
+    "m2_pre_fix_10A_cutoff_whole_domain": {
+      "type_I_mean_pairs": 2.33,
+      "type_II_mean_pairs": 48.67,
+      "type_II_to_I_ratio": 20.89
+    },
+    "rebuilt_exact_whole_domain_s075": {
+      "type_I_mean_pairs": 2.67,
+      "type_II_mean_pairs": 55.0,
+      "type_II_to_I_raw_ratio": 20.62,
+      "type_I_mean_per_heavy_atom": 0.0926,
+      "type_II_mean_per_heavy_atom": 1.4352,
+      "type_II_to_I_normalized_ratio": 15.5,
+      "type_I_mean_pct_ligand_atoms": 5.69,
+      "type_II_mean_pct_ligand_atoms": 45.28,
+      "type_I_mean_vdw_overlap_sum_A": 2.916,
+      "type_II_mean_vdw_overlap_sum_A": 86.498
+    },
+    "rebuilt_exact_klifs_85_pocket_s075": {
+      "type_I_mean_pairs": 3.67,
+      "type_II_mean_pairs": 54.0,
+      "type_II_to_I_raw_ratio": 14.73,
+      "type_I_mean_per_heavy_atom": 0.1265,
+      "type_II_mean_per_heavy_atom": 1.4082,
+      "type_II_to_I_normalized_ratio": 11.13,
+      "type_I_mean_pct_ligand_atoms": 9.08,
+      "type_II_mean_pct_ligand_atoms": 41.76,
+      "type_I_mean_vdw_overlap_sum_A": 4.466,
+      "type_II_mean_vdw_overlap_sum_A": 85.741,
+      "pct_change_raw_ratio_vs_whole_domain": -28.6,
+      "pct_change_norm_ratio_vs_whole_domain": -28.18
+    },
+    "abl1_rmsd_shift_pocket_vs_domain": {
+      "1IEP": {
+        "drug": "Imatinib",
+        "whole_domain_rmsd_A": 4.98,
+        "klifs_85_pocket_rmsd_A": 2.65,
+        "delta_rmsd_A": -2.33,
+        "pct_change": -46.79
+      },
+      "2GQG": {
+        "drug": "Dasatinib",
+        "whole_domain_rmsd_A": 1.647,
+        "klifs_85_pocket_rmsd_A": 1.713,
+        "delta_rmsd_A": 0.066,
+        "pct_change": 4.01
+      },
+      "3CS9": {
+        "drug": "Nilotinib",
+        "whole_domain_rmsd_A": 5.023,
+        "klifs_85_pocket_rmsd_A": 2.639,
+        "delta_rmsd_A": -2.384,
+        "pct_change": -47.46
+      },
+      "3OXZ": {
+        "drug": "Ponatinib",
+        "whole_domain_rmsd_A": 2.512,
+        "klifs_85_pocket_rmsd_A": 2.569,
+        "delta_rmsd_A": 0.057,
+        "pct_change": 2.27
+      },
+      "3UE4": {
+        "drug": "Bosutinib",
+        "whole_domain_rmsd_A": 1.421,
+        "klifs_85_pocket_rmsd_A": 1.354,
+        "delta_rmsd_A": -0.067,
+        "pct_change": -4.71
+      },
+      "4WA9": {
+        "drug": "Axitinib",
+        "whole_domain_rmsd_A": 1.673,
+        "klifs_85_pocket_rmsd_A": 2.092,
+        "delta_rmsd_A": 0.419,
+        "pct_change": 25.04
+      }
+    },
+    "concordance_summary": {
+      "whole_domain_exact": {
+        "spearman_rho": 1.0,
+        "spearman_p": 0.00278,
+        "kendall_tau_b": 1.0,
+        "kendall_p": 0.00278,
+        "max_abs_delta_r": 0.0
+      },
+      "klifs_85_pocket_raw": {
+        "spearman_rho": 0.9856,
+        "spearman_p": 0.00556,
+        "kendall_tau_b": 0.9661,
+        "kendall_p": 0.00556,
+        "max_abs_delta_r": 0.5
+      },
+      "klifs_85_pocket_normalized": {
+        "spearman_rho": 0.8286,
+        "spearman_p": 0.05833,
+        "kendall_tau_b": 0.6,
+        "kendall_p": 0.13611,
+        "max_abs_delta_r": 1.0
+      }
+    }
+  },
+  "chembl_herg_coverage": {
+    "exact_ic50_nM_parent_only_tkis": 5,
+    "exact_ic50_nM_all_linked_tkis": 6,
+    "any_record_all_linked_tkis": 8,
+    "total_records_all_linked": 33,
+    "unique_documents": 10,
+    "unique_assays": 26,
+    "dasatinib_chembl5416410_exact_ic50_median_nM": 32983.825,
+    "dasatinib_chembl5416410_exact_ic50_median_uM": 32.98
+  },
+  "fault_injection_scope": {
+    "total_scenarios": 8,
+    "detected": 8,
+    "direct_production_unit_guards": 4,
+    "synthetic_posthoc_count_checks": 3,
+    "synthetic_toy_rmsd_threshold_check": 1
+  }
+}

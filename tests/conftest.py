@@ -45,6 +45,16 @@ def _infer_group(nodeid: str) -> str:
         return "Group 3: Determinism & Fail-Closed Handling"
     if "test_04_" in nodeid:
         return "Group 4: Control Calibration"
+    if "test_05_" in nodeid:
+        return "Group 5: Multi-Quarter Deduplication"
+    if "test_06_" in nodeid:
+        return "Group 6: Structural Integrity & Oracles"
+    if "test_07_" in nodeid:
+        return "Group 7: Triage Rank Shift"
+    if "test_08_" in nodeid:
+        return "Group 8: Controlled Fault Injection"
+    if "test_09_" in nodeid:
+        return "Group 9: Publication Package QA"
     return "Other"
 
 

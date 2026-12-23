@@ -1,0 +1,953 @@
+{
+  "generated_utc": "2026-12-23T07:28:06.803745+00:00",
+  "phase": "Phase 2 \u2014 Critical Data Audit",
+  "independent_sql": true,
+  "imports_pipeline_code": false,
+  "quarters_audited": [
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "checks_summary": {
+    "PASS": 24,
+    "FAIL": 0,
+    "NOT VERIFIED": 0
+  },
+  "dedup_4224973_reproduced_exactly": true,
+  "quarterly_raw_row_counts": {
+    "2023Q4": {
+      "demo": 415379,
+      "drug": 1920732,
+      "reac": 1500033,
+      "outc": 327797,
+      "indi": 1115961,
+      "deleted": 2940
+    },
+    "2024Q1": {
+      "demo": 406184,
+      "drug": 1909327,
+      "reac": 1445416,
+      "outc": 295044,
+      "indi": 1186115,
+      "deleted": 4530
+    },
+    "2024Q2": {
+      "demo": 397119,
+      "drug": 1888937,
+      "reac": 1445044,
+      "outc": 291572,
+      "indi": 1187626,
+      "deleted": 5409
+    },
+    "2024Q3": {
+      "demo": 405513,
+      "drug": 1907293,
+      "reac": 1431718,
+      "outc": 288275,
+      "indi": 1177133,
+      "deleted": 4969
+    },
+    "2024Q4": {
+      "demo": 410849,
+      "drug": 2030938,
+      "reac": 1472750,
+      "outc": 308960,
+      "indi": 1219759,
+      "deleted": 4661
+    },
+    "2025Q1": {
+      "demo": 400514,
+      "drug": 2008162,
+      "reac": 1432926,
+      "outc": 304027,
+      "indi": 1205861,
+      "deleted": 5732
+    },
+    "2025Q2": {
+      "demo": 393130,
+      "drug": 1829056,
+      "reac": 1340666,
+      "outc": 295583,
+      "indi": 1136665,
+      "deleted": 6371
+    },
+    "2025Q3": {
+      "demo": 438512,
+      "drug": 2148451,
+      "reac": 1535133,
+      "outc": 343251,
+      "indi": 1310274,
+      "deleted": 4947
+    },
+    "2025Q4": {
+      "demo": 385288,
+      "drug": 1815349,
+      "reac": 1349105,
+      "outc": 289721,
+      "indi": 1168789,
+      "deleted": 4497
+    },
+    "2026Q1": {
+      "demo": 397224,
+      "drug": 1703210,
+      "reac": 1330675,
+      "outc": 291580,
+      "indi": 1139940,
+      "deleted": 6135
+    },
+    "2026Q2": {
+      "demo": 422459,
+      "drug": 1627225,
+      "reac": 1394751,
+      "outc": 303705,
+      "indi": 1124333,
+      "deleted": 4217
+    },
+    "2026Q3": {
+      "demo": 421404,
+      "drug": 1582986,
+      "reac": 1362203,
+      "outc": 287715,
+      "indi": 1073897,
+      "deleted": 4215
+    }
+  },
+  "deduplication_reconciliation": {
+    "raw_deleted_rows_sum": 58623,
+    "deleted_all_distinct_caseids": 58402,
+    "raw_demo_rows_sum": 4893575,
+    "demo_rows_excluded_by_deleted": 27088,
+    "cross_quarter_duplicates_removed": 641514,
+    "dedup_demo_rows": 4224973,
+    "dedup_distinct_caseids": 4224973,
+    "dedup_distinct_primaryids": 4224973,
+    "retained_caseids_in_deleted_union": 0,
+    "null_or_blank_caseid_raw": 0,
+    "null_or_blank_primaryid_raw": 0,
+    "within_quarter_primaryid_dups": 0,
+    "within_quarter_caseid_dups": 2,
+    "top_rank_ties_broken_by_source_quarter": 123,
+    "stored_pooled_parquet_symmetric_diff": 0
+  },
+  "primaryid_collision_audit": {
+    "pipeline_uses_composite_primaryid_source_quarter": true,
+    "raw_demo_primaryids_in_multiple_quarters": 132,
+    "raw_demo_primaryids_mapped_to_multiple_caseids": 0,
+    "child_tables": {
+      "drug": {
+        "raw_cross_quarter_retained_pid_collisions": 123,
+        "matched_rows_composite_key": 16743794,
+        "matched_rows_primaryid_only": 16744723,
+        "extra_rows_if_primaryid_only": 929
+      },
+      "reac": {
+        "raw_cross_quarter_retained_pid_collisions": 123,
+        "matched_rows_composite_key": 13244687,
+        "matched_rows_primaryid_only": 13245093,
+        "extra_rows_if_primaryid_only": 406
+      },
+      "outc": {
+        "raw_cross_quarter_retained_pid_collisions": 80,
+        "matched_rows_composite_key": 3032965,
+        "matched_rows_primaryid_only": 3033071,
+        "extra_rows_if_primaryid_only": 106
+      },
+      "indi": {
+        "raw_cross_quarter_retained_pid_collisions": 105,
+        "matched_rows_composite_key": 11199131,
+        "matched_rows_primaryid_only": 11199589,
+        "extra_rows_if_primaryid_only": 458
+      }
+    },
+    "pid_only_sensitivity_core_ps_broad": {
+      "tested": true,
+      "differences_found": 0,
+      "examples": []
+    }
+  },
+  "strata_summary": {
+    "pooled_primary_ps_full_faers": {
+      "cohort_n_total": 4224973,
+      "reference_row_count": 96,
+      "expected_row_count": 96,
+      "exact_matched_rows": 96,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "IMATINIB",
+          "a": 16,
+          "b": 6256,
+          "c": 8491,
+          "d": 4210210,
+          "n_total": 4224973
+        },
+        {
+          "drug": "DASATINIB",
+          "a": 3,
+          "b": 4911,
+          "c": 8504,
+          "d": 4211555,
+          "n_total": 4224973
+        },
+        {
+          "drug": "NILOTINIB",
+          "a": 50,
+          "b": 2123,
+          "c": 8457,
+          "d": 4214343,
+          "n_total": 4224973
+        },
+        {
+          "drug": "PONATINIB",
+          "a": 2,
+          "b": 2153,
+          "c": 8505,
+          "d": 4214313,
+          "n_total": 4224973
+        },
+        {
+          "drug": "BOSUTINIB",
+          "a": 1,
+          "b": 1648,
+          "c": 8506,
+          "d": 4214818,
+          "n_total": 4224973
+        },
+        {
+          "drug": "ASCIMINIB",
+          "a": 9,
+          "b": 2140,
+          "c": 8498,
+          "d": 4214326,
+          "n_total": 4224973
+        },
+        {
+          "drug": "SUNITINIB",
+          "a": 2,
+          "b": 1290,
+          "c": 8505,
+          "d": 4215176,
+          "n_total": 4224973
+        },
+        {
+          "drug": "AXITINIB",
+          "a": 0,
+          "b": 2750,
+          "c": 8507,
+          "d": 4213716,
+          "n_total": 4224973
+        }
+      ]
+    },
+    "pooled_sens_ps_ss_full_faers": {
+      "cohort_n_total": 4224973,
+      "reference_row_count": 96,
+      "expected_row_count": 96,
+      "exact_matched_rows": 96,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "IMATINIB",
+          "a": 23,
+          "b": 7418,
+          "c": 8484,
+          "d": 4209048,
+          "n_total": 4224973
+        },
+        {
+          "drug": "DASATINIB",
+          "a": 12,
+          "b": 6052,
+          "c": 8495,
+          "d": 4210414,
+          "n_total": 4224973
+        },
+        {
+          "drug": "NILOTINIB",
+          "a": 61,
+          "b": 2941,
+          "c": 8446,
+          "d": 4213525,
+          "n_total": 4224973
+        },
+        {
+          "drug": "PONATINIB",
+          "a": 6,
+          "b": 2693,
+          "c": 8501,
+          "d": 4213773,
+          "n_total": 4224973
+        },
+        {
+          "drug": "BOSUTINIB",
+          "a": 7,
+          "b": 1956,
+          "c": 8500,
+          "d": 4214510,
+          "n_total": 4224973
+        },
+        {
+          "drug": "ASCIMINIB",
+          "a": 10,
+          "b": 2551,
+          "c": 8497,
+          "d": 4213915,
+          "n_total": 4224973
+        },
+        {
+          "drug": "SUNITINIB",
+          "a": 12,
+          "b": 1654,
+          "c": 8495,
+          "d": 4214812,
+          "n_total": 4224973
+        },
+        {
+          "drug": "AXITINIB",
+          "a": 0,
+          "b": 3488,
+          "c": 8507,
+          "d": 4212978,
+          "n_total": 4224973
+        }
+      ]
+    },
+    "pooled_sens_ps_all8_tki": {
+      "cohort_n_total": 23354,
+      "reference_row_count": 96,
+      "expected_row_count": 96,
+      "exact_matched_rows": 96,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "IMATINIB",
+          "a": 16,
+          "b": 6256,
+          "c": 67,
+          "d": 17015,
+          "n_total": 23354
+        },
+        {
+          "drug": "DASATINIB",
+          "a": 3,
+          "b": 4911,
+          "c": 80,
+          "d": 18360,
+          "n_total": 23354
+        },
+        {
+          "drug": "NILOTINIB",
+          "a": 50,
+          "b": 2123,
+          "c": 33,
+          "d": 21148,
+          "n_total": 23354
+        },
+        {
+          "drug": "PONATINIB",
+          "a": 2,
+          "b": 2153,
+          "c": 81,
+          "d": 21118,
+          "n_total": 23354
+        },
+        {
+          "drug": "BOSUTINIB",
+          "a": 1,
+          "b": 1648,
+          "c": 82,
+          "d": 21623,
+          "n_total": 23354
+        },
+        {
+          "drug": "ASCIMINIB",
+          "a": 9,
+          "b": 2140,
+          "c": 74,
+          "d": 21131,
+          "n_total": 23354
+        },
+        {
+          "drug": "SUNITINIB",
+          "a": 2,
+          "b": 1290,
+          "c": 81,
+          "d": 21981,
+          "n_total": 23354
+        },
+        {
+          "drug": "AXITINIB",
+          "a": 0,
+          "b": 2750,
+          "c": 83,
+          "d": 20521,
+          "n_total": 23354
+        }
+      ]
+    },
+    "pooled_sens_ps_cml_6tki": {
+      "cohort_n_total": 19312,
+      "reference_row_count": 72,
+      "expected_row_count": 72,
+      "exact_matched_rows": 72,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "IMATINIB",
+          "a": 16,
+          "b": 6256,
+          "c": 65,
+          "d": 12975,
+          "n_total": 19312
+        },
+        {
+          "drug": "DASATINIB",
+          "a": 3,
+          "b": 4911,
+          "c": 78,
+          "d": 14320,
+          "n_total": 19312
+        },
+        {
+          "drug": "NILOTINIB",
+          "a": 50,
+          "b": 2123,
+          "c": 31,
+          "d": 17108,
+          "n_total": 19312
+        },
+        {
+          "drug": "PONATINIB",
+          "a": 2,
+          "b": 2153,
+          "c": 79,
+          "d": 17078,
+          "n_total": 19312
+        },
+        {
+          "drug": "BOSUTINIB",
+          "a": 1,
+          "b": 1648,
+          "c": 80,
+          "d": 17583,
+          "n_total": 19312
+        },
+        {
+          "drug": "ASCIMINIB",
+          "a": 9,
+          "b": 2140,
+          "c": 72,
+          "d": 17091,
+          "n_total": 19312
+        }
+      ]
+    },
+    "pooled_sens_ps_rcc_2tki": {
+      "cohort_n_total": 4042,
+      "reference_row_count": 24,
+      "expected_row_count": 24,
+      "exact_matched_rows": 24,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "SUNITINIB",
+          "a": 2,
+          "b": 1290,
+          "c": 0,
+          "d": 2750,
+          "n_total": 4042
+        },
+        {
+          "drug": "AXITINIB",
+          "a": 0,
+          "b": 2750,
+          "c": 2,
+          "d": 1290,
+          "n_total": 4042
+        }
+      ]
+    },
+    "pooled_sens_ps_cml_indi_restricted": {
+      "cohort_n_total": 10793,
+      "reference_row_count": 72,
+      "expected_row_count": 72,
+      "exact_matched_rows": 72,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "IMATINIB",
+          "a": 8,
+          "b": 3338,
+          "c": 56,
+          "d": 7391,
+          "n_total": 10793
+        },
+        {
+          "drug": "DASATINIB",
+          "a": 1,
+          "b": 2629,
+          "c": 63,
+          "d": 8100,
+          "n_total": 10793
+        },
+        {
+          "drug": "NILOTINIB",
+          "a": 46,
+          "b": 1511,
+          "c": 18,
+          "d": 9218,
+          "n_total": 10793
+        },
+        {
+          "drug": "PONATINIB",
+          "a": 0,
+          "b": 1031,
+          "c": 64,
+          "d": 9698,
+          "n_total": 10793
+        },
+        {
+          "drug": "BOSUTINIB",
+          "a": 1,
+          "b": 953,
+          "c": 63,
+          "d": 9776,
+          "n_total": 10793
+        },
+        {
+          "drug": "ASCIMINIB",
+          "a": 8,
+          "b": 1267,
+          "c": 56,
+          "d": 9462,
+          "n_total": 10793
+        }
+      ]
+    },
+    "pooled_sens_ps_rcc_indi_restricted": {
+      "cohort_n_total": 1740,
+      "reference_row_count": 24,
+      "expected_row_count": 24,
+      "exact_matched_rows": 24,
+      "mismatched_rows": 0,
+      "sample_qt_tdp_broad_2x2": [
+        {
+          "drug": "SUNITINIB",
+          "a": 1,
+          "b": 573,
+          "c": 0,
+          "d": 1166,
+          "n_total": 1740
+        },
+        {
+          "drug": "AXITINIB",
+          "a": 0,
+          "b": 1166,
+          "c": 1,
+          "d": 573,
+          "n_total": 1740
+        }
+      ]
+    }
+  },
+  "primary_discrepancies": [],
+  "all_discrepancies": [],
+  "checks": [
+    {
+      "check_id": "P2-01_parquet_presence",
+      "category": "completeness",
+      "description": "All 12 quarterly folders (2023Q4-2026Q3) contain demo, drug, reac, outc, indi, deleted Parquet files",
+      "status": "PASS",
+      "expected": 72,
+      "observed": 72,
+      "notes": ""
+    },
+    {
+      "check_id": "P2-02_schema_consistency",
+      "category": "schema",
+      "description": "Schema columns identical across all 12 quarters for all 6 tables",
+      "status": "PASS",
+      "expected": {},
+      "observed": {},
+      "notes": ""
+    },
+    {
+      "check_id": "P2-03_deleted_union_count",
+      "category": "deduplication",
+      "description": "Cumulative union of distinct caseids across all 12 deleted.parquet tables matches lineage",
+      "status": "PASS",
+      "expected": 58402,
+      "observed": 58402,
+      "notes": "raw_deleted_rows=58623, blank_or_null_caseids=0"
+    },
+    {
+      "check_id": "P2-04_raw_demo_row_count",
+      "category": "deduplication",
+      "description": "Sum of raw demo.parquet rows across 12 quarters matches lineage",
+      "status": "PASS",
+      "expected": 4893575,
+      "observed": 4893575,
+      "notes": "null_or_blank_caseid=0, null_or_blank_primaryid=0, within_q_pid_dups=0, within_q_caseid_dups=2"
+    },
+    {
+      "check_id": "P2-05_deleted_rows_excluded",
+      "category": "deduplication",
+      "description": "Count of raw demo rows excluded by cumulative DELETE union matches lineage",
+      "status": "PASS",
+      "expected": 27088,
+      "observed": 27088,
+      "notes": ""
+    },
+    {
+      "check_id": "P2-06_duplicate_rows_removed",
+      "category": "deduplication",
+      "description": "Count of cross-quarter duplicate rows removed matches lineage",
+      "status": "PASS",
+      "expected": 641514,
+      "observed": 641514,
+      "notes": "top_rank_ties_resolved_by_source_quarter_desc=123"
+    },
+    {
+      "check_id": "P2-07_reproduce_4224973",
+      "category": "deduplication",
+      "description": "Independently reproduced deduplicated case count equals 4,224,973",
+      "status": "PASS",
+      "expected": 4224973,
+      "observed": 4224973,
+      "notes": ""
+    },
+    {
+      "check_id": "P2-08_global_uniqueness",
+      "category": "deduplication",
+      "description": "Retained table satisfies total == distinct caseid == distinct primaryid",
+      "status": "PASS",
+      "expected": {
+        "total": 4224973,
+        "distinct_caseid": 4224973,
+        "distinct_primaryid": 4224973
+      },
+      "observed": {
+        "total": 4224973,
+        "distinct_caseid": 4224973,
+        "distinct_primaryid": 4224973
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-09_zero_deleted_retained",
+      "category": "deduplication",
+      "description": "Zero retained caseids appear in union of all 12 deleted.parquet tables",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0,
+      "notes": ""
+    },
+    {
+      "check_id": "P2-10_stored_dedup_parquet_exact_match",
+      "category": "deduplication",
+      "description": "Freshly computed (caseid, primaryid, source_quarter) matches stored pooled_m2/demo_dedup_all.parquet identically",
+      "status": "PASS",
+      "expected": 0,
+      "observed": 0,
+      "notes": ""
+    },
+    {
+      "check_id": "P2-11_pipeline_join_key_check",
+      "category": "linkage_integrity",
+      "description": "Verify multi_quarter_pipeline.py joins DRUG/REAC/OUTC/INDI on composite (primaryid, source_quarter) rather than primaryid alone",
+      "status": "PASS",
+      "expected": "composite (primaryid, source_quarter)",
+      "observed": "composite (primaryid, source_quarter)",
+      "notes": "raw_demo_cross_q_pid_collisions=132, raw_demo_pid_diff_caseid=0, any_child_table_extra_rows_if_pid_only=True"
+    },
+    {
+      "check_id": "P2-12_primaryid_cross_quarter_collisions",
+      "category": "linkage_integrity",
+      "description": "Quantify cross-quarter primaryid collisions in raw DEMO and child tables (DRUG/REAC/OUTC/INDI)",
+      "status": "PASS",
+      "expected": "documented",
+      "observed": {
+        "demo_raw_pids_in_multiple_quarters": 132,
+        "demo_raw_pids_mapped_to_multiple_caseids": 0,
+        "child_tables": {
+          "drug": {
+            "raw_cross_quarter_retained_pid_collisions": 123,
+            "matched_rows_composite_key": 16743794,
+            "matched_rows_primaryid_only": 16744723,
+            "extra_rows_if_primaryid_only": 929
+          },
+          "reac": {
+            "raw_cross_quarter_retained_pid_collisions": 123,
+            "matched_rows_composite_key": 13244687,
+            "matched_rows_primaryid_only": 13245093,
+            "extra_rows_if_primaryid_only": 406
+          },
+          "outc": {
+            "raw_cross_quarter_retained_pid_collisions": 80,
+            "matched_rows_composite_key": 3032965,
+            "matched_rows_primaryid_only": 3033071,
+            "extra_rows_if_primaryid_only": 106
+          },
+          "indi": {
+            "raw_cross_quarter_retained_pid_collisions": 105,
+            "matched_rows_composite_key": 11199131,
+            "matched_rows_primaryid_only": 11199589,
+            "extra_rows_if_primaryid_only": 458
+          }
+        }
+      },
+      "notes": "Even if primaryids repeat across quarters (FAERS re-issues/carries same primaryid or ties), composite (primaryid, source_quarter) prevents cross-quarter inflation of child records."
+    },
+    {
+      "check_id": "P2-13_pid_only_vs_composite_sensitivity",
+      "category": "linkage_integrity",
+      "description": "Sensitivity check of primaryid-only vs composite (primaryid, source_quarter) impact on core PS broad tables",
+      "status": "PASS",
+      "expected": "quantified",
+      "observed": {
+        "tested": true,
+        "differences_found": 0,
+        "examples": []
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-14_outcome_totals_pooled",
+      "category": "outcomes",
+      "description": "Pooled distinct case counts match multi_quarter_lineage.json across all 12 outcome definitions",
+      "status": "PASS",
+      "expected": {
+        "primary_qt_tdp_broad": 8507,
+        "primary_qt_tdp_narrow": 8027,
+        "secondary_heart_failure_broad": 29873,
+        "secondary_heart_failure_narrow": 23735,
+        "secondary_arterial_occlusive_broad": 62344,
+        "secondary_arterial_occlusive_narrow": 23228,
+        "pos_ctrl_pleural_effusion": 10367,
+        "neg_ctrl_inguinal_hernia": 1099,
+        "neg_ctrl_appendicitis": 2222,
+        "neg_ctrl_carpal_tunnel": 2621,
+        "neg_ctrl_umbilical_hernia_eval": 905,
+        "neg_ctrl_lipoma_eval": 554
+      },
+      "observed": {
+        "primary_qt_tdp_broad": 8507,
+        "primary_qt_tdp_narrow": 8027,
+        "secondary_heart_failure_broad": 29873,
+        "secondary_heart_failure_narrow": 23735,
+        "secondary_arterial_occlusive_broad": 62344,
+        "secondary_arterial_occlusive_narrow": 23228,
+        "pos_ctrl_pleural_effusion": 10367,
+        "neg_ctrl_inguinal_hernia": 1099,
+        "neg_ctrl_appendicitis": 2222,
+        "neg_ctrl_carpal_tunnel": 2621,
+        "neg_ctrl_umbilical_hernia_eval": 905,
+        "neg_ctrl_lipoma_eval": 554
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-15_per_tki_ps_case_counts",
+      "category": "cohort",
+      "description": "Per-TKI PS case counts match cohort_characteristics.json for all 8 TKIs",
+      "status": "PASS",
+      "expected": {
+        "IMATINIB": 6272,
+        "DASATINIB": 4914,
+        "NILOTINIB": 2173,
+        "PONATINIB": 2155,
+        "BOSUTINIB": 1649,
+        "ASCIMINIB": 2149,
+        "SUNITINIB": 1292,
+        "AXITINIB": 2750
+      },
+      "observed": {
+        "IMATINIB": 6272,
+        "DASATINIB": 4914,
+        "NILOTINIB": 2173,
+        "PONATINIB": 2155,
+        "BOSUTINIB": 1649,
+        "ASCIMINIB": 2149,
+        "SUNITINIB": 1292,
+        "AXITINIB": 2750
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_primary_ps_full_faers",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_primary_ps_full_faers: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 96,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 96,
+        "cohort_n_total": 4224973,
+        "matched": 96,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_ss_full_faers",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_ss_full_faers: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 96,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 96,
+        "cohort_n_total": 4224973,
+        "matched": 96,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_all8_tki",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_all8_tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 96,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 96,
+        "cohort_n_total": 23354,
+        "matched": 96,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_cml_6tki",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_cml_6tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 72,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 72,
+        "cohort_n_total": 19312,
+        "matched": 72,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_rcc_2tki",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_rcc_2tki: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 24,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 24,
+        "cohort_n_total": 4042,
+        "matched": 24,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_cml_indi_restricted",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_cml_indi_restricted: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 72,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 72,
+        "cohort_n_total": 10793,
+        "matched": 72,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-stratum_pooled_sens_ps_rcc_indi_restricted",
+      "category": "contingency_and_stats",
+      "description": "Stratum pooled_sens_ps_rcc_indi_restricted: row count, cohort N, and every 2x2 cell/stat match multi_quarter_results.json",
+      "status": "PASS",
+      "expected": {
+        "rows": 24,
+        "mismatches": 0
+      },
+      "observed": {
+        "rows": 24,
+        "cohort_n_total": 1740,
+        "matched": 24,
+        "mismatches": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-16_total_result_rows_all_7_strata",
+      "category": "contingency_and_stats",
+      "description": "Total rows across all 7 strata match independent recalculation with zero discrepancies",
+      "status": "PASS",
+      "expected": {
+        "total_rows": 480,
+        "primary_discrepancies": 0,
+        "all_discrepancies": 0
+      },
+      "observed": {
+        "total_rows": 480,
+        "primary_discrepancies": 0,
+        "all_discrepancies": 0
+      },
+      "notes": ""
+    },
+    {
+      "check_id": "P2-17_ps_exposure_overlap_and_unmatched_prod_ai",
+      "category": "data_quality_note",
+      "description": "Check cases with multiple TKI PS drugs and any uncaptured prod_ai strings containing a canonical TKI name",
+      "status": "PASS",
+      "expected": "documented",
+      "observed": {
+        "cases_with_multiple_tki_as_ps": 0,
+        "unmatched_ps_prod_ai_containing_tki_substring": {
+          "PONATINIB": [
+            {
+              "prod_ai": "PONATINIB\\PONATINIB HYDROCHLORIDE",
+              "ps_cases": 97
+            }
+          ],
+          "NILOTINIB": [
+            {
+              "prod_ai": "NILOTINIB HYDROCHLORIDE ANHYDROUS",
+              "ps_cases": 4
+            }
+          ],
+          "SUNITINIB": [
+            {
+              "prod_ai": "SUNITINIB MALEATE",
+              "ps_cases": 1
+            }
+          ]
+        }
+      },
+      "notes": "Combination products or unmapped strings containing TKI INN substring are documented for transparency; exact synonym dictionary matches Protocol."
+    }
+  ]
+}

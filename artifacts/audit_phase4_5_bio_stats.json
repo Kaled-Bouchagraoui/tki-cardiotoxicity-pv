@@ -1,0 +1,3884 @@
+{
+  "generated_utc": "2026-12-23T07:30:14.889335+00:00",
+  "audit_scope": "Phase 4 (ChEMBL hERG Bioactivity & Source Audit) + Phase 5 (Statistical & Verification Audit)",
+  "summary_counts": {
+    "PASS": 22,
+    "FAIL": 2
+  },
+  "total_checks": 24,
+  "checks": [
+    {
+      "check_id": "P4A_CHEMBL_HERG_IMATINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for imatinib (CHEMBL941) vs Milestone 2 exact-nM IC50 count=0",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL941 (censored IC50=0, other types/units={'IC50': 1, 'Ki': 1})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL941",
+        "m2_exact_ic50_nM": 0,
+        "live_queried_exact_ic50_nM": 0,
+        "live_queried_total_all_types": 2,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 0,
+        "live_all_linked_total_all_types": 2,
+        "by_standard_type_all_linked": {
+          "IC50": 1,
+          "Ki": 1
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_DASATINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for dasatinib (CHEMBL1421) vs Milestone 2 exact-nM IC50 count=0",
+      "status": "FAIL",
+      "notes": "Related ChEMBL form(s) contain 8 additional hERG records not under CHEMBL1421: {'CHEMBL5416410': 8} (all-linked exact-nM IC50=4)",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL1421",
+        "m2_exact_ic50_nM": 0,
+        "live_queried_exact_ic50_nM": 0,
+        "live_queried_total_all_types": 0,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 4,
+        "live_all_linked_total_all_types": 8,
+        "by_standard_type_all_linked": {
+          "AC50": 1,
+          "IC50": 4,
+          "Inhibition": 3
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_NILOTINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for nilotinib (CHEMBL255863) vs Milestone 2 exact-nM IC50 count=3",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL255863 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 3, 'pIC50': 1})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL255863",
+        "m2_exact_ic50_nM": 3,
+        "live_queried_exact_ic50_nM": 3,
+        "live_queried_total_all_types": 5,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 3,
+        "live_all_linked_total_all_types": 5,
+        "by_standard_type_all_linked": {
+          "AC50": 1,
+          "IC50": 3,
+          "pIC50": 1
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_PONATINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for ponatinib (CHEMBL1171837) vs Milestone 2 exact-nM IC50 count=2",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1171837 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 2})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL1171837",
+        "m2_exact_ic50_nM": 2,
+        "live_queried_exact_ic50_nM": 2,
+        "live_queried_total_all_types": 3,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 2,
+        "live_all_linked_total_all_types": 3,
+        "by_standard_type_all_linked": {
+          "AC50": 1,
+          "IC50": 2
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_BOSUTINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for bosutinib (CHEMBL288441) vs Milestone 2 exact-nM IC50 count=1",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL288441 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 1, 'Inhibition': 2})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL288441",
+        "m2_exact_ic50_nM": 1,
+        "live_queried_exact_ic50_nM": 1,
+        "live_queried_total_all_types": 4,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 1,
+        "live_all_linked_total_all_types": 4,
+        "by_standard_type_all_linked": {
+          "AC50": 1,
+          "IC50": 1,
+          "Inhibition": 2
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_ASCIMINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for asciminib (CHEMBL4208229) vs Milestone 2 exact-nM IC50 count=1",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL4208229 (censored IC50=1, other types/units={'IC50': 2, 'Inhibition': 2})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL4208229",
+        "m2_exact_ic50_nM": 1,
+        "live_queried_exact_ic50_nM": 1,
+        "live_queried_total_all_types": 4,
+        "live_queried_censored_ic50": 1,
+        "live_all_linked_exact_ic50_nM": 1,
+        "live_all_linked_total_all_types": 4,
+        "by_standard_type_all_linked": {
+          "IC50": 2,
+          "Inhibition": 2
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_SUNITINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for sunitinib (CHEMBL535) vs Milestone 2 exact-nM IC50 count=5",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL535 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 5})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL535",
+        "m2_exact_ic50_nM": 5,
+        "live_queried_exact_ic50_nM": 5,
+        "live_queried_total_all_types": 6,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 5,
+        "live_all_linked_total_all_types": 6,
+        "by_standard_type_all_linked": {
+          "AC50": 1,
+          "IC50": 5
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4A_CHEMBL_HERG_AXITINIB",
+      "category": "phase4a_chembl_herg",
+      "claim": "ChEMBL hERG (CHEMBL240) audit for axitinib (CHEMBL1289926) vs Milestone 2 exact-nM IC50 count=0",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1289926 (censored IC50=0, other types/units={'AC50': 1})",
+      "evidence": {
+        "queried_chembl_id": "CHEMBL1289926",
+        "m2_exact_ic50_nM": 0,
+        "live_queried_exact_ic50_nM": 0,
+        "live_queried_total_all_types": 1,
+        "live_queried_censored_ic50": 0,
+        "live_all_linked_exact_ic50_nM": 0,
+        "live_all_linked_total_all_types": 1,
+        "by_standard_type_all_linked": {
+          "AC50": 1
+        },
+        "fetch_failures": []
+      }
+    },
+    {
+      "check_id": "P4B_BIB_TOTAL",
+      "category": "phase4b_references_bib",
+      "claim": "All 16 entries in references.bib verified live",
+      "status": "PASS",
+      "notes": "Individual entry details in artifacts/source_claim_audit.json",
+      "evidence": {
+        "PASS": 16
+      }
+    },
+    {
+      "check_id": "P4B_SOURCE_REGISTER_TOTAL",
+      "category": "phase4b_source_register",
+      "claim": "All 50 entries in docs/source_register.csv verified live",
+      "status": "FAIL",
+      "notes": "4 CSV formatting issue(s) detected (unquoted commas in URL fields S12-S15). Details in artifacts/source_claim_audit.json",
+      "evidence": {
+        "PASS": 49,
+        "FAIL": 1
+      }
+    },
+    {
+      "check_id": "P5A_EXACT_PERM_ABL1",
+      "category": "phase5a_rank_concordance",
+      "claim": "Independent exact permutation reproduction for ABL1 (k=6, n_perm=720)",
+      "status": "PASS",
+      "notes": "Matches triage_rank_shifts.json exactly.",
+      "evidence": {
+        "spearman_rho": 0.9856,
+        "spearman_exact_p": 0.00556,
+        "kendall_tau_b": 0.9661,
+        "kendall_exact_p": 0.00556,
+        "n_permutations": 720,
+        "mismatches": []
+      }
+    },
+    {
+      "check_id": "P5A_EXACT_PERM_KDR",
+      "category": "phase5a_rank_concordance",
+      "claim": "Independent exact permutation reproduction for KDR (k=2, n_perm=2)",
+      "status": "PASS",
+      "notes": "Matches triage_rank_shifts.json exactly; KDR (k=2) stays strictly descriptive (p=1.0).",
+      "evidence": {
+        "spearman_rho": 1.0,
+        "spearman_exact_p": 1.0,
+        "kendall_tau_b": 1.0,
+        "kendall_exact_p": 1.0,
+        "n_permutations": 2,
+        "mismatches": []
+      }
+    },
+    {
+      "check_id": "P5A_NO_COMPOSITE_AND_STRAT",
+      "category": "phase5a_rank_concordance",
+      "claim": "Verify composite_score_created==false and ABL1 Type I/II clash means match",
+      "status": "PASS",
+      "notes": "",
+      "evidence": {
+        "composite_score_created": false,
+        "type_I_mean": 2.33,
+        "type_II_mean": 48.67,
+        "ratio": 20.86
+      }
+    },
+    {
+      "check_id": "P5B_FI-01",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-01 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "direct_production_guard (verify_sha256)",
+      "evidence": {
+        "fault_id": "FI-01",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (verify_sha256)",
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-02",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-02 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline SQL dedup)",
+      "evidence": {
+        "fault_id": "FI-02",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline SQL dedup)",
+        "reproduced_unmitigated": {
+          "delta_a": 5,
+          "delta_ror": 2.4444,
+          "delta_ror_pct": 50.0,
+          "delta_ic025": 0.52
+        },
+        "reported_unmitigated": {
+          "delta_a": 5,
+          "delta_ror": 2.4444,
+          "delta_ror_pct": 50.0,
+          "delta_ic025": 0.52
+        },
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-03",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-03 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline DELETE exclusion SQL)",
+      "evidence": {
+        "fault_id": "FI-03",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline DELETE exclusion SQL)",
+        "reproduced_unmitigated": {
+          "delta_a": 2,
+          "delta_ror": 0.9778,
+          "delta_ic025": 0.2477
+        },
+        "reported_unmitigated": {
+          "delta_a": 2,
+          "delta_ror": 0.9778,
+          "delta_ic025": 0.2477
+        },
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-04",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-04 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "synthetic_posthoc_count_check (does NOT test real-world role_cod misreporting)",
+      "evidence": {
+        "fault_id": "FI-04",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT test real-world role_cod misreporting)",
+        "reproduced_unmitigated": {
+          "delta_b": 50,
+          "delta_ror": -1.9246,
+          "delta_ror_pct": -39.37,
+          "delta_ic025": -0.5146
+        },
+        "reported_unmitigated": {
+          "delta_b": 50,
+          "delta_ror": -1.9246,
+          "delta_ror_pct": -39.37,
+          "delta_ic025": -0.5146
+        },
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-05",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-05 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "direct_production_guard (assert_klifs_eligible)",
+      "evidence": {
+        "fault_id": "FI-05",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (assert_klifs_eligible)",
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-06",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-06 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "direct_production_guard (compute_disproportionality zero-cell segregation)",
+      "evidence": {
+        "fault_id": "FI-06",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (compute_disproportionality zero-cell segregation)",
+        "reproduced_unmitigated": {
+          "artifactual_ha_ror": 5976.33,
+          "noren_ic025": -10.32
+        },
+        "reported_unmitigated": {
+          "artifactual_ha_ror": 5976.33,
+          "noren_ic025": -10.32,
+          "note": "Silent substitution turns 0 observed events into ROR > 5900"
+        },
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-07",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-07 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "direct_production_guard (compute_disproportionality input validation)",
+      "evidence": {
+        "fault_id": "FI-07",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (compute_disproportionality input validation)",
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5B_FI-08",
+      "category": "phase5b_fault_injection",
+      "claim": "Reproduce FI-08 mitigated and unmitigated behavior",
+      "status": "PASS",
+      "notes": "synthetic_threshold_check (RMSD jump > 2.0 A on toy 20-point cloud; does NOT invoke route_a_kinases mmCIF correspondence guard)",
+      "evidence": {
+        "fault_id": "FI-08",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_threshold_check (RMSD jump > 2.0 A on toy 20-point cloud; does NOT invoke route_a_kinases mmCIF correspondence guard)",
+        "reproduced_unmitigated": {
+          "delta_rmsd_A": 7.394,
+          "delta_clash_pairs": 0
+        },
+        "reported_unmitigated": {
+          "delta_rmsd_A": 7.394,
+          "delta_clash_pairs": 0,
+          "note": "Misaligned transform shifts ligand centroid relative to pocket cavity"
+        },
+        "matches_reported": true
+      }
+    },
+    {
+      "check_id": "P5C_RECOMPUTE_480_STATS",
+      "category": "phase5c_statistics",
+      "claim": "Independently recompute ROR, PRR, Pearson chi2, p-value, IC, IC025, IC975, exact Gamma IC025 for all 480 rows",
+      "status": "PASS",
+      "notes": "",
+      "evidence": {
+        "rows_checked": 480,
+        "mismatch_count": 0,
+        "mismatches_sample": []
+      }
+    },
+    {
+      "check_id": "P5C_MULTIPLE_COMPARISONS",
+      "category": "phase5c_statistics",
+      "claim": "Compute descriptive BH-FDR q-values and Bonferroni p-values across 24, 48, 96, and 480-row families",
+      "status": "PASS",
+      "notes": "Multiple-comparison correction does not remove spontaneous reporting bias; reported strictly as descriptive sensitivity.",
+      "evidence": {
+        "core_24_raw_sig": 15,
+        "core_24_bh_sig": 15,
+        "core_24_bonf_sig": 12,
+        "full_480_m": 466,
+        "full_480_raw_sig": 205,
+        "full_480_bh_sig": 162,
+        "full_480_bonf_sig": 110
+      }
+    },
+    {
+      "check_id": "P5C_SPARSE_EVENT_AUDIT",
+      "category": "phase5c_statistics",
+      "claim": "Quantify sparse-event cells (a=0, 1<=a<=4, E<5, wide CI ratio>10) across all 480 rows and 24 core cardiac tests",
+      "status": "PASS",
+      "notes": "",
+      "evidence": {
+        "full_480": {
+          "total_rows": 480,
+          "zero_cell_a_eq_0": 109,
+          "sparse_nonzero_1_to_4": 125,
+          "total_a_lt_5": 234,
+          "pct_a_lt_5": 48.75,
+          "expected_count_lt_5": 232,
+          "wide_wald_ci_ratio_gt_10": 114
+        },
+        "primary_ps_full_96": {
+          "total_rows": 96,
+          "zero_cell_a_eq_0": 20,
+          "sparse_nonzero_1_to_4": 28,
+          "total_a_lt_5": 48,
+          "pct_a_lt_5": 50.0,
+          "expected_count_lt_5": 52,
+          "wide_wald_ci_ratio_gt_10": 24
+        },
+        "primary_ps_core_24": {
+          "total_rows": 24,
+          "zero_cell_a_eq_0": 1,
+          "sparse_nonzero_1_to_4": 4,
+          "total_a_lt_5": 5,
+          "pct_a_lt_5": 20.83,
+          "expected_count_lt_5": 5,
+          "wide_wald_ci_ratio_gt_10": 3
+        },
+        "negative_controls_ic025_gt_0": [
+          {
+            "drug": "IMATINIB",
+            "outcome_key": "neg_ctrl_inguinal_hernia",
+            "a": 6,
+            "ror": 3.695,
+            "ic025": 0.194
+          }
+        ]
+      }
+    }
+  ],
+  "phase4a_chembl_herg": {
+    "api_base": "https://www.ebi.ac.uk/chembl/api/data",
+    "target_chembl_id": "CHEMBL240",
+    "target_name": "hERG / KCNH2",
+    "accessed_utc": "2026-12-23T07:28:18.689169+00:00",
+    "total_raw_records_across_all_linked_forms": 33,
+    "total_assay_level_groups": 33,
+    "unique_documents": 10,
+    "unique_assays": 26,
+    "per_drug_summary": {
+      "imatinib": {
+        "queried_chembl_id": "CHEMBL941",
+        "m2_source_id": "S16",
+        "m2_reported_exact_ic50_nM_count": 0,
+        "molecule_hierarchy": {
+          "queried_pref_name": "IMATINIB",
+          "queried_molecule_chembl_id": "CHEMBL941",
+          "parent_chembl_id": "CHEMBL941",
+          "active_chembl_id": "CHEMBL941",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL941": "queried_id",
+          "CHEMBL1642": "salt_or_child_same_parent",
+          "CHEMBL2386595": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL1642": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "IMATINIB MESYLATE",
+            "parent_chembl_id": "CHEMBL941",
+            "max_phase": "4.0",
+            "standard_inchi_key": "YLMAHDNUQAMNNX-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL2386595": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": null,
+            "parent_chembl_id": "CHEMBL941",
+            "max_phase": null,
+            "standard_inchi_key": "KTUFNOKKBVMGRW-BMSJAHLVSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 2,
+          "by_standard_type": {
+            "IC50": 1,
+            "Ki": 1
+          },
+          "by_type_relation_unit": {
+            "IC50|None|None": 1,
+            "Ki|None|None": 1
+          },
+          "exact_ic50_nM_count": 0,
+          "exact_ic50_nM_values": [],
+          "exact_ic50_nM_median": null,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 2,
+          "by_standard_type": {
+            "IC50": 1,
+            "Ki": 1
+          },
+          "by_type_relation_unit": {
+            "IC50|None|None": 1,
+            "Ki|None|None": 1
+          },
+          "exact_ic50_nM_count": 0,
+          "exact_ic50_nM_values": [],
+          "exact_ic50_nM_median": null,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL941": {
+            "total_records": 2,
+            "by_standard_type": {
+              "IC50": 1,
+              "Ki": 1
+            },
+            "by_type_relation_unit": {
+              "IC50|None|None": 1,
+              "Ki|None|None": 1
+            },
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL1642": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL2386595": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL941 (censored IC50=0, other types/units={'IC50': 1, 'Ki': 1})"
+        ]
+      },
+      "dasatinib": {
+        "queried_chembl_id": "CHEMBL1421",
+        "m2_source_id": "S17",
+        "m2_reported_exact_ic50_nM_count": 0,
+        "molecule_hierarchy": {
+          "queried_pref_name": "DASATINIB ANHYDROUS",
+          "queried_molecule_chembl_id": "CHEMBL1421",
+          "parent_chembl_id": "CHEMBL1421",
+          "active_chembl_id": "CHEMBL1421",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL1421": "queried_id",
+          "CHEMBL5314601": "salt_or_child_same_parent",
+          "CHEMBL5416410": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL5314601": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "DASATINIB LAURYLSULFATE",
+            "parent_chembl_id": "CHEMBL1421",
+            "max_phase": "1.0",
+            "standard_inchi_key": "SWMPKFFMQAIAEW-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL5416410": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "DASATINIB",
+            "parent_chembl_id": "CHEMBL1421",
+            "max_phase": "4.0",
+            "standard_inchi_key": "XHXFZZNHDVTMLI-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 0,
+          "by_standard_type": {},
+          "by_type_relation_unit": {},
+          "exact_ic50_nM_count": 0,
+          "exact_ic50_nM_values": [],
+          "exact_ic50_nM_median": null,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 8,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 4,
+            "Inhibition": 3
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 4,
+            "Inhibition|=|%": 3
+          },
+          "exact_ic50_nM_count": 4,
+          "exact_ic50_nM_values": [
+            14300.0,
+            15848.93,
+            50118.72,
+            50118.72
+          ],
+          "exact_ic50_nM_median": 32983.825,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL1421": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL5314601": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL5416410": {
+            "total_records": 8,
+            "by_standard_type": {
+              "AC50": 1,
+              "IC50": 4,
+              "Inhibition": 3
+            },
+            "by_type_relation_unit": {
+              "AC50|=|nM": 1,
+              "IC50|=|nM": 4,
+              "Inhibition|=|%": 3
+            },
+            "exact_ic50_nM_count": 4,
+            "exact_ic50_nM_values": [
+              14300.0,
+              15848.93,
+              50118.72,
+              50118.72
+            ],
+            "exact_ic50_nM_median": 32983.825,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Related ChEMBL form(s) contain 8 additional hERG records not under CHEMBL1421: {'CHEMBL5416410': 8} (all-linked exact-nM IC50=4)"
+        ]
+      },
+      "nilotinib": {
+        "queried_chembl_id": "CHEMBL255863",
+        "m2_source_id": "S18",
+        "m2_reported_exact_ic50_nM_count": 3,
+        "molecule_hierarchy": {
+          "queried_pref_name": "NILOTINIB",
+          "queried_molecule_chembl_id": "CHEMBL255863",
+          "parent_chembl_id": "CHEMBL255863",
+          "active_chembl_id": "CHEMBL255863",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL255863": "queried_id",
+          "CHEMBL1201740": "salt_or_child_same_parent",
+          "CHEMBL6068409": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL1201740": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "NILOTINIB HYDROCHLORIDE MONOHYDRATE",
+            "parent_chembl_id": "CHEMBL255863",
+            "max_phase": "4.0",
+            "standard_inchi_key": "YCBPQSYLYYBPDW-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL6068409": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "NILOTINIB LAURYLSULFATE",
+            "parent_chembl_id": "CHEMBL255863",
+            "max_phase": "1.0",
+            "standard_inchi_key": "HLUJVEHZMWWRNT-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 5,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 3,
+            "pIC50": 1
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 3,
+            "pIC50|None|None": 1
+          },
+          "exact_ic50_nM_count": 3,
+          "exact_ic50_nM_values": [
+            125.89,
+            450.0,
+            63095.73
+          ],
+          "exact_ic50_nM_median": 450.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 5,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 3,
+            "pIC50": 1
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 3,
+            "pIC50|None|None": 1
+          },
+          "exact_ic50_nM_count": 3,
+          "exact_ic50_nM_values": [
+            125.89,
+            450.0,
+            63095.73
+          ],
+          "exact_ic50_nM_median": 450.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL255863": {
+            "total_records": 5,
+            "by_standard_type": {
+              "AC50": 1,
+              "IC50": 3,
+              "pIC50": 1
+            },
+            "by_type_relation_unit": {
+              "AC50|=|nM": 1,
+              "IC50|=|nM": 3,
+              "pIC50|None|None": 1
+            },
+            "exact_ic50_nM_count": 3,
+            "exact_ic50_nM_values": [
+              125.89,
+              450.0,
+              63095.73
+            ],
+            "exact_ic50_nM_median": 450.0,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL1201740": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL6068409": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL255863 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 3, 'pIC50': 1})"
+        ]
+      },
+      "ponatinib": {
+        "queried_chembl_id": "CHEMBL1171837",
+        "m2_source_id": "S19",
+        "m2_reported_exact_ic50_nM_count": 2,
+        "molecule_hierarchy": {
+          "queried_pref_name": "PONATINIB",
+          "queried_molecule_chembl_id": "CHEMBL1171837",
+          "parent_chembl_id": "CHEMBL1171837",
+          "active_chembl_id": "CHEMBL1171837",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL1171837": "queried_id",
+          "CHEMBL2105708": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL2105708": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "PONATINIB HYDROCHLORIDE",
+            "parent_chembl_id": "CHEMBL1171837",
+            "max_phase": "4.0",
+            "standard_inchi_key": "BWTNNZPNKQIADY-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 3,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 2
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 2
+          },
+          "exact_ic50_nM_count": 2,
+          "exact_ic50_nM_values": [
+            770.0,
+            8000.0
+          ],
+          "exact_ic50_nM_median": 4385.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 3,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 2
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 2
+          },
+          "exact_ic50_nM_count": 2,
+          "exact_ic50_nM_values": [
+            770.0,
+            8000.0
+          ],
+          "exact_ic50_nM_median": 4385.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL1171837": {
+            "total_records": 3,
+            "by_standard_type": {
+              "AC50": 1,
+              "IC50": 2
+            },
+            "by_type_relation_unit": {
+              "AC50|=|nM": 1,
+              "IC50|=|nM": 2
+            },
+            "exact_ic50_nM_count": 2,
+            "exact_ic50_nM_values": [
+              770.0,
+              8000.0
+            ],
+            "exact_ic50_nM_median": 4385.0,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL2105708": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1171837 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 2})"
+        ]
+      },
+      "bosutinib": {
+        "queried_chembl_id": "CHEMBL288441",
+        "m2_source_id": "S45",
+        "m2_reported_exact_ic50_nM_count": 1,
+        "molecule_hierarchy": {
+          "queried_pref_name": "BOSUTINIB",
+          "queried_molecule_chembl_id": "CHEMBL288441",
+          "parent_chembl_id": "CHEMBL288441",
+          "active_chembl_id": "CHEMBL288441",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL288441": "queried_id",
+          "CHEMBL2095206": "salt_or_child_same_parent",
+          "CHEMBL2131134": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL2095206": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "BOSUTINIB MONOHYDRATE",
+            "parent_chembl_id": "CHEMBL288441",
+            "max_phase": "4.0",
+            "standard_inchi_key": "BXPOSPOKHGNMEP-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL2131134": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": null,
+            "parent_chembl_id": "CHEMBL288441",
+            "max_phase": null,
+            "standard_inchi_key": "KBLGKECLADKUHT-UHFFFAOYSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 4,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 1,
+            "Inhibition": 2
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 1,
+            "Inhibition|=|%": 2
+          },
+          "exact_ic50_nM_count": 1,
+          "exact_ic50_nM_values": [
+            1010.0
+          ],
+          "exact_ic50_nM_median": 1010.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 4,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 1,
+            "Inhibition": 2
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 1,
+            "Inhibition|=|%": 2
+          },
+          "exact_ic50_nM_count": 1,
+          "exact_ic50_nM_values": [
+            1010.0
+          ],
+          "exact_ic50_nM_median": 1010.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL288441": {
+            "total_records": 4,
+            "by_standard_type": {
+              "AC50": 1,
+              "IC50": 1,
+              "Inhibition": 2
+            },
+            "by_type_relation_unit": {
+              "AC50|=|nM": 1,
+              "IC50|=|nM": 1,
+              "Inhibition|=|%": 2
+            },
+            "exact_ic50_nM_count": 1,
+            "exact_ic50_nM_values": [
+              1010.0
+            ],
+            "exact_ic50_nM_median": 1010.0,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL2095206": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL2131134": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL288441 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 1, 'Inhibition': 2})"
+        ]
+      },
+      "asciminib": {
+        "queried_chembl_id": "CHEMBL4208229",
+        "m2_source_id": "S46",
+        "m2_reported_exact_ic50_nM_count": 1,
+        "molecule_hierarchy": {
+          "queried_pref_name": "ASCIMINIB",
+          "queried_molecule_chembl_id": "CHEMBL4208229",
+          "parent_chembl_id": "CHEMBL4208229",
+          "active_chembl_id": "CHEMBL4208229",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL4208229": "queried_id",
+          "CHEMBL4297220": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL4297220": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "ASCIMINIB HYDROCHLORIDE",
+            "parent_chembl_id": "CHEMBL4208229",
+            "max_phase": "4.0",
+            "standard_inchi_key": "HGCOOPLEWPBLOY-PFEQFJNWSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 4,
+          "by_standard_type": {
+            "IC50": 2,
+            "Inhibition": 2
+          },
+          "by_type_relation_unit": {
+            "IC50|=|nM": 1,
+            "IC50|>|nM": 1,
+            "Inhibition|=|%": 2
+          },
+          "exact_ic50_nM_count": 1,
+          "exact_ic50_nM_values": [
+            26000.0
+          ],
+          "exact_ic50_nM_median": 26000.0,
+          "censored_ic50_nM_count": 1,
+          "censored_ic50_nM_values": [
+            ">30000.0"
+          ]
+        },
+        "all_linked_forms_summary": {
+          "total_records": 4,
+          "by_standard_type": {
+            "IC50": 2,
+            "Inhibition": 2
+          },
+          "by_type_relation_unit": {
+            "IC50|=|nM": 1,
+            "IC50|>|nM": 1,
+            "Inhibition|=|%": 2
+          },
+          "exact_ic50_nM_count": 1,
+          "exact_ic50_nM_values": [
+            26000.0
+          ],
+          "exact_ic50_nM_median": 26000.0,
+          "censored_ic50_nM_count": 1,
+          "censored_ic50_nM_values": [
+            ">30000.0"
+          ]
+        },
+        "summary_by_form": {
+          "CHEMBL4208229": {
+            "total_records": 4,
+            "by_standard_type": {
+              "IC50": 2,
+              "Inhibition": 2
+            },
+            "by_type_relation_unit": {
+              "IC50|=|nM": 1,
+              "IC50|>|nM": 1,
+              "Inhibition|=|%": 2
+            },
+            "exact_ic50_nM_count": 1,
+            "exact_ic50_nM_values": [
+              26000.0
+            ],
+            "exact_ic50_nM_median": 26000.0,
+            "censored_ic50_nM_count": 1,
+            "censored_ic50_nM_values": [
+              ">30000.0"
+            ]
+          },
+          "CHEMBL4297220": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL4208229 (censored IC50=1, other types/units={'IC50': 2, 'Inhibition': 2})"
+        ]
+      },
+      "sunitinib": {
+        "queried_chembl_id": "CHEMBL535",
+        "m2_source_id": "S47",
+        "m2_reported_exact_ic50_nM_count": 5,
+        "molecule_hierarchy": {
+          "queried_pref_name": "SUNITINIB",
+          "queried_molecule_chembl_id": "CHEMBL535",
+          "parent_chembl_id": "CHEMBL535",
+          "active_chembl_id": "CHEMBL535",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL535": "queried_id",
+          "CHEMBL1567": "salt_or_child_same_parent",
+          "CHEMBL3109278": "salt_or_child_same_parent",
+          "CHEMBL3542310": "salt_or_child_same_parent"
+        },
+        "linked_form_details": {
+          "CHEMBL1567": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": "SUNITINIB MALATE",
+            "parent_chembl_id": "CHEMBL535",
+            "max_phase": "4.0",
+            "standard_inchi_key": "LBWFXVZLPYTWQI-IPOVEDGCSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL3109278": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": null,
+            "parent_chembl_id": "CHEMBL535",
+            "max_phase": null,
+            "standard_inchi_key": "LBWFXVZLPYTWQI-HBPAQXCTSA-N",
+            "molecule_type": "Small molecule"
+          },
+          "CHEMBL3542310": {
+            "role": "salt_or_child_same_parent",
+            "pref_name": null,
+            "parent_chembl_id": "CHEMBL535",
+            "max_phase": null,
+            "standard_inchi_key": "LBWFXVZLPYTWQI-LJHXPVAMSA-N",
+            "molecule_type": "Small molecule"
+          }
+        },
+        "queried_id_summary": {
+          "total_records": 6,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 5
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 5
+          },
+          "exact_ic50_nM_count": 5,
+          "exact_ic50_nM_values": [
+            251.19,
+            500.0,
+            500.0,
+            7943.28,
+            10000.0
+          ],
+          "exact_ic50_nM_median": 500.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 6,
+          "by_standard_type": {
+            "AC50": 1,
+            "IC50": 5
+          },
+          "by_type_relation_unit": {
+            "AC50|=|nM": 1,
+            "IC50|=|nM": 5
+          },
+          "exact_ic50_nM_count": 5,
+          "exact_ic50_nM_values": [
+            251.19,
+            500.0,
+            500.0,
+            7943.28,
+            10000.0
+          ],
+          "exact_ic50_nM_median": 500.0,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL535": {
+            "total_records": 6,
+            "by_standard_type": {
+              "AC50": 1,
+              "IC50": 5
+            },
+            "by_type_relation_unit": {
+              "AC50|=|nM": 1,
+              "IC50|=|nM": 5
+            },
+            "exact_ic50_nM_count": 5,
+            "exact_ic50_nM_values": [
+              251.19,
+              500.0,
+              500.0,
+              7943.28,
+              10000.0
+            ],
+            "exact_ic50_nM_median": 500.0,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL1567": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL3109278": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          },
+          "CHEMBL3542310": {
+            "total_records": 0,
+            "by_standard_type": {},
+            "by_type_relation_unit": {},
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL535 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 5})"
+        ]
+      },
+      "axitinib": {
+        "queried_chembl_id": "CHEMBL1289926",
+        "m2_source_id": "S48",
+        "m2_reported_exact_ic50_nM_count": 0,
+        "molecule_hierarchy": {
+          "queried_pref_name": "AXITINIB",
+          "queried_molecule_chembl_id": "CHEMBL1289926",
+          "parent_chembl_id": "CHEMBL1289926",
+          "active_chembl_id": "CHEMBL1289926",
+          "max_phase": "4.0"
+        },
+        "linked_forms": {
+          "CHEMBL1289926": "queried_id"
+        },
+        "linked_form_details": {},
+        "queried_id_summary": {
+          "total_records": 1,
+          "by_standard_type": {
+            "AC50": 1
+          },
+          "by_type_relation_unit": {
+            "AC50|>|nM": 1
+          },
+          "exact_ic50_nM_count": 0,
+          "exact_ic50_nM_values": [],
+          "exact_ic50_nM_median": null,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "all_linked_forms_summary": {
+          "total_records": 1,
+          "by_standard_type": {
+            "AC50": 1
+          },
+          "by_type_relation_unit": {
+            "AC50|>|nM": 1
+          },
+          "exact_ic50_nM_count": 0,
+          "exact_ic50_nM_values": [],
+          "exact_ic50_nM_median": null,
+          "censored_ic50_nM_count": 0,
+          "censored_ic50_nM_values": []
+        },
+        "summary_by_form": {
+          "CHEMBL1289926": {
+            "total_records": 1,
+            "by_standard_type": {
+              "AC50": 1
+            },
+            "by_type_relation_unit": {
+              "AC50|>|nM": 1
+            },
+            "exact_ic50_nM_count": 0,
+            "exact_ic50_nM_values": [],
+            "exact_ic50_nM_median": null,
+            "censored_ic50_nM_count": 0,
+            "censored_ic50_nM_values": []
+          }
+        },
+        "fetch_failures": [],
+        "discrepancies_vs_m2": [
+          "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1289926 (censored IC50=0, other types/units={'AC50': 1})"
+        ]
+      }
+    },
+    "assay_level_table": [
+      {
+        "drug": "asciminib",
+        "queried_chembl_id": "CHEMBL4208229",
+        "record_chembl_id": "CHEMBL4208229",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4196169",
+        "doi": "10.1021/acs.jmedchem.8b01040",
+        "pubmed_id": 30137981,
+        "journal": "J Med Chem",
+        "year": 2018,
+        "doc_title": "Discovery of Asciminib (ABL001), an Allosteric Inhibitor of the Tyrosine Kinase Activity of BCR-ABL1.",
+        "assay_chembl_id": "CHEMBL4200746",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Displacement of [3H]dofetilide from human ERG by high throughput assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": ">",
+        "measurement_count": 1,
+        "values": [
+          30000.0
+        ],
+        "min_value": 30000.0,
+        "median_value": 30000.0,
+        "max_value": 30000.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          18557374
+        ]
+      },
+      {
+        "drug": "asciminib",
+        "queried_chembl_id": "CHEMBL4208229",
+        "record_chembl_id": "CHEMBL4208229",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4196169",
+        "doi": "10.1021/acs.jmedchem.8b01040",
+        "pubmed_id": 30137981,
+        "journal": "J Med Chem",
+        "year": 2018,
+        "doc_title": "Discovery of Asciminib (ABL001), an Allosteric Inhibitor of the Tyrosine Kinase Activity of BCR-ABL1.",
+        "assay_chembl_id": "CHEMBL4200760",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG by automated patch clamp assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          26000.0
+        ],
+        "min_value": 26000.0,
+        "median_value": 26000.0,
+        "max_value": 26000.0,
+        "pchembl_values": [
+          4.58
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          18557382
+        ]
+      },
+      {
+        "drug": "asciminib",
+        "queried_chembl_id": "CHEMBL4208229",
+        "record_chembl_id": "CHEMBL4208229",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4196169",
+        "doi": "10.1021/acs.jmedchem.8b01040",
+        "pubmed_id": 30137981,
+        "journal": "J Med Chem",
+        "year": 2018,
+        "doc_title": "Discovery of Asciminib (ABL001), an Allosteric Inhibitor of the Tyrosine Kinase Activity of BCR-ABL1.",
+        "assay_chembl_id": "CHEMBL4200762",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG at 10 uM by manual patch clamp assay",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          -1.0
+        ],
+        "min_value": -1.0,
+        "median_value": -1.0,
+        "max_value": -1.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          18557383
+        ]
+      },
+      {
+        "drug": "asciminib",
+        "queried_chembl_id": "CHEMBL4208229",
+        "record_chembl_id": "CHEMBL4208229",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4196169",
+        "doi": "10.1021/acs.jmedchem.8b01040",
+        "pubmed_id": 30137981,
+        "journal": "J Med Chem",
+        "year": 2018,
+        "doc_title": "Discovery of Asciminib (ABL001), an Allosteric Inhibitor of the Tyrosine Kinase Activity of BCR-ABL1.",
+        "assay_chembl_id": "CHEMBL4200763",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG at 30 uM by manual patch clamp assay",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          15.0
+        ],
+        "min_value": 15.0,
+        "median_value": 15.0,
+        "max_value": 15.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          18557384
+        ]
+      },
+      {
+        "drug": "axitinib",
+        "queried_chembl_id": "CHEMBL1289926",
+        "record_chembl_id": "CHEMBL1289926",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": ">",
+        "measurement_count": 1,
+        "values": [
+          30000.0
+        ],
+        "min_value": 30000.0,
+        "median_value": 30000.0,
+        "max_value": 30000.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25118362
+        ]
+      },
+      {
+        "drug": "bosutinib",
+        "queried_chembl_id": "CHEMBL288441",
+        "record_chembl_id": "CHEMBL288441",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          1385.6
+        ],
+        "min_value": 1385.6,
+        "median_value": 1385.6,
+        "max_value": 1385.6,
+        "pchembl_values": [
+          5.86
+        ],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25117357
+        ]
+      },
+      {
+        "drug": "bosutinib",
+        "queried_chembl_id": "CHEMBL288441",
+        "record_chembl_id": "CHEMBL288441",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5370690",
+        "doi": "10.1021/acsmedchemlett.3c00479",
+        "pubmed_id": 38116407,
+        "journal": "ACS Med Chem Lett",
+        "year": 2023,
+        "doc_title": "Atypical <i>N</i>-Alkyl to <i>N</i>-Noralkoxy Switch in a Dual cSRC/BCR-ABL1 Kinase Inhibitor Improves Drug Efflux and hERG Affinity.",
+        "assay_chembl_id": "CHEMBL5375739",
+        "assay_type": "T",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of hERG stably expressed in HEK293 cells by patch clamp assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          1010.0
+        ],
+        "min_value": 1010.0,
+        "median_value": 1010.0,
+        "max_value": 1010.0,
+        "pchembl_values": [
+          6.0
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25669020
+        ]
+      },
+      {
+        "drug": "bosutinib",
+        "queried_chembl_id": "CHEMBL288441",
+        "record_chembl_id": "CHEMBL288441",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5370690",
+        "doi": "10.1021/acsmedchemlett.3c00479",
+        "pubmed_id": 38116407,
+        "journal": "ACS Med Chem Lett",
+        "year": 2023,
+        "doc_title": "Atypical <i>N</i>-Alkyl to <i>N</i>-Noralkoxy Switch in a Dual cSRC/BCR-ABL1 Kinase Inhibitor Improves Drug Efflux and hERG Affinity.",
+        "assay_chembl_id": "CHEMBL5375740",
+        "assay_type": "T",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of hERG stably expressed in HEK293 cells at 1 uM by patch clamp assay relative to control",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          52.0
+        ],
+        "min_value": 52.0,
+        "median_value": 52.0,
+        "max_value": 52.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25669022
+        ]
+      },
+      {
+        "drug": "bosutinib",
+        "queried_chembl_id": "CHEMBL288441",
+        "record_chembl_id": "CHEMBL288441",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5370690",
+        "doi": "10.1021/acsmedchemlett.3c00479",
+        "pubmed_id": 38116407,
+        "journal": "ACS Med Chem Lett",
+        "year": 2023,
+        "doc_title": "Atypical <i>N</i>-Alkyl to <i>N</i>-Noralkoxy Switch in a Dual cSRC/BCR-ABL1 Kinase Inhibitor Improves Drug Efflux and hERG Affinity.",
+        "assay_chembl_id": "CHEMBL5375741",
+        "assay_type": "T",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of hERG stably expressed in HEK293 cells at 10 uM by patch clamp assay relative to control",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          93.0
+        ],
+        "min_value": 93.0,
+        "median_value": 93.0,
+        "max_value": 93.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25669024
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430325",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) measured using manual patch clamp assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          15848.93
+        ],
+        "min_value": 15848.93,
+        "median_value": 15848.93,
+        "max_value": 15848.93,
+        "pchembl_values": [
+          4.8
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258075
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430694",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) K1 cells stably expressing hERG measured using IonWorks Quattro automated patch clamp platform",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          50118.72
+        ],
+        "min_value": 50118.72,
+        "median_value": 50118.72,
+        "max_value": 50118.72,
+        "pchembl_values": [
+          4.3
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258015
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430726",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) cells stable expressing hERG measured using IonWorks Barracuda automated patch clamp platform",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          50118.72
+        ],
+        "min_value": 50118.72,
+        "median_value": 50118.72,
+        "max_value": 50118.72,
+        "pchembl_values": [
+          4.3
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258047
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL4806967",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": 2020,
+        "doc_title": "Heterocyclic kinase inhibitors and uses thereof",
+        "assay_chembl_id": "CHEMBL4807664",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG expressed in HEK cells at 3 uM by automated electrophysiology assay",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          6.0
+        ],
+        "min_value": 6.0,
+        "median_value": 6.0,
+        "max_value": 6.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          23127636
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL4806967",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": 2020,
+        "doc_title": "Heterocyclic kinase inhibitors and uses thereof",
+        "assay_chembl_id": "CHEMBL4807665",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG expressed in HEK cells at 10 uM by automated electrophysiology assay",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          36.0
+        ],
+        "min_value": 36.0,
+        "median_value": 36.0,
+        "max_value": 36.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          23127637
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL4806967",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": 2020,
+        "doc_title": "Heterocyclic kinase inhibitors and uses thereof",
+        "assay_chembl_id": "CHEMBL4807666",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG expressed in HEK cells at 30 uM by automated electrophysiology assay",
+        "standard_type": "Inhibition",
+        "standard_units": "%",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          77.0
+        ],
+        "min_value": 77.0,
+        "median_value": 77.0,
+        "max_value": 77.0,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          23127639
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL4806967",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": 2020,
+        "doc_title": "Heterocyclic kinase inhibitors and uses thereof",
+        "assay_chembl_id": "CHEMBL4807667",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG expressed in HEK cells by automated electrophysiology assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          14300.0
+        ],
+        "min_value": 14300.0,
+        "median_value": 14300.0,
+        "max_value": 14300.0,
+        "pchembl_values": [
+          4.84
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          23127641
+        ]
+      },
+      {
+        "drug": "dasatinib",
+        "queried_chembl_id": "CHEMBL1421",
+        "record_chembl_id": "CHEMBL5416410",
+        "form_role": "salt_or_child_same_parent",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          27985.9
+        ],
+        "min_value": 27985.9,
+        "median_value": 27985.9,
+        "max_value": 27985.9,
+        "pchembl_values": [
+          4.55
+        ],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25118764
+        ]
+      },
+      {
+        "drug": "imatinib",
+        "queried_chembl_id": "CHEMBL941",
+        "record_chembl_id": "CHEMBL941",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL1909046",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": null,
+        "doc_title": "DrugMatrix in vitro pharmacology data",
+        "assay_chembl_id": "CHEMBL1909190",
+        "assay_type": "B",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "DRUGMATRIX: Potassium Channel HERG radioligand binding (ligand: [3H] Astemizole)",
+        "standard_type": "IC50",
+        "standard_units": null,
+        "standard_relation": null,
+        "measurement_count": 1,
+        "values": [],
+        "min_value": null,
+        "median_value": null,
+        "max_value": null,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Inhibition < 50% @ 10 uM and thus dose-reponse curve not measured"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          7654009
+        ]
+      },
+      {
+        "drug": "imatinib",
+        "queried_chembl_id": "CHEMBL941",
+        "record_chembl_id": "CHEMBL941",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL1909046",
+        "doi": null,
+        "pubmed_id": null,
+        "journal": null,
+        "year": null,
+        "doc_title": "DrugMatrix in vitro pharmacology data",
+        "assay_chembl_id": "CHEMBL1909190",
+        "assay_type": "B",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "DRUGMATRIX: Potassium Channel HERG radioligand binding (ligand: [3H] Astemizole)",
+        "standard_type": "Ki",
+        "standard_units": null,
+        "standard_relation": null,
+        "measurement_count": 1,
+        "values": [],
+        "min_value": null,
+        "median_value": null,
+        "max_value": null,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Inhibition < 50% @ 10 uM and thus dose-reponse curve not measured"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          7654010
+        ]
+      },
+      {
+        "drug": "nilotinib",
+        "queried_chembl_id": "CHEMBL255863",
+        "record_chembl_id": "CHEMBL255863",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430341",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) measured using manual patch clamp assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          125.89
+        ],
+        "min_value": 125.89,
+        "median_value": 125.89,
+        "max_value": 125.89,
+        "pchembl_values": [
+          6.9
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258091
+        ]
+      },
+      {
+        "drug": "nilotinib",
+        "queried_chembl_id": "CHEMBL255863",
+        "record_chembl_id": "CHEMBL255863",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430710",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) K1 cells stably expressing hERG measured using IonWorks Quattro automated patch clamp platform",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          63095.73
+        ],
+        "min_value": 63095.73,
+        "median_value": 63095.73,
+        "max_value": 63095.73,
+        "pchembl_values": [
+          4.2
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258031
+        ]
+      },
+      {
+        "drug": "nilotinib",
+        "queried_chembl_id": "CHEMBL255863",
+        "record_chembl_id": "CHEMBL255863",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430740",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) cells stable expressing hERG measured using IonWorks Barracuda automated patch clamp platform",
+        "standard_type": "pIC50",
+        "standard_units": null,
+        "standard_relation": null,
+        "measurement_count": 1,
+        "values": [],
+        "min_value": null,
+        "median_value": null,
+        "max_value": null,
+        "pchembl_values": [],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258061
+        ]
+      },
+      {
+        "drug": "nilotinib",
+        "queried_chembl_id": "CHEMBL255863",
+        "record_chembl_id": "CHEMBL255863",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4602709",
+        "doi": "10.1021/acsmedchemlett.9b00612",
+        "pubmed_id": 32292555,
+        "journal": "ACS Med Chem Lett",
+        "year": 2020,
+        "doc_title": "Accelerated Discovery of Novel Ponatinib Analogs with Improved Properties for the Treatment of Parkinson's Disease.",
+        "assay_chembl_id": "CHEMBL4605649",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG incubated for 4 hrs by competitive fluorescence tracer binding based assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          450.0
+        ],
+        "min_value": 450.0,
+        "median_value": 450.0,
+        "max_value": 450.0,
+        "pchembl_values": [
+          6.35
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          20609026
+        ]
+      },
+      {
+        "drug": "nilotinib",
+        "queried_chembl_id": "CHEMBL255863",
+        "record_chembl_id": "CHEMBL255863",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          2300.0
+        ],
+        "min_value": 2300.0,
+        "median_value": 2300.0,
+        "max_value": 2300.0,
+        "pchembl_values": [
+          5.64
+        ],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25117568
+        ]
+      },
+      {
+        "drug": "ponatinib",
+        "queried_chembl_id": "CHEMBL1171837",
+        "record_chembl_id": "CHEMBL1171837",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4602709",
+        "doi": "10.1021/acsmedchemlett.9b00612",
+        "pubmed_id": 32292555,
+        "journal": "ACS Med Chem Lett",
+        "year": 2020,
+        "doc_title": "Accelerated Discovery of Novel Ponatinib Analogs with Improved Properties for the Treatment of Parkinson's Disease.",
+        "assay_chembl_id": "CHEMBL4605649",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG incubated for 4 hrs by competitive fluorescence tracer binding based assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          770.0
+        ],
+        "min_value": 770.0,
+        "median_value": 770.0,
+        "max_value": 770.0,
+        "pchembl_values": [
+          6.11
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          20609042
+        ]
+      },
+      {
+        "drug": "ponatinib",
+        "queried_chembl_id": "CHEMBL1171837",
+        "record_chembl_id": "CHEMBL1171837",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5038588",
+        "doi": "10.1021/acs.jmedchem.1c00082",
+        "pubmed_id": 34011155,
+        "journal": "J Med Chem",
+        "year": 2021,
+        "doc_title": "Discovery of a Candidate Containing an (<i>S</i>)-3,3-Difluoro-1-(4-methylpiperazin-1-yl)-2,3-dihydro-1<i>H</i>-inden Scaffold as a Highly Potent Pan-Inhibitor of the BCR-ABL Kinase Including the T315I-Resistant Mutant for the Treatment of Chronic Myeloid Leukemia.",
+        "assay_chembl_id": "CHEMBL5039672",
+        "assay_type": "T",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of hERG",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          8000.0
+        ],
+        "min_value": 8000.0,
+        "median_value": 8000.0,
+        "max_value": 8000.0,
+        "pchembl_values": [
+          5.1
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          24385128
+        ]
+      },
+      {
+        "drug": "ponatinib",
+        "queried_chembl_id": "CHEMBL1171837",
+        "record_chembl_id": "CHEMBL1171837",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          7599.9
+        ],
+        "min_value": 7599.9,
+        "median_value": 7599.9,
+        "max_value": 7599.9,
+        "pchembl_values": [
+          5.12
+        ],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25117578
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3286339",
+        "doi": "10.1016/j.ejmech.2014.05.051",
+        "pubmed_id": 24904961,
+        "journal": "Eur J Med Chem",
+        "year": 2014,
+        "doc_title": "Synthesis and in vivo SAR study of indolin-2-one-based multi-targeted inhibitors as potential anticancer agents.",
+        "assay_chembl_id": "CHEMBL3296755",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          500.0
+        ],
+        "min_value": 500.0,
+        "median_value": 500.0,
+        "max_value": 500.0,
+        "pchembl_values": [
+          6.3
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          14715940
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430349",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) measured using manual patch clamp assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          251.19
+        ],
+        "min_value": 251.19,
+        "median_value": 251.19,
+        "max_value": 251.19,
+        "pchembl_values": [
+          6.6
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258099
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430718",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) K1 cells stably expressing hERG measured using IonWorks Quattro automated patch clamp platform",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          10000.0
+        ],
+        "min_value": 10000.0,
+        "median_value": 10000.0,
+        "max_value": 10000.0,
+        "pchembl_values": [
+          5.0
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258039
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL3430320",
+        "doi": "10.1016/j.vascn.2014.07.002",
+        "pubmed_id": 25087753,
+        "journal": "J Pharmacol Toxicol Methods",
+        "year": 2014,
+        "doc_title": "Prediction of Thorough QT study results using action potential simulations based on ion channel screens.",
+        "assay_chembl_id": "CHEMBL3430745",
+        "assay_type": "F",
+        "assay_organism": "Cricetulus griseus",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Inhibition of rapid delayed inward rectifying potassium current (IKr) in Chinese hamster ovary (CHO) cells stable expressing hERG measured using IonWorks Barracuda automated patch clamp platform",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          7943.28
+        ],
+        "min_value": 7943.28,
+        "median_value": 7943.28,
+        "max_value": 7943.28,
+        "pchembl_values": [
+          5.1
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          15258066
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL4007390",
+        "doi": "10.1016/j.ejmech.2016.12.038",
+        "pubmed_id": 28038328,
+        "journal": "Eur J Med Chem",
+        "year": 2017,
+        "doc_title": "Design, synthesis and biological evaluation of indolin-2-one-based derivatives as potent, selective and efficacious inhibitors of FMS-like tyrosine kinase3 (FLT3).",
+        "assay_chembl_id": "CHEMBL4007981",
+        "assay_type": "B",
+        "assay_organism": "Homo sapiens",
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "D",
+        "confidence_score": 9,
+        "assay_description": "Inhibition of human ERG expressed in CHO cells by Qpatch assay",
+        "standard_type": "IC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          500.0
+        ],
+        "min_value": 500.0,
+        "median_value": 500.0,
+        "max_value": 500.0,
+        "pchembl_values": [
+          6.3
+        ],
+        "is_exact_ic50_nM": true,
+        "activity_comments": [],
+        "data_validity_comments": [],
+        "activity_ids": [
+          18033173
+        ]
+      },
+      {
+        "drug": "sunitinib",
+        "queried_chembl_id": "CHEMBL535",
+        "record_chembl_id": "CHEMBL535",
+        "form_role": "queried_id",
+        "document_chembl_id": "CHEMBL5291721",
+        "doi": "10.1038/s41467-023-40064-9",
+        "pubmed_id": 37468498,
+        "journal": "Nat Commun",
+        "year": 2023,
+        "doc_title": "A preclinical secondary pharmacology resource illuminates target-adverse drug reaction associations of marketed drugs.",
+        "assay_chembl_id": "CHEMBL5291828",
+        "assay_type": "F",
+        "assay_organism": null,
+        "target_chembl_id": "CHEMBL240",
+        "relationship_type": "H",
+        "confidence_score": 8,
+        "assay_description": "Compound was evaluated for inhibition of human KCNH2 in an in vitro assay with cellular components measured by membrane filtration, radioactivity method",
+        "standard_type": "AC50",
+        "standard_units": "nM",
+        "standard_relation": "=",
+        "measurement_count": 1,
+        "values": [
+          581.7
+        ],
+        "min_value": 581.7,
+        "median_value": 581.7,
+        "max_value": 581.7,
+        "pchembl_values": [
+          6.24
+        ],
+        "is_exact_ic50_nM": false,
+        "activity_comments": [
+          "Summarised AC50 (mean value for measurements with a relation sign \"=\"; largest value for measurements with relation sign \">\")"
+        ],
+        "data_validity_comments": [],
+        "activity_ids": [
+          25118849
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "phase4b_source_audit_summary": {
+    "references_bib_summary": {
+      "PASS": 16
+    },
+    "source_register_summary": {
+      "PASS": 49,
+      "FAIL": 1
+    },
+    "source_register_csv_issues": [
+      {
+        "source_id": "S12",
+        "csv_line": 13,
+        "raw_column_count": 12,
+        "expected_column_count": 9,
+        "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+        "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+      },
+      {
+        "source_id": "S13",
+        "csv_line": 14,
+        "raw_column_count": 12,
+        "expected_column_count": 9,
+        "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+        "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+      },
+      {
+        "source_id": "S14",
+        "csv_line": 15,
+        "raw_column_count": 12,
+        "expected_column_count": 9,
+        "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+        "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+      },
+      {
+        "source_id": "S15",
+        "csv_line": 16,
+        "raw_column_count": 12,
+        "expected_column_count": 9,
+        "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+        "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+      }
+    ],
+    "artifact_path": "artifacts/source_claim_audit.json"
+  },
+  "phase5a_rank_concordance": {
+    "ABL1": {
+      "drugs_order": [
+        "Imatinib",
+        "Dasatinib",
+        "Nilotinib",
+        "Ponatinib",
+        "Bosutinib",
+        "Axitinib"
+      ],
+      "x_exp_cross_pdb_mean_clash_075": [
+        34.6,
+        1.6,
+        32.2,
+        41.0,
+        7.8,
+        24.2
+      ],
+      "y_afdb_clash_075": [
+        45.0,
+        0.0,
+        43.0,
+        58.0,
+        0.0,
+        7.0
+      ],
+      "ranks_x": [
+        5.0,
+        1.0,
+        4.0,
+        6.0,
+        2.0,
+        3.0
+      ],
+      "ranks_y": [
+        5.0,
+        1.5,
+        4.0,
+        6.0,
+        1.5,
+        3.0
+      ],
+      "delta_r_y_minus_x": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "spearman_rho_manual": 0.985611,
+      "spearman_rho_scipy": 0.985611,
+      "spearman_exact_perm_p_two_sided": 0.005556,
+      "spearman_extreme_count": 4,
+      "kendall_tau_b_manual": 0.966092,
+      "kendall_tau_b_scipy": 0.966092,
+      "kendall_exact_p_two_sided": 0.005556,
+      "kendall_extreme_count": 4,
+      "n_permutations_evaluated": 720,
+      "reported_triage_json": {
+        "k": 6,
+        "ranks_x": [
+          5.0,
+          1.0,
+          4.0,
+          6.0,
+          2.0,
+          3.0
+        ],
+        "ranks_y": [
+          5.0,
+          1.5,
+          4.0,
+          6.0,
+          1.5,
+          3.0
+        ],
+        "delta_r_y_minus_x": [
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "max_abs_delta_r": 0.5,
+        "mean_abs_delta_r": 0.16666666666666666,
+        "spearman_rho": 0.9856,
+        "spearman_exact_perm_p_two_sided": 0.00556,
+        "kendall_tau_b": 0.9661,
+        "kendall_exact_p_two_sided": 0.00556,
+        "n_permutations_evaluated": 720,
+        "drugs_order": [
+          "Imatinib",
+          "Dasatinib",
+          "Nilotinib",
+          "Ponatinib",
+          "Bosutinib",
+          "Axitinib"
+        ],
+        "exp_cross_pdb_mean_clash_075": [
+          34.6,
+          1.6,
+          32.2,
+          41.0,
+          7.8,
+          24.2
+        ],
+        "afdb_clash_075": [
+          45.0,
+          0.0,
+          43.0,
+          58.0,
+          0.0,
+          7.0
+        ],
+        "comparison_note": "Within-route structural concordance only (experimental cross-PDB baseline vs. AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
+      },
+      "mismatches": [],
+      "descriptive_only_note": "Small-sample exact permutation test (k=6, 6!=720 permutations); structural concordance only, not PV-structural inference."
+    },
+    "KDR": {
+      "drugs_order": [
+        "Sunitinib",
+        "Axitinib"
+      ],
+      "x_exp_cross_pdb_mean_clash_075": [
+        0.0,
+        12.0
+      ],
+      "y_afdb_clash_075": [
+        0.0,
+        1.0
+      ],
+      "ranks_x": [
+        1.0,
+        2.0
+      ],
+      "ranks_y": [
+        1.0,
+        2.0
+      ],
+      "delta_r_y_minus_x": [
+        0.0,
+        0.0
+      ],
+      "spearman_rho_manual": 1.0,
+      "spearman_rho_scipy": 1.0,
+      "spearman_exact_perm_p_two_sided": 1.0,
+      "spearman_extreme_count": 2,
+      "kendall_tau_b_manual": 1.0,
+      "kendall_tau_b_scipy": 1.0,
+      "kendall_exact_p_two_sided": 1.0,
+      "kendall_extreme_count": 2,
+      "n_permutations_evaluated": 2,
+      "reported_triage_json": {
+        "k": 2,
+        "ranks_x": [
+          1.0,
+          2.0
+        ],
+        "ranks_y": [
+          1.0,
+          2.0
+        ],
+        "delta_r_y_minus_x": [
+          0.0,
+          0.0
+        ],
+        "max_abs_delta_r": 0.0,
+        "mean_abs_delta_r": 0.0,
+        "spearman_rho": 1.0,
+        "spearman_exact_perm_p_two_sided": 1.0,
+        "kendall_tau_b": 1.0,
+        "kendall_exact_p_two_sided": 1.0,
+        "n_permutations_evaluated": 2,
+        "drugs_order": [
+          "Sunitinib",
+          "Axitinib"
+        ],
+        "exp_cross_pdb_mean_clash_075": [
+          0.0,
+          12.0
+        ],
+        "afdb_clash_075": [
+          0.0,
+          1.0
+        ],
+        "comparison_note": "Within-route structural concordance only (experimental cross-PDB baseline vs. AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
+      },
+      "mismatches": [],
+      "descriptive_only_note": "KDR has k=2 (2!=2 permutations); minimum possible two-sided exact p-value is 1.0. No inferential conclusion is permitted for KDR."
+    },
+    "ABL1_type_stratification": {
+      "type_I_n": 3,
+      "type_I_clashes_075": [
+        0,
+        0,
+        7
+      ],
+      "type_I_mean_clash_075": 2.3333,
+      "type_II_n": 3,
+      "type_II_clashes_075": [
+        45,
+        43,
+        58
+      ],
+      "type_II_mean_clash_075": 48.6667,
+      "type_II_to_type_I_mean_ratio": 20.8571,
+      "matches_reported": true
+    }
+  },
+  "phase5b_fault_injection": {
+    "reproduced_count": 8,
+    "total_scenarios": 8,
+    "scenarios": [
+      {
+        "fault_id": "FI-01",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (verify_sha256)",
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-02",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline SQL dedup)",
+        "reproduced_unmitigated": {
+          "delta_a": 5,
+          "delta_ror": 2.4444,
+          "delta_ror_pct": 50.0,
+          "delta_ic025": 0.52
+        },
+        "reported_unmitigated": {
+          "delta_a": 5,
+          "delta_ror": 2.4444,
+          "delta_ror_pct": 50.0,
+          "delta_ic025": 0.52
+        },
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-03",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT invoke multi_quarter_pipeline DELETE exclusion SQL)",
+        "reproduced_unmitigated": {
+          "delta_a": 2,
+          "delta_ror": 0.9778,
+          "delta_ic025": 0.2477
+        },
+        "reported_unmitigated": {
+          "delta_a": 2,
+          "delta_ror": 0.9778,
+          "delta_ic025": 0.2477
+        },
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-04",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_posthoc_count_check (does NOT test real-world role_cod misreporting)",
+        "reproduced_unmitigated": {
+          "delta_b": 50,
+          "delta_ror": -1.9246,
+          "delta_ror_pct": -39.37,
+          "delta_ic025": -0.5146
+        },
+        "reported_unmitigated": {
+          "delta_b": 50,
+          "delta_ror": -1.9246,
+          "delta_ror_pct": -39.37,
+          "delta_ic025": -0.5146
+        },
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-05",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (assert_klifs_eligible)",
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-06",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (compute_disproportionality zero-cell segregation)",
+        "reproduced_unmitigated": {
+          "artifactual_ha_ror": 5976.33,
+          "noren_ic025": -10.32
+        },
+        "reported_unmitigated": {
+          "artifactual_ha_ror": 5976.33,
+          "noren_ic025": -10.32,
+          "note": "Silent substitution turns 0 observed events into ROR > 5900"
+        },
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-07",
+        "reproduced_detected": true,
+        "guard_type": "direct_production_guard (compute_disproportionality input validation)",
+        "matches_reported": true
+      },
+      {
+        "fault_id": "FI-08",
+        "reproduced_detected": true,
+        "guard_type": "synthetic_threshold_check (RMSD jump > 2.0 A on toy 20-point cloud; does NOT invoke route_a_kinases mmCIF correspondence guard)",
+        "reproduced_unmitigated": {
+          "delta_rmsd_A": 7.394,
+          "delta_clash_pairs": 0
+        },
+        "reported_unmitigated": {
+          "delta_rmsd_A": 7.394,
+          "delta_clash_pairs": 0,
+          "note": "Misaligned transform shifts ligand centroid relative to pocket cavity"
+        },
+        "matches_reported": true
+      }
+    ],
+    "benchmark_scope_limitations": [
+      "FI-01, FI-05, FI-06, and FI-07 invoke production unit guards directly (verify_sha256, assert_klifs_eligible, compute_disproportionality).",
+      "FI-02, FI-03, and FI-04 in tests/test_08_fault_injection.py test synthetic contingency arithmetic and post-hoc count inequality against a known baseline; they do NOT execute end-to-end DuckDB SQL deduplication, cumulative DELETE exclusion, or role_cod parsing inside multi_quarter_pipeline.py.",
+      "FI-08 uses a synthetic 20-point random Gaussian cloud and an RMSD jump threshold (>2.0 A), not the real mmCIF residue/atom correspondence path inside route_a_kinases.py.",
+      "The synthetic fault benchmark does not establish GxP/21 CFR Part 11 CSV ingestion validation, end-to-end archival chain-of-custody, or resilience to subtle semantic errors.",
+      "It does not detect MedDRA coding errors, unmapped drug-name typos/brand synonyms, narrative duplicate cases sharing different caseids, or real-world epidemiological confounding (channelling, Weber effect, stimulated reporting, indication bias).",
+      "Reporting 8/8 (recall=1.0, FPR=0.0) applies strictly to the 8 predefined isolated synthetic test cases and must not be generalized as an overall pipeline error-detection probability."
+    ]
+  },
+  "phase5c_multiple_comparisons_and_sparsity": {
+    "stat_recomputation_mismatches": [],
+    "multiple_comparisons": {
+      "core_cardiac_24": {
+        "family": "primary_ps_full_faers_8tkis_x_3_broad_cardiac (m=24)",
+        "total_rows": 24,
+        "valid_chi2_tests_m": 24,
+        "null_chi2_rows": 0,
+        "raw_p_lt_005_count": 15,
+        "raw_p_lt_005_positive_dir": 13,
+        "bh_fdr_q_lt_005_count": 15,
+        "bh_fdr_q_lt_005_positive_dir": 13,
+        "bonferroni_p_lt_005_count": 12,
+        "bonferroni_p_lt_005_positive_dir": 12,
+        "dropped_after_bh_fdr_005": [],
+        "dropped_after_bonferroni_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, bonf=0.6754, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, bonf=0.5878, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, bonf=0.443, ROR=None)"
+        ],
+        "interpretive_note": "Descriptive multiplicity sensitivity only; Pearson chi-square p-values assume large expected counts (E>=5) and independent observations, both violated in sparse/spontaneous data.",
+        "tests": [
+          {
+            "drug": "ASCIMINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 9,
+            "expected_count": 4.33,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": true,
+            "ror": 2.0856,
+            "ror_ci_low": 1.0833,
+            "ror_ci_high": 4.0153,
+            "ic025": -0.1622,
+            "chi2_pearson": 5.0594,
+            "p_unadjusted": 0.024493342542049764,
+            "bh_fdr_q": 0.041988587214942454,
+            "bonferroni_p": 0.5878402210091943,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "AXITINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 0,
+            "expected_count": 5.54,
+            "sparse_a_lt_5": true,
+            "expected_lt_5": false,
+            "ror": null,
+            "ror_ci_low": null,
+            "ror_ci_high": null,
+            "ic025": -13.9176,
+            "chi2_pearson": 5.5519,
+            "p_unadjusted": 0.018460413569218324,
+            "bh_fdr_q": 0.034080763512403064,
+            "bonferroni_p": 0.4430499256612398,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "BOSUTINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 1,
+            "expected_count": 3.32,
+            "sparse_a_lt_5": true,
+            "expected_lt_5": true,
+            "ror": 0.3007,
+            "ror_ci_low": 0.0423,
+            "ror_ci_high": 2.136,
+            "ic025": -5.1318,
+            "chi2_pearson": 1.6254,
+            "p_unadjusted": 0.20234681528876772,
+            "bh_fdr_q": 0.26979575371835696,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "DASATINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 3,
+            "expected_count": 9.89,
+            "sparse_a_lt_5": true,
+            "expected_lt_5": false,
+            "ror": 0.3025,
+            "ror_ci_low": 0.0975,
+            "ror_ci_high": 0.9385,
+            "ic025": -3.6397,
+            "chi2_pearson": 4.8193,
+            "p_unadjusted": 0.02814333724922585,
+            "bh_fdr_q": 0.045029339598761355,
+            "bonferroni_p": 0.6754400939814204,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "IMATINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 16,
+            "expected_count": 12.63,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.2681,
+            "ror_ci_low": 0.7761,
+            "ror_ci_high": 2.0722,
+            "ic025": -0.5125,
+            "chi2_pearson": 0.9031,
+            "p_unadjusted": 0.3419397820246503,
+            "bh_fdr_q": 0.39078832231388605,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "NILOTINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 50,
+            "expected_count": 4.38,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": true,
+            "ror": 11.7364,
+            "ror_ci_low": 8.8592,
+            "ror_ci_high": 15.5479,
+            "ic025": 2.9028,
+            "chi2_pearson": 476.9642,
+            "p_unadjusted": 9.7800518656891e-106,
+            "bh_fdr_q": 1.173606223882692e-104,
+            "bonferroni_p": 2.347212447765384e-104,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "PONATINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 2,
+            "expected_count": 4.34,
+            "sparse_a_lt_5": true,
+            "expected_lt_5": true,
+            "ror": 0.4603,
+            "ror_ci_low": 0.115,
+            "ror_ci_high": 1.842,
+            "ic025": -3.5459,
+            "chi2_pearson": 1.2641,
+            "p_unadjusted": 0.2608689231296374,
+            "bh_fdr_q": 0.31304270775556486,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "SUNITINIB",
+            "outcome_key": "primary_qt_tdp_broad",
+            "a": 2,
+            "expected_count": 2.6,
+            "sparse_a_lt_5": true,
+            "expected_lt_5": true,
+            "ror": 0.7684,
+            "ror_ci_low": 0.1919,
+            "ror_ci_high": 3.0762,
+            "ic025": -2.9041,
+            "chi2_pearson": 0.1394,
+            "p_unadjusted": 0.7089021068024559,
+            "bh_fdr_q": 0.7231739313247534,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "ASCIMINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 122,
+            "expected_count": 31.71,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 4.0246,
+            "ror_ci_low": 3.3519,
+            "ror_ci_high": 4.8322,
+            "ic025": 1.6275,
+            "chi2_pearson": 261.0608,
+            "p_unadjusted": 1.0075911664397805e-58,
+            "bh_fdr_q": 8.060729331518244e-58,
+            "bonferroni_p": 2.418218799455473e-57,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "AXITINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 80,
+            "expected_count": 40.58,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 2.0018,
+            "ror_ci_low": 1.6025,
+            "ror_ci_high": 2.5008,
+            "ic025": 0.6,
+            "chi2_pearson": 38.8944,
+            "p_unadjusted": 4.473723335208213e-10,
+            "bh_fdr_q": 9.760850913181557e-10,
+            "bonferroni_p": 1.0736936004499712e-08,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "BOSUTINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 68,
+            "expected_count": 24.33,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 2.8738,
+            "ror_ci_low": 2.2542,
+            "ror_ci_high": 3.6638,
+            "ic025": 1.0616,
+            "chi2_pearson": 79.5694,
+            "p_unadjusted": 4.655901237005466e-19,
+            "bh_fdr_q": 1.8623604948021865e-18,
+            "bonferroni_p": 1.1174162968813119e-17,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "DASATINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 60,
+            "expected_count": 72.51,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 0.8252,
+            "ror_ci_low": 0.6396,
+            "ror_ci_high": 1.0645,
+            "ic025": -0.6997,
+            "chi2_pearson": 2.1936,
+            "p_unadjusted": 0.13858263589842673,
+            "bh_fdr_q": 0.1956460742095436,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "IMATINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 174,
+            "expected_count": 92.55,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.9077,
+            "ror_ci_low": 1.6405,
+            "ror_ci_high": 2.2184,
+            "ic025": 0.6565,
+            "chi2_pearson": 72.8628,
+            "p_unadjusted": 1.389812720671016e-17,
+            "bh_fdr_q": 4.7650721851577685e-17,
+            "bonferroni_p": 3.335550529610438e-16,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "NILOTINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 313,
+            "expected_count": 32.06,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 11.2875,
+            "ror_ci_low": 10.011,
+            "ror_ci_high": 12.7266,
+            "ic025": 3.0803,
+            "chi2_pearson": 2499.5457,
+            "p_unadjusted": 0.0,
+            "bh_fdr_q": 0.0,
+            "bonferroni_p": 0.0,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "PONATINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 120,
+            "expected_count": 31.8,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 3.9429,
+            "ror_ci_low": 3.2793,
+            "ror_ci_high": 4.7408,
+            "ic025": 1.5973,
+            "chi2_pearson": 248.4297,
+            "p_unadjusted": 5.711875401293735e-56,
+            "bh_fdr_q": 3.4271252407762406e-55,
+            "bonferroni_p": 1.3708500963104962e-54,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "SUNITINIB",
+            "outcome_key": "secondary_arterial_occlusive_broad",
+            "a": 21,
+            "expected_count": 19.06,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.1032,
+            "ror_ci_low": 0.7167,
+            "ror_ci_high": 1.6981,
+            "ic025": -0.5957,
+            "chi2_pearson": 0.1994,
+            "p_unadjusted": 0.655182208078404,
+            "bh_fdr_q": 0.7147442269946226,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "ASCIMINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 20,
+            "expected_count": 15.19,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.3194,
+            "ror_ci_low": 0.8494,
+            "ror_ci_high": 2.0496,
+            "ic025": -0.365,
+            "chi2_pearson": 1.5313,
+            "p_unadjusted": 0.21591895725940705,
+            "bh_fdr_q": 0.2727397354855668,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "AXITINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 21,
+            "expected_count": 19.44,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.0807,
+            "ror_ci_low": 0.7034,
+            "ror_ci_high": 1.6605,
+            "ic025": -0.6234,
+            "chi2_pearson": 0.1255,
+            "p_unadjusted": 0.7231739313247534,
+            "bh_fdr_q": 0.7231739313247534,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          },
+          {
+            "drug": "BOSUTINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 40,
+            "expected_count": 11.66,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 3.4945,
+            "ror_ci_low": 2.553,
+            "ror_ci_high": 4.7832,
+            "ic025": 1.2095,
+            "chi2_pearson": 69.4056,
+            "p_unadjusted": 8.016269417362644e-17,
+            "bh_fdr_q": 2.404880825208793e-16,
+            "bonferroni_p": 1.9239046601670345e-15,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "DASATINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 58,
+            "expected_count": 34.74,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.6786,
+            "ror_ci_low": 1.2954,
+            "ror_ci_high": 2.1752,
+            "ic025": 0.2951,
+            "chi2_pearson": 15.6941,
+            "p_unadjusted": 7.445603721962755e-05,
+            "bh_fdr_q": 0.0001489120744392551,
+            "bonferroni_p": 0.0017869448932710612,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "IMATINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 110,
+            "expected_count": 44.35,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 2.5125,
+            "ror_ci_low": 2.08,
+            "ror_ci_high": 3.0348,
+            "ic025": 0.9853,
+            "chi2_pearson": 98.0346,
+            "p_unadjusted": 4.11131704085045e-23,
+            "bh_fdr_q": 1.9734321796082158e-22,
+            "bonferroni_p": 9.86716089804108e-22,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "NILOTINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 41,
+            "expected_count": 15.36,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 2.7029,
+            "ror_ci_low": 1.984,
+            "ror_ci_high": 3.6824,
+            "ic025": 0.8676,
+            "chi2_pearson": 43.1001,
+            "p_unadjusted": 5.2008844285367173e-11,
+            "bh_fdr_q": 1.2482122628488122e-10,
+            "bonferroni_p": 1.2482122628488122e-09,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "PONATINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 44,
+            "expected_count": 15.24,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 2.9299,
+            "ror_ci_low": 2.1732,
+            "ror_ci_high": 3.95,
+            "ic025": 0.9982,
+            "chi2_pearson": 54.71,
+            "p_unadjusted": 1.3969548778117612e-13,
+            "bh_fdr_q": 3.7252130074980303e-13,
+            "bonferroni_p": 3.352691706748227e-12,
+            "sig_raw_005": true,
+            "sig_bh_fdr_005": true,
+            "sig_bonf_005": true
+          },
+          {
+            "drug": "SUNITINIB",
+            "outcome_key": "secondary_heart_failure_broad",
+            "a": 15,
+            "expected_count": 9.14,
+            "sparse_a_lt_5": false,
+            "expected_lt_5": false,
+            "ror": 1.6499,
+            "ror_ci_low": 0.9916,
+            "ror_ci_high": 2.7452,
+            "ic025": -0.1851,
+            "chi2_pearson": 3.7932,
+            "p_unadjusted": 0.05146125287569627,
+            "bh_fdr_q": 0.0771918793135444,
+            "bonferroni_p": 1.0,
+            "sig_raw_005": false,
+            "sig_bh_fdr_005": false,
+            "sig_bonf_005": false
+          }
+        ]
+      },
+      "all_cardiac_48": {
+        "family": "primary_ps_full_faers_8tkis_x_6_all_cardiac (m=48)",
+        "total_rows": 48,
+        "valid_chi2_tests_m": 48,
+        "null_chi2_rows": 0,
+        "raw_p_lt_005_count": 31,
+        "raw_p_lt_005_positive_dir": 27,
+        "bh_fdr_q_lt_005_count": 28,
+        "bh_fdr_q_lt_005_positive_dir": 25,
+        "bonferroni_p_lt_005_count": 23,
+        "bonferroni_p_lt_005_positive_dir": 23,
+        "dropped_after_bh_fdr_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, q=0.05855, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, q=0.05388, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, q=0.05437, ROR=1.4104073564282078)"
+        ],
+        "dropped_after_bonferroni_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, bonf=1, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, bonf=1, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, bonf=0.8861, ROR=None)",
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, bonf=1, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.0221, bonf=1, ROR=None)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, bonf=1, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|IMATINIB|secondary_arterial_occlusive_narrow (p=0.001553, bonf=0.07455, ROR=1.5428438964491493)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, bonf=1, ROR=1.4104073564282078)"
+        ],
+        "interpretive_note": "Descriptive multiplicity sensitivity only; Pearson chi-square p-values assume large expected counts (E>=5) and independent observations, both violated in sparse/spontaneous data."
+      },
+      "primary_ps_all_outcomes_96": {
+        "family": "primary_ps_full_faers_8tkis_x_12_all_outcomes (m=96)",
+        "total_rows": 96,
+        "valid_chi2_tests_m": 96,
+        "null_chi2_rows": 0,
+        "raw_p_lt_005_count": 41,
+        "raw_p_lt_005_positive_dir": 37,
+        "bh_fdr_q_lt_005_count": 33,
+        "bh_fdr_q_lt_005_positive_dir": 33,
+        "bonferroni_p_lt_005_count": 29,
+        "bonferroni_p_lt_005_positive_dir": 29,
+        "dropped_after_bh_fdr_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, q=0.0711, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, q=0.06355, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, q=0.05212, ROR=None)",
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, q=0.08854, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.0221, q=0.05944, ROR=None)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, q=0.08012, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, q=0.08156, ROR=1.4104073564282078)",
+          "pooled_primary_ps_full_faers|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.02229, q=0.05944, ROR=2.973911226609432)"
+        ],
+        "dropped_after_bonferroni_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, bonf=1, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, bonf=1, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, bonf=1, ROR=None)",
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, bonf=1, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.0221, bonf=1, ROR=None)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, bonf=1, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|IMATINIB|secondary_arterial_occlusive_narrow (p=0.001553, bonf=0.1491, ROR=1.5428438964491493)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, bonf=1, ROR=1.4104073564282078)",
+          "pooled_primary_ps_full_faers|SUNITINIB|pos_ctrl_pleural_effusion (p=0.001043, bonf=0.1001, ROR=2.8534134267577693)",
+          "pooled_primary_ps_full_faers|IMATINIB|neg_ctrl_inguinal_hernia (p=0.000619, bonf=0.05943, ROR=3.6949359137406046)",
+          "pooled_primary_ps_full_faers|SUNITINIB|neg_ctrl_inguinal_hernia (p=0.004091, bonf=0.3928, ROR=5.967768332238028)",
+          "pooled_primary_ps_full_faers|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.02229, bonf=1, ROR=2.973911226609432)"
+        ],
+        "interpretive_note": "Descriptive multiplicity sensitivity only; Pearson chi-square p-values assume large expected counts (E>=5) and independent observations, both violated in sparse/spontaneous data."
+      },
+      "full_matrix_all_strata": {
+        "family": "full_7_strata_matrix_all_rows (m=480 max)",
+        "total_rows": 480,
+        "valid_chi2_tests_m": 466,
+        "null_chi2_rows": 14,
+        "raw_p_lt_005_count": 205,
+        "raw_p_lt_005_positive_dir": 125,
+        "bh_fdr_q_lt_005_count": 162,
+        "bh_fdr_q_lt_005_positive_dir": 108,
+        "bonferroni_p_lt_005_count": 110,
+        "bonferroni_p_lt_005_positive_dir": 81,
+        "dropped_after_bh_fdr_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, q=0.07494, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, q=0.06598, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, q=0.05214, ROR=None)",
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, q=0.09142, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.0221, q=0.06166, ROR=None)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, q=0.08283, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, q=0.0856, ROR=1.4104073564282078)",
+          "pooled_primary_ps_full_faers|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.02229, q=0.06175, ROR=2.973911226609432)",
+          "pooled_sens_ps_ss_full_faers|IMATINIB|primary_qt_tdp_broad (p=0.03796, q=0.09142, ROR=1.5382404434642902)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.0327, q=0.08283, ROR=1.9440601329212188)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|secondary_heart_failure_narrow (p=0.02274, q=0.06233, ROR=1.604659446321447)",
+          "pooled_sens_ps_all8_tki|PONATINIB|primary_qt_tdp_broad (p=0.03155, q=0.08115, ROR=0.2421886199560762)",
+          "pooled_sens_ps_all8_tki|BOSUTINIB|primary_qt_tdp_broad (p=0.03695, q=0.09109, ROR=0.16000917594127398)",
+          "pooled_sens_ps_all8_tki|IMATINIB|secondary_heart_failure_broad (p=0.0477, q=0.1084, ROR=1.258034464167614)",
+          "pooled_sens_ps_all8_tki|DASATINIB|secondary_heart_failure_broad (p=0.04113, q=0.09535, ROR=0.7449189580891885)",
+          "pooled_sens_ps_all8_tki|PONATINIB|secondary_heart_failure_broad (p=0.02793, q=0.07481, ROR=1.4278618633077322)",
+          "pooled_sens_ps_all8_tki|ASCIMINIB|secondary_heart_failure_broad (p=0.0238, q=0.06447, ROR=0.5960816114419344)",
+          "pooled_sens_ps_all8_tki|ASCIMINIB|secondary_heart_failure_narrow (p=0.03853, q=0.09142, ROR=0.5797862134618365)",
+          "pooled_sens_ps_all8_tki|IMATINIB|neg_ctrl_appendicitis (p=0.01802, q=0.05151, ROR=4.08825406958187)",
+          "pooled_sens_ps_all8_tki|IMATINIB|neg_ctrl_lipoma_eval (p=0.0196, q=0.05501, ROR=None)",
+          "pooled_sens_ps_cml_6tki|BOSUTINIB|primary_qt_tdp_broad (p=0.01841, q=0.05214, ROR=0.13336620145631067)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|primary_qt_tdp_narrow (p=0.03453, q=0.08652, ROR=0.5460410655854916)",
+          "pooled_sens_ps_cml_6tki|PONATINIB|primary_qt_tdp_narrow (p=0.02364, q=0.06443, ROR=0.2267533673943335)",
+          "pooled_sens_ps_cml_6tki|BOSUTINIB|primary_qt_tdp_narrow (p=0.02963, q=0.07714, ROR=0.15034869410638588)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|neg_ctrl_appendicitis (p=0.02847, q=0.07537, ROR=4.161187360357485)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|neg_ctrl_lipoma_eval (p=0.04142, q=0.09556, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|primary_qt_tdp_broad (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|primary_qt_tdp_broad (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|primary_qt_tdp_narrow (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|primary_qt_tdp_narrow (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|secondary_arterial_occlusive_narrow (p=0.03169, q=0.08115, ROR=0.39628693623639194)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|secondary_arterial_occlusive_narrow (p=0.03169, q=0.08115, ROR=2.5234240863379935)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|pos_ctrl_pleural_effusion (p=0.03687, q=0.09109, ROR=2.748803028615967)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|pos_ctrl_pleural_effusion (p=0.03687, q=0.09109, ROR=0.36379470976627376)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|neg_ctrl_inguinal_hernia (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|neg_ctrl_inguinal_hernia (p=0.03904, q=0.09142, ROR=None)",
+          "pooled_sens_ps_cml_indi_restricted|BOSUTINIB|primary_qt_tdp_broad (p=0.0397, q=0.09251, ROR=0.1628274954612835)",
+          "pooled_sens_ps_cml_indi_restricted|DASATINIB|secondary_heart_failure_broad (p=0.02239, q=0.06175, ROR=0.6537747416360133)",
+          "pooled_sens_ps_cml_indi_restricted|BOSUTINIB|secondary_heart_failure_narrow (p=0.02949, q=0.07714, ROR=1.6680002945435801)",
+          "pooled_sens_ps_cml_indi_restricted|ASCIMINIB|secondary_heart_failure_narrow (p=0.04405, q=0.1011, ROR=0.5219618103880198)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|secondary_arterial_occlusive_broad (p=0.02878, q=0.07576, ROR=1.330674448767834)",
+          "pooled_sens_ps_cml_indi_restricted|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.03828, q=0.09142, ROR=3.395823751264833)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|neg_ctrl_carpal_tunnel (p=0.04545, q=0.1038, ROR=3.5581225680933852)"
+        ],
+        "dropped_after_bonferroni_005": [
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_broad (p=0.02814, bonf=1, ROR=0.3025314617117907)",
+          "pooled_primary_ps_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.02449, bonf=1, ROR=2.0856437908424854)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.01846, bonf=1, ROR=None)",
+          "pooled_primary_ps_full_faers|DASATINIB|primary_qt_tdp_narrow (p=0.03782, bonf=1, ROR=0.320665599414341)",
+          "pooled_primary_ps_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.0221, bonf=1, ROR=None)",
+          "pooled_primary_ps_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.03255, bonf=1, ROR=1.7995609358045523)",
+          "pooled_primary_ps_full_faers|IMATINIB|secondary_arterial_occlusive_narrow (p=0.001553, bonf=0.7238, ROR=1.5428438964491493)",
+          "pooled_primary_ps_full_faers|DASATINIB|secondary_arterial_occlusive_narrow (p=0.03398, bonf=1, ROR=1.4104073564282078)",
+          "pooled_primary_ps_full_faers|SUNITINIB|pos_ctrl_pleural_effusion (p=0.001043, bonf=0.4859, ROR=2.8534134267577693)",
+          "pooled_primary_ps_full_faers|IMATINIB|neg_ctrl_inguinal_hernia (p=0.000619, bonf=0.2885, ROR=3.6949359137406046)",
+          "pooled_primary_ps_full_faers|SUNITINIB|neg_ctrl_inguinal_hernia (p=0.004091, bonf=1, ROR=5.967768332238028)",
+          "pooled_primary_ps_full_faers|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.02229, bonf=1, ROR=2.973911226609432)",
+          "pooled_sens_ps_ss_full_faers|IMATINIB|primary_qt_tdp_broad (p=0.03796, bonf=1, ROR=1.5382404434642902)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|primary_qt_tdp_broad (p=0.0327, bonf=1, ROR=1.9440601329212188)",
+          "pooled_sens_ps_ss_full_faers|AXITINIB|primary_qt_tdp_broad (p=0.007957, bonf=1, ROR=None)",
+          "pooled_sens_ps_ss_full_faers|AXITINIB|primary_qt_tdp_narrow (p=0.009944, bonf=1, ROR=None)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|secondary_heart_failure_broad (p=0.001048, bonf=0.4884, ROR=1.777739827862417)",
+          "pooled_sens_ps_ss_full_faers|SUNITINIB|secondary_heart_failure_broad (p=0.002799, bonf=1, ROR=1.8798970817020562)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|secondary_heart_failure_narrow (p=0.02274, bonf=1, ROR=1.604659446321447)",
+          "pooled_sens_ps_ss_full_faers|SUNITINIB|secondary_heart_failure_narrow (p=0.0004854, bonf=0.2262, ROR=2.1517119684466897)",
+          "pooled_sens_ps_ss_full_faers|AXITINIB|secondary_heart_failure_narrow (p=0.0004805, bonf=0.2239, ROR=1.7953259625031006)",
+          "pooled_sens_ps_ss_full_faers|IMATINIB|neg_ctrl_inguinal_hernia (p=0.003451, bonf=1, ROR=3.1131205427212727)",
+          "pooled_sens_ps_ss_full_faers|PONATINIB|neg_ctrl_inguinal_hernia (p=0.006074, bonf=1, ROR=4.285726759297364)",
+          "pooled_sens_ps_ss_full_faers|SUNITINIB|neg_ctrl_inguinal_hernia (p=0.01728, bonf=1, ROR=4.626045245775191)",
+          "pooled_sens_ps_ss_full_faers|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.000165, bonf=0.0769, ROR=3.7726099224287353)",
+          "pooled_sens_ps_ss_full_faers|BOSUTINIB|neg_ctrl_carpal_tunnel (p=0.01165, bonf=1, ROR=3.292871071329859)",
+          "pooled_sens_ps_ss_full_faers|ASCIMINIB|neg_ctrl_carpal_tunnel (p=0.006768, bonf=1, ROR=3.1554613956248536)",
+          "pooled_sens_ps_all8_tki|PONATINIB|primary_qt_tdp_broad (p=0.03155, bonf=1, ROR=0.2421886199560762)",
+          "pooled_sens_ps_all8_tki|BOSUTINIB|primary_qt_tdp_broad (p=0.03695, bonf=1, ROR=0.16000917594127398)",
+          "pooled_sens_ps_all8_tki|AXITINIB|primary_qt_tdp_broad (p=0.0008552, bonf=0.3985, ROR=None)",
+          "pooled_sens_ps_all8_tki|DASATINIB|primary_qt_tdp_narrow (p=0.0003296, bonf=0.1536, ROR=0.15804417218030234)",
+          "pooled_sens_ps_all8_tki|AXITINIB|primary_qt_tdp_narrow (p=0.001646, bonf=0.7668, ROR=None)",
+          "pooled_sens_ps_all8_tki|IMATINIB|secondary_heart_failure_broad (p=0.0477, bonf=1, ROR=1.258034464167614)",
+          "pooled_sens_ps_all8_tki|DASATINIB|secondary_heart_failure_broad (p=0.04113, bonf=1, ROR=0.7449189580891885)",
+          "pooled_sens_ps_all8_tki|PONATINIB|secondary_heart_failure_broad (p=0.02793, bonf=1, ROR=1.4278618633077322)",
+          "pooled_sens_ps_all8_tki|BOSUTINIB|secondary_heart_failure_broad (p=0.001224, bonf=0.5702, ROR=1.7213851695861266)",
+          "pooled_sens_ps_all8_tki|ASCIMINIB|secondary_heart_failure_broad (p=0.0238, bonf=1, ROR=0.5960816114419344)",
+          "pooled_sens_ps_all8_tki|AXITINIB|secondary_heart_failure_broad (p=0.000772, bonf=0.3598, ROR=0.47569019295909337)",
+          "pooled_sens_ps_all8_tki|ASCIMINIB|secondary_heart_failure_narrow (p=0.03853, bonf=1, ROR=0.5797862134618365)",
+          "pooled_sens_ps_all8_tki|AXITINIB|secondary_heart_failure_narrow (p=0.00151, bonf=0.7036, ROR=0.4394046265240611)",
+          "pooled_sens_ps_all8_tki|PONATINIB|secondary_arterial_occlusive_broad (p=0.0003154, bonf=0.147, ROR=1.432754950654712)",
+          "pooled_sens_ps_all8_tki|ASCIMINIB|secondary_arterial_occlusive_broad (p=0.0001119, bonf=0.05215, ROR=1.4664576069945685)",
+          "pooled_sens_ps_all8_tki|AXITINIB|secondary_arterial_occlusive_broad (p=0.0007846, bonf=0.3656, ROR=0.6731676520522467)",
+          "pooled_sens_ps_all8_tki|PONATINIB|secondary_arterial_occlusive_narrow (p=0.01326, bonf=1, ROR=1.4476857565703356)",
+          "pooled_sens_ps_all8_tki|SUNITINIB|secondary_arterial_occlusive_narrow (p=0.000294, bonf=0.137, ROR=0.2513869223091386)",
+          "pooled_sens_ps_all8_tki|AXITINIB|secondary_arterial_occlusive_narrow (p=0.01292, bonf=1, ROR=0.6333818671426111)",
+          "pooled_sens_ps_all8_tki|IMATINIB|pos_ctrl_pleural_effusion (p=0.0004848, bonf=0.2259, ROR=0.7304595104579159)",
+          "pooled_sens_ps_all8_tki|NILOTINIB|pos_ctrl_pleural_effusion (p=0.01594, bonf=1, ROR=0.7031984650599166)",
+          "pooled_sens_ps_all8_tki|IMATINIB|neg_ctrl_appendicitis (p=0.01802, bonf=1, ROR=4.08825406958187)",
+          "pooled_sens_ps_all8_tki|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.004156, bonf=1, ROR=4.880820654679576)",
+          "pooled_sens_ps_all8_tki|IMATINIB|neg_ctrl_lipoma_eval (p=0.0196, bonf=1, ROR=None)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|primary_qt_tdp_broad (p=0.01426, bonf=1, ROR=0.5105252803462522)",
+          "pooled_sens_ps_cml_6tki|PONATINIB|primary_qt_tdp_broad (p=0.01281, bonf=1, ROR=0.20081487709231158)",
+          "pooled_sens_ps_cml_6tki|BOSUTINIB|primary_qt_tdp_broad (p=0.01841, bonf=1, ROR=0.13336620145631067)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|primary_qt_tdp_narrow (p=0.03453, bonf=1, ROR=0.5460410655854916)",
+          "pooled_sens_ps_cml_6tki|PONATINIB|primary_qt_tdp_narrow (p=0.02364, bonf=1, ROR=0.2267533673943335)",
+          "pooled_sens_ps_cml_6tki|BOSUTINIB|primary_qt_tdp_narrow (p=0.02963, bonf=1, ROR=0.15034869410638588)",
+          "pooled_sens_ps_cml_6tki|DASATINIB|secondary_heart_failure_broad (p=0.004628, bonf=1, ROR=0.6624462964757567)",
+          "pooled_sens_ps_cml_6tki|BOSUTINIB|secondary_heart_failure_broad (p=0.006794, bonf=1, ROR=1.5835831870636097)",
+          "pooled_sens_ps_cml_6tki|ASCIMINIB|secondary_heart_failure_broad (p=0.007201, bonf=1, ROR=0.5408810879180246)",
+          "pooled_sens_ps_cml_6tki|ASCIMINIB|secondary_heart_failure_narrow (p=0.01485, bonf=1, ROR=0.5267746804787221)",
+          "pooled_sens_ps_cml_6tki|PONATINIB|secondary_arterial_occlusive_broad (p=0.006842, bonf=1, ROR=1.3137795498718159)",
+          "pooled_sens_ps_cml_6tki|ASCIMINIB|secondary_arterial_occlusive_broad (p=0.003081, bonf=1, ROR=1.345251351650675)",
+          "pooled_sens_ps_cml_6tki|NILOTINIB|pos_ctrl_pleural_effusion (p=0.0001613, bonf=0.07517, ROR=0.5781846817798502)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|neg_ctrl_appendicitis (p=0.02847, bonf=1, ROR=4.161187360357485)",
+          "pooled_sens_ps_cml_6tki|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.01546, bonf=1, ROR=3.9490548639926235)",
+          "pooled_sens_ps_cml_6tki|IMATINIB|neg_ctrl_lipoma_eval (p=0.04142, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|primary_qt_tdp_broad (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|primary_qt_tdp_broad (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|primary_qt_tdp_narrow (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|primary_qt_tdp_narrow (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|secondary_arterial_occlusive_broad (p=0.01475, bonf=1, ROR=0.5514358772619984)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|secondary_arterial_occlusive_broad (p=0.01475, bonf=1, ROR=1.8134474763688246)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|secondary_arterial_occlusive_narrow (p=0.03169, bonf=1, ROR=0.39628693623639194)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|secondary_arterial_occlusive_narrow (p=0.03169, bonf=1, ROR=2.5234240863379935)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|pos_ctrl_pleural_effusion (p=0.03687, bonf=1, ROR=2.748803028615967)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|pos_ctrl_pleural_effusion (p=0.03687, bonf=1, ROR=0.36379470976627376)",
+          "pooled_sens_ps_rcc_2tki|SUNITINIB|neg_ctrl_inguinal_hernia (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_rcc_2tki|AXITINIB|neg_ctrl_inguinal_hernia (p=0.03904, bonf=1, ROR=None)",
+          "pooled_sens_ps_cml_indi_restricted|IMATINIB|primary_qt_tdp_broad (p=0.001328, bonf=0.619, ROR=0.3163143028331764)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|primary_qt_tdp_broad (p=0.009118, bonf=1, ROR=None)",
+          "pooled_sens_ps_cml_indi_restricted|BOSUTINIB|primary_qt_tdp_broad (p=0.0397, bonf=1, ROR=0.1628274954612835)",
+          "pooled_sens_ps_cml_indi_restricted|IMATINIB|primary_qt_tdp_narrow (p=0.005487, bonf=1, ROR=0.3618444381946907)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|primary_qt_tdp_narrow (p=0.01389, bonf=1, ROR=None)",
+          "pooled_sens_ps_cml_indi_restricted|DASATINIB|secondary_heart_failure_broad (p=0.02239, bonf=1, ROR=0.6537747416360133)",
+          "pooled_sens_ps_cml_indi_restricted|BOSUTINIB|secondary_heart_failure_narrow (p=0.02949, bonf=1, ROR=1.6680002945435801)",
+          "pooled_sens_ps_cml_indi_restricted|ASCIMINIB|secondary_heart_failure_narrow (p=0.04405, bonf=1, ROR=0.5219618103880198)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|secondary_arterial_occlusive_broad (p=0.02878, bonf=1, ROR=1.330674448767834)",
+          "pooled_sens_ps_cml_indi_restricted|IMATINIB|neg_ctrl_appendicitis (p=0.001743, bonf=0.8122, ROR=13.376047904191617)",
+          "pooled_sens_ps_cml_indi_restricted|NILOTINIB|neg_ctrl_carpal_tunnel (p=0.03828, bonf=1, ROR=3.395823751264833)",
+          "pooled_sens_ps_cml_indi_restricted|PONATINIB|neg_ctrl_carpal_tunnel (p=0.04545, bonf=1, ROR=3.5581225680933852)",
+          "pooled_sens_ps_rcc_indi_restricted|SUNITINIB|secondary_arterial_occlusive_broad (p=0.003998, bonf=1, ROR=0.3631208235506592)",
+          "pooled_sens_ps_rcc_indi_restricted|AXITINIB|secondary_arterial_occlusive_broad (p=0.003998, bonf=1, ROR=2.7539043071719886)",
+          "pooled_sens_ps_rcc_indi_restricted|SUNITINIB|secondary_arterial_occlusive_narrow (p=0.0115, bonf=1, ROR=0.23978984238178633)",
+          "pooled_sens_ps_rcc_indi_restricted|AXITINIB|secondary_arterial_occlusive_narrow (p=0.0115, bonf=1, ROR=4.170318434122115)"
+        ],
+        "interpretive_note": "Descriptive multiplicity sensitivity only; Pearson chi-square p-values assume large expected counts (E>=5) and independent observations, both violated in sparse/spontaneous data."
+      }
+    },
+    "sparsity": {
+      "full_480": {
+        "total_rows": 480,
+        "zero_cell_a_eq_0": 109,
+        "sparse_nonzero_1_to_4": 125,
+        "total_a_lt_5": 234,
+        "pct_a_lt_5": 48.75,
+        "expected_count_lt_5": 232,
+        "wide_wald_ci_ratio_gt_10": 114
+      },
+      "by_stratum": {
+        "pooled_primary_ps_full_faers": {
+          "total_rows": 96,
+          "zero_cell_a_eq_0": 20,
+          "sparse_nonzero_1_to_4": 28,
+          "total_a_lt_5": 48,
+          "pct_a_lt_5": 50.0,
+          "expected_count_lt_5": 52,
+          "wide_wald_ci_ratio_gt_10": 24
+        },
+        "pooled_sens_ps_all8_tki": {
+          "total_rows": 96,
+          "zero_cell_a_eq_0": 20,
+          "sparse_nonzero_1_to_4": 28,
+          "total_a_lt_5": 48,
+          "pct_a_lt_5": 50.0,
+          "expected_count_lt_5": 42,
+          "wide_wald_ci_ratio_gt_10": 28
+        },
+        "pooled_sens_ps_cml_6tki": {
+          "total_rows": 72,
+          "zero_cell_a_eq_0": 10,
+          "sparse_nonzero_1_to_4": 24,
+          "total_a_lt_5": 34,
+          "pct_a_lt_5": 47.22,
+          "expected_count_lt_5": 30,
+          "wide_wald_ci_ratio_gt_10": 25
+        },
+        "pooled_sens_ps_cml_indi_restricted": {
+          "total_rows": 72,
+          "zero_cell_a_eq_0": 18,
+          "sparse_nonzero_1_to_4": 17,
+          "total_a_lt_5": 35,
+          "pct_a_lt_5": 48.61,
+          "expected_count_lt_5": 30,
+          "wide_wald_ci_ratio_gt_10": 17
+        },
+        "pooled_sens_ps_rcc_2tki": {
+          "total_rows": 24,
+          "zero_cell_a_eq_0": 10,
+          "sparse_nonzero_1_to_4": 4,
+          "total_a_lt_5": 14,
+          "pct_a_lt_5": 58.33,
+          "expected_count_lt_5": 14,
+          "wide_wald_ci_ratio_gt_10": 0
+        },
+        "pooled_sens_ps_rcc_indi_restricted": {
+          "total_rows": 24,
+          "zero_cell_a_eq_0": 11,
+          "sparse_nonzero_1_to_4": 7,
+          "total_a_lt_5": 18,
+          "pct_a_lt_5": 75.0,
+          "expected_count_lt_5": 17,
+          "wide_wald_ci_ratio_gt_10": 6
+        },
+        "pooled_sens_ps_ss_full_faers": {
+          "total_rows": 96,
+          "zero_cell_a_eq_0": 20,
+          "sparse_nonzero_1_to_4": 17,
+          "total_a_lt_5": 37,
+          "pct_a_lt_5": 38.54,
+          "expected_count_lt_5": 47,
+          "wide_wald_ci_ratio_gt_10": 14
+        }
+      },
+      "primary_ps_core_24_summary": {
+        "total_rows": 24,
+        "zero_cell_a_eq_0": 1,
+        "sparse_nonzero_1_to_4": 4,
+        "total_a_lt_5": 5,
+        "pct_a_lt_5": 20.83,
+        "expected_count_lt_5": 5,
+        "wide_wald_ci_ratio_gt_10": 3
+      },
+      "primary_ps_core_24_flagged_rows": [
+        {
+          "drug": "DASATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 3,
+          "b": 4911,
+          "expected_count": 9.89,
+          "ror": 0.3025,
+          "ror_ci_low": 0.0975,
+          "ror_ci_high": 0.9385,
+          "ci_width_ratio": 9.62,
+          "ic025": -3.6397,
+          "zero_cell": false,
+          "expected_lt_5": false
+        },
+        {
+          "drug": "NILOTINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 50,
+          "b": 2123,
+          "expected_count": 4.38,
+          "ror": 11.7364,
+          "ror_ci_low": 8.8592,
+          "ror_ci_high": 15.5479,
+          "ci_width_ratio": 1.76,
+          "ic025": 2.9028,
+          "zero_cell": false,
+          "expected_lt_5": true
+        },
+        {
+          "drug": "PONATINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 2,
+          "b": 2153,
+          "expected_count": 4.34,
+          "ror": 0.4603,
+          "ror_ci_low": 0.115,
+          "ror_ci_high": 1.842,
+          "ci_width_ratio": 16.01,
+          "ic025": -3.5459,
+          "zero_cell": false,
+          "expected_lt_5": true
+        },
+        {
+          "drug": "BOSUTINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 1,
+          "b": 1648,
+          "expected_count": 3.32,
+          "ror": 0.3007,
+          "ror_ci_low": 0.0423,
+          "ror_ci_high": 2.136,
+          "ci_width_ratio": 50.47,
+          "ic025": -5.1318,
+          "zero_cell": false,
+          "expected_lt_5": true
+        },
+        {
+          "drug": "ASCIMINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 9,
+          "b": 2140,
+          "expected_count": 4.33,
+          "ror": 2.0856,
+          "ror_ci_low": 1.0833,
+          "ror_ci_high": 4.0153,
+          "ci_width_ratio": 3.71,
+          "ic025": -0.1622,
+          "zero_cell": false,
+          "expected_lt_5": true
+        },
+        {
+          "drug": "SUNITINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 2,
+          "b": 1290,
+          "expected_count": 2.6,
+          "ror": 0.7684,
+          "ror_ci_low": 0.1919,
+          "ror_ci_high": 3.0762,
+          "ci_width_ratio": 16.03,
+          "ic025": -2.9041,
+          "zero_cell": false,
+          "expected_lt_5": true
+        },
+        {
+          "drug": "AXITINIB",
+          "outcome_key": "primary_qt_tdp_broad",
+          "a": 0,
+          "b": 2750,
+          "expected_count": 5.54,
+          "ror": null,
+          "ror_ci_low": null,
+          "ror_ci_high": null,
+          "ci_width_ratio": null,
+          "ic025": -13.9176,
+          "zero_cell": true,
+          "expected_lt_5": false
+        }
+      ],
+      "negative_controls_total": 40,
+      "negative_controls_ic025_gt_0": [
+        {
+          "drug": "IMATINIB",
+          "outcome_key": "neg_ctrl_inguinal_hernia",
+          "a": 6,
+          "ror": 3.695,
+          "ic025": 0.194
+        }
+      ]
+    }
+  }
+}

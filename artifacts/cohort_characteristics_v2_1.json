@@ -1,0 +1,223 @@
+{
+  "window_label": "2023Q4-2026Q3 (12/12 quarters)",
+  "per_tki_ps": {
+    "IMATINIB": {
+      "ps_cases": 6272,
+      "sex_distribution": {
+        "M": 2959,
+        "MISSING": 648,
+        "UNK": 5,
+        "F": 2660
+      },
+      "age_yr_n": 3680,
+      "age_yr_median": 61.0,
+      "age_yr_iqr": [
+        45.0,
+        72.0
+      ],
+      "serious_outcomes": {
+        "DS": 65,
+        "HO": 1193,
+        "OT": 3460,
+        "LT": 208,
+        "RI": 28,
+        "CA": 4,
+        "DE": 1744
+      },
+      "indi_known_cases": 5300,
+      "indi_known_pct": 84.5,
+      "indi_unknown_label_cases": 760,
+      "indi_unknown_label_pct": 12.12
+    },
+    "DASATINIB": {
+      "ps_cases": 4914,
+      "sex_distribution": {
+        "MISSING": 487,
+        "M": 2152,
+        "UNK": 3,
+        "F": 2272
+      },
+      "age_yr_n": 4129,
+      "age_yr_median": 59.0,
+      "age_yr_iqr": [
+        45.0,
+        70.0
+      ],
+      "serious_outcomes": {
+        "RI": 22,
+        "CA": 2,
+        "DS": 16,
+        "OT": 1939,
+        "LT": 98,
+        "DE": 371,
+        "HO": 1045
+      },
+      "indi_known_cases": 3559,
+      "indi_known_pct": 72.43,
+      "indi_unknown_label_cases": 1134,
+      "indi_unknown_label_pct": 23.08
+    },
+    "NILOTINIB": {
+      "ps_cases": 2177,
+      "sex_distribution": {
+        "F": 945,
+        "M": 974,
+        "MISSING": 256,
+        "UNK": 2
+      },
+      "age_yr_n": 1098,
+      "age_yr_median": 58.0,
+      "age_yr_iqr": [
+        46.0,
+        69.0
+      ],
+      "serious_outcomes": {
+        "RI": 13,
+        "CA": 4,
+        "LT": 88,
+        "OT": 1230,
+        "HO": 527,
+        "DS": 40,
+        "DE": 269
+      },
+      "indi_known_cases": 1690,
+      "indi_known_pct": 77.63,
+      "indi_unknown_label_cases": 399,
+      "indi_unknown_label_pct": 18.33
+    },
+    "PONATINIB": {
+      "ps_cases": 2252,
+      "sex_distribution": {
+        "MISSING": 180,
+        "M": 1122,
+        "F": 950
+      },
+      "age_yr_n": 1168,
+      "age_yr_median": 56.0,
+      "age_yr_iqr": [
+        42.8,
+        67.0
+      ],
+      "serious_outcomes": {
+        "CA": 4,
+        "RI": 3,
+        "LT": 34,
+        "OT": 1706,
+        "HO": 947,
+        "DE": 586,
+        "DS": 26
+      },
+      "indi_known_cases": 2023,
+      "indi_known_pct": 89.83,
+      "indi_unknown_label_cases": 174,
+      "indi_unknown_label_pct": 7.73
+    },
+    "BOSUTINIB": {
+      "ps_cases": 1649,
+      "sex_distribution": {
+        "F": 808,
+        "MISSING": 80,
+        "M": 756,
+        "UNK": 5
+      },
+      "age_yr_n": 1428,
+      "age_yr_median": 68.0,
+      "age_yr_iqr": [
+        58.0,
+        76.0
+      ],
+      "serious_outcomes": {
+        "RI": 5,
+        "DE": 162,
+        "DS": 9,
+        "HO": 343,
+        "OT": 624,
+        "LT": 28
+      },
+      "indi_known_cases": 1065,
+      "indi_known_pct": 64.58,
+      "indi_unknown_label_cases": 2,
+      "indi_unknown_label_pct": 0.12
+    },
+    "ASCIMINIB": {
+      "ps_cases": 2149,
+      "sex_distribution": {
+        "M": 874,
+        "MISSING": 395,
+        "F": 880
+      },
+      "age_yr_n": 700,
+      "age_yr_median": 63.0,
+      "age_yr_iqr": [
+        48.0,
+        74.0
+      ],
+      "serious_outcomes": {
+        "RI": 3,
+        "CA": 2,
+        "DS": 20,
+        "OT": 836,
+        "LT": 53,
+        "HO": 355,
+        "DE": 215
+      },
+      "indi_known_cases": 1397,
+      "indi_known_pct": 65.01,
+      "indi_unknown_label_cases": 503,
+      "indi_unknown_label_pct": 23.41
+    },
+    "SUNITINIB": {
+      "ps_cases": 1293,
+      "sex_distribution": {
+        "M": 757,
+        "MISSING": 116,
+        "F": 420
+      },
+      "age_yr_n": 961,
+      "age_yr_median": 63.0,
+      "age_yr_iqr": [
+        54.0,
+        70.0
+      ],
+      "serious_outcomes": {
+        "RI": 5,
+        "DE": 536,
+        "DS": 9,
+        "HO": 292,
+        "OT": 691,
+        "LT": 65
+      },
+      "indi_known_cases": 957,
+      "indi_known_pct": 74.01,
+      "indi_unknown_label_cases": 36,
+      "indi_unknown_label_pct": 2.78
+    },
+    "AXITINIB": {
+      "ps_cases": 2750,
+      "sex_distribution": {
+        "M": 1871,
+        "MISSING": 91,
+        "UNK": 3,
+        "F": 785
+      },
+      "age_yr_n": 2273,
+      "age_yr_median": 66.0,
+      "age_yr_iqr": [
+        59.0,
+        73.0
+      ],
+      "serious_outcomes": {
+        "DE": 444,
+        "RI": 19,
+        "DS": 24,
+        "HO": 611,
+        "OT": 1086,
+        "LT": 63
+      },
+      "indi_known_cases": 1349,
+      "indi_known_pct": 49.05,
+      "indi_unknown_label_cases": 3,
+      "indi_unknown_label_pct": 0.11
+    }
+  }
+}

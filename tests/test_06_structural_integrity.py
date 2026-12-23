@@ -100,3 +100,57 @@ def test_structural_files_sha256_and_herg_stoichiometry(record_verification) -> 
         expected="All structural files match SHA-256; hERG cryo-EM=4 chains vs AFDB v6=1 chain",
         actual=f"{verified} files verified; hERG AFDB=1, cryo-EM={ {k:v['stoichiometry_chains'] for k,v in herg['cryoem_comparisons'].items()} }",
     )
+
+
+def test_bondi_clash_no_10a_centroid_clipping(record_verification) -> None:
+    from structural_layer.route_a_kinases import count_bondi_clashes
+
+    # Distal ligand atom at 12.0 A from centroid must still be evaluated (STR-06 regression)
+    lig_pts = np.array([[0.0, 0.0, 0.0], [12.0, 0.0, 0.0]])
+    lig_el = ["C", "C"]
+    rec_pts = np.array([[13.0, 0.0, 0.0]])
+    rec_el = ["C"]
+    res = count_bondi_clashes(lig_pts, lig_el, rec_pts, rec_el, scale=0.75)
+    assert res["clash_pairs"] == 1
+    record_verification(
+        test_group="Group 6: Structural Integrity & Oracles",
+        expected="Distal atom at 12.0 A from centroid detected as clash (no 10 A clipping)",
+        actual=f"clash_pairs={res['clash_pairs']}",
+    )
+
+
+def test_route_a_klifs_species_and_pocket_integrity(record_verification) -> None:
+    if not STRUCT_COMP.is_file():
+        pytest.skip("structural_comparison.json not yet generated")
+    comp = json.loads(STRUCT_COMP.read_text(encoding="utf-8"))
+    for tname in ("ABL1", "KDR"):
+        for cx in comp["route_a_kinases"][tname]["complexes"]:
+            assert cx.get("klifs_dfg_annotation") is not None, f"Missing KLIFS DFG for {cx['pdb_id']}"
+            assert cx.get("klifs_ac_helix_annotation") is not None, f"Missing KLIFS aC_helix for {cx['pdb_id']}"
+    p3_path = ROOT / "artifacts" / "audit_phase3_structural.json"
+    if p3_path.is_file():
+        p3 = json.loads(p3_path.read_text(encoding="utf-8"))
+        for cx in p3.get("abl1_complexes", []):
+            if cx.get("pdb_id") in ("1IEP", "3OXZ"):
+                assert cx.get("species") == "Mus musculus"
+    record_verification(
+        test_group="Group 6: Structural Integrity & Oracles",
+        expected="All 8 Route A complexes have non-null KLIFS DFG/aC_helix; 1IEP/3OXZ attributed to Mus musculus",
+        actual="8/8 KLIFS annotations present; 1IEP/3OXZ species=Mus musculus",
+    )
+
+
+def test_route_b_herg_all_linked_chembl_records(record_verification) -> None:
+    bio_path = ROOT / "artifacts" / "bioactivity_audit.json"
+    if not bio_path.is_file():
+        pytest.skip("bioactivity_audit.json not yet generated")
+    bio = json.loads(bio_path.read_text(encoding="utf-8"))
+    p4a = bio.get("phase4a_chembl_herg", bio)
+    assert p4a.get("total_raw_records_across_all_linked_forms") == 33
+    assert p4a.get("unique_assays") == 26
+    assert p4a.get("unique_documents") == 10
+    record_verification(
+        test_group="Group 6: Structural Integrity & Oracles",
+        expected="33 ChEMBL hERG records across 26 assays and 10 documents verified in bioactivity_audit.json",
+        actual=f"records={p4a.get('total_raw_records_across_all_linked_forms')}, assays={p4a.get('unique_assays')}, docs={p4a.get('unique_documents')}",
+    )

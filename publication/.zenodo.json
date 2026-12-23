@@ -1,0 +1,14 @@
+{
+  "title": "Structure-Informed TKI Cardiotoxicity Pharmacovigilance and GxP-Aligned Verification Harness",
+  "upload_type": "software",
+  "description": "Reproducible 12-quarter FAERS/AEMS disproportionality, Route A/B structural model substitution analysis, and Group 1-8 verification harness.",
+  "license": "MIT",
+  "keywords": [
+    "pharmacovigilance",
+    "FAERS",
+    "tyrosine kinase inhibitors",
+    "AlphaFold",
+    "hERG",
+    "disproportionality"
+  ]
+}

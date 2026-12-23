@@ -1,0 +1,2655 @@
+{
+  "generated_utc": "2026-12-23T07:30:13.195534+00:00",
+  "references_bib_summary": {
+    "PASS": 16
+  },
+  "references_bib_entries": [
+    {
+      "key": "Fusaroli2024READUS_Statement",
+      "doi": "10.1007/s40264-024-01421-9",
+      "pmid": "38713346",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38713346/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+        "bib_year": "2024",
+        "crossref": {
+          "doi": "10.1007/s40264-024-01421-9",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+          "subtitle": null,
+          "year": 2024,
+          "years_all_fields": {
+            "issued": 2024,
+            "published-online": 2024,
+            "published-print": 2024,
+            "created": 2024
+          },
+          "journal": "Drug Safety",
+          "volume": "47",
+          "issue": "6",
+          "page": "575-584"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "38713346",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement.",
+          "pubdate": "2024 Jun",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "47",
+          "issue": "6",
+          "pages": "575-584",
+          "doi": "10.1007/s40264-024-01421-9"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Fusaroli2024READUS_EE",
+      "doi": "10.1007/s40264-024-01423-7",
+      "pmid": "38713347",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38713347/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration",
+        "bib_year": "2024",
+        "crossref": {
+          "doi": "10.1007/s40264-024-01423-7",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration",
+          "subtitle": null,
+          "year": 2024,
+          "years_all_fields": {
+            "issued": 2024,
+            "published-online": 2024,
+            "published-print": 2024,
+            "created": 2024
+          },
+          "journal": "Drug Safety",
+          "volume": "47",
+          "issue": "6",
+          "page": "585-599"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "38713347",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration.",
+          "pubdate": "2024 Jun",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "47",
+          "issue": "6",
+          "pages": "585-599",
+          "doi": "10.1007/s40264-024-01423-7"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Noren2013Shrinkage",
+      "doi": "10.1177/0962280211403604",
+      "pmid": "21705438",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21705438/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery",
+        "bib_year": "2013",
+        "crossref": {
+          "doi": "10.1177/0962280211403604",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery",
+          "subtitle": null,
+          "year": 2011,
+          "years_all_fields": {
+            "issued": 2011,
+            "published-online": 2011,
+            "published-print": 2013,
+            "created": 2011
+          },
+          "journal": "Statistical Methods in Medical Research",
+          "volume": "22",
+          "issue": "1",
+          "page": "57-69"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "year_note": "bib year 2013 matches alternate Crossref date field {'issued': 2011, 'published-online': 2011, 'published-print': 2013, 'created': 2011}",
+        "pubmed": {
+          "pmid": "21705438",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery.",
+          "pubdate": "2013 Feb",
+          "source": "Stat Methods Med Res",
+          "fulljournalname": "Statistical methods in medical research",
+          "volume": "22",
+          "issue": "1",
+          "pages": "57-69",
+          "doi": "10.1177/0962280211403604"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Bate1998BCPNN",
+      "doi": "10.1007/s002280050466",
+      "pmid": "9696956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9696956/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "A Bayesian neural network method for adverse drug reaction signal generation",
+        "bib_year": "1998",
+        "crossref": {
+          "doi": "10.1007/s002280050466",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "A Bayesian neural network method for adverse drug reaction signal generation",
+          "subtitle": null,
+          "year": 1998,
+          "years_all_fields": {
+            "issued": 1998,
+            "published-print": 1998,
+            "created": 2002
+          },
+          "journal": "European Journal of Clinical Pharmacology",
+          "volume": "54",
+          "issue": "4",
+          "page": "315-321"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "9696956",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "A Bayesian neural network method for adverse drug reaction signal generation.",
+          "pubdate": "1998 Jun",
+          "source": "Eur J Clin Pharmacol",
+          "fulljournalname": "European journal of clinical pharmacology",
+          "volume": "54",
+          "issue": "4",
+          "pages": "315-21",
+          "doi": "10.1007/s002280050466"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Evans2001PRR",
+      "doi": "10.1002/pds.677",
+      "pmid": "11828828",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11828828/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports",
+        "bib_year": "2001",
+        "crossref": {
+          "doi": "10.1002/pds.677",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports",
+          "subtitle": null,
+          "year": 2001,
+          "years_all_fields": {
+            "issued": 2001,
+            "published-online": 2001,
+            "published-print": 2001,
+            "created": 2002
+          },
+          "journal": "Pharmacoepidemiology and Drug Safety",
+          "volume": "10",
+          "issue": "6",
+          "page": "483-486"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "11828828",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports.",
+          "pubdate": "2001 Oct-Nov",
+          "source": "Pharmacoepidemiol Drug Saf",
+          "fulljournalname": "Pharmacoepidemiology and drug safety",
+          "volume": "10",
+          "issue": "6",
+          "pages": "483-6",
+          "doi": "10.1002/pds.677"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Rothman2004ROR",
+      "doi": "10.1002/pds.1001",
+      "pmid": "15317031",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15317031/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "The reporting odds ratio and its advantages over the proportional reporting ratio",
+        "bib_year": "2004",
+        "crossref": {
+          "doi": "10.1002/pds.1001",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The reporting odds ratio and its advantages over the proportional reporting ratio",
+          "subtitle": null,
+          "year": 2004,
+          "years_all_fields": {
+            "issued": 2004,
+            "published-online": 2004,
+            "published-print": 2004,
+            "created": 2004
+          },
+          "journal": "Pharmacoepidemiology and Drug Safety",
+          "volume": "13",
+          "issue": "8",
+          "page": "519-523"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "15317031",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The reporting odds ratio and its advantages over the proportional reporting ratio.",
+          "pubdate": "2004 Aug",
+          "source": "Pharmacoepidemiol Drug Saf",
+          "fulljournalname": "Pharmacoepidemiology and drug safety",
+          "volume": "13",
+          "issue": "8",
+          "pages": "519-23",
+          "doi": "10.1002/pds.1001"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Mozzicato2007SMQ",
+      "doi": "10.2165/00002018-200730070-00009",
+      "pmid": "17604415",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17604415/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Standardised MedDRA queries: their role in signal detection",
+        "bib_year": "2007",
+        "crossref": {
+          "doi": "10.2165/00002018-200730070-00009",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Standardised MedDRA Queries",
+          "subtitle": "Their Role in Signal Detection",
+          "year": 2007,
+          "years_all_fields": {
+            "issued": 2007,
+            "published-print": 2007,
+            "created": 2007
+          },
+          "journal": "Drug Safety",
+          "volume": "30",
+          "issue": "7",
+          "page": "617-619"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "17604415",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Standardised MedDRA queries: their role in signal detection.",
+          "pubdate": "2007",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "30",
+          "issue": "7",
+          "pages": "617-9",
+          "doi": "10.2165/00002018-200730070-00009"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Kanev2021KLIFS",
+      "doi": "10.1093/nar/gkaa895",
+      "pmid": "33084889",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33084889/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "KLIFS: an overhaul after the first 5 years of supporting kinase research",
+        "bib_year": "2021",
+        "crossref": {
+          "doi": "10.1093/nar/gkaa895",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "KLIFS: an overhaul after the first 5 years of supporting kinase research",
+          "subtitle": null,
+          "year": 2020,
+          "years_all_fields": {
+            "issued": 2020,
+            "published-online": 2020,
+            "published-print": 2021,
+            "created": 2020
+          },
+          "journal": "Nucleic Acids Research",
+          "volume": "49",
+          "issue": "D1",
+          "page": "D562-D569"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "year_note": "bib year 2021 matches alternate Crossref date field {'issued': 2020, 'published-online': 2020, 'published-print': 2021, 'created': 2020}",
+        "pubmed": {
+          "pmid": "33084889",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "KLIFS: an overhaul after the first 5 years of supporting kinase research.",
+          "pubdate": "2021 Jan 8",
+          "source": "Nucleic Acids Res",
+          "fulljournalname": "Nucleic acids research",
+          "volume": "49",
+          "issue": "D1",
+          "pages": "D562-D569",
+          "doi": "10.1093/nar/gkaa895"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Varadi2024AFDB",
+      "doi": "10.1093/nar/gkad1011",
+      "pmid": "37933859",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37933859/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+        "bib_year": "2024",
+        "crossref": {
+          "doi": "10.1093/nar/gkad1011",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+          "subtitle": null,
+          "year": 2023,
+          "years_all_fields": {
+            "issued": 2023,
+            "published-online": 2023,
+            "published-print": 2024,
+            "created": 2023
+          },
+          "journal": "Nucleic Acids Research",
+          "volume": "52",
+          "issue": "D1",
+          "page": "D368-D375"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "year_note": "bib year 2024 matches alternate Crossref date field {'issued': 2023, 'published-online': 2023, 'published-print': 2024, 'created': 2023}",
+        "pubmed": {
+          "pmid": "37933859",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences.",
+          "pubdate": "2024 Jan 5",
+          "source": "Nucleic Acids Res",
+          "fulljournalname": "Nucleic acids research",
+          "volume": "52",
+          "issue": "D1",
+          "pages": "D368-D375",
+          "doi": "10.1093/nar/gkad1011"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Bohus2026AFDBv6",
+      "doi": "10.1186/s13321-026-01285-4",
+      "pmid": "43224529",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224529/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Analysis of structural errors in the AlphaFold DB v4 and v6",
+        "bib_year": "2026",
+        "crossref": {
+          "doi": "10.1186/s13321-026-01285-4",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Analysis of structural errors in the AlphaFold DB v4 and v6\ufeff",
+          "subtitle": null,
+          "year": 2026,
+          "years_all_fields": {
+            "issued": 2026,
+            "published-online": 2026,
+            "created": 2026
+          },
+          "journal": "Journal of Cheminformatics",
+          "volume": "18",
+          "issue": "1",
+          "page": null
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "43224529",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Analysis of structural errors in the AlphaFold DB v4 and v6\ufeff.",
+          "pubdate": "2026 Sep 18",
+          "source": "J Cheminform",
+          "fulljournalname": "Journal of cheminformatics",
+          "volume": "18",
+          "issue": "1",
+          "pages": "",
+          "doi": "10.1186/s13321-026-01285-4"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "Wang2017hERG",
+      "doi": "10.1016/j.cell.2017.03.048",
+      "pmid": "28431243",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28431243/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Cryo-EM Structure of the Open Human Ether-{\\`a}-go-go-Related K(+) Channel hERG",
+        "bib_year": "2017",
+        "crossref": {
+          "doi": "10.1016/j.cell.2017.03.048",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cryo-EM Structure of the Open Human Ether-\u00e0-go-go -Related K + Channel hERG",
+          "subtitle": null,
+          "year": 2017,
+          "years_all_fields": {
+            "issued": 2017,
+            "published-print": 2017,
+            "created": 2017
+          },
+          "journal": "Cell",
+          "volume": "169",
+          "issue": "3",
+          "page": "422-430.e10"
+        },
+        "crossref_title_similarity": 0.9859,
+        "crossref_is_title_prefix": false,
+        "pubmed": {
+          "pmid": "28431243",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cryo-EM Structure of the Open Human Ether-\u00e0-go-go-Related K(+) Channel hERG.",
+          "pubdate": "2017 Apr 20",
+          "source": "Cell",
+          "fulljournalname": "Cell",
+          "volume": "169",
+          "issue": "3",
+          "pages": "422-430.e10",
+          "doi": "10.1016/j.cell.2017.03.048"
+        },
+        "pubmed_title_similarity": 0.9859
+      }
+    },
+    {
+      "key": "Singh2020TKICardiotox",
+      "doi": "10.1016/j.ijcard.2020.05.077",
+      "pmid": "32470534",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32470534/",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "article",
+        "bib_title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib",
+        "bib_year": "2020",
+        "crossref": {
+          "doi": "10.1016/j.ijcard.2020.05.077",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib",
+          "subtitle": null,
+          "year": 2020,
+          "years_all_fields": {
+            "issued": 2020,
+            "published-print": 2020,
+            "created": 2020
+          },
+          "journal": "International Journal of Cardiology",
+          "volume": "316",
+          "issue": null,
+          "page": "214-221"
+        },
+        "crossref_title_similarity": 1.0,
+        "crossref_is_title_prefix": true,
+        "pubmed": {
+          "pmid": "32470534",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib.",
+          "pubdate": "2020 Oct 1",
+          "source": "Int J Cardiol",
+          "fulljournalname": "International journal of cardiology",
+          "volume": "316",
+          "issue": "",
+          "pages": "214-221",
+          "doi": "10.1016/j.ijcard.2020.05.077"
+        },
+        "pubmed_title_similarity": 1.0
+      }
+    },
+    {
+      "key": "CIOMS2025WGXIV",
+      "doi": "10.56759/cdob6397",
+      "pmid": null,
+      "url": "https://doi.org/10.56759/cdob6397",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "report",
+        "bib_title": "Artificial Intelligence in Pharmacovigilance (Report of CIOMS Working Group XIV)",
+        "bib_year": "2025",
+        "crossref": {
+          "doi": "10.56759/cdob6397",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Artificial Intelligence in Pharmacovigilance",
+          "subtitle": null,
+          "year": 2025,
+          "years_all_fields": {
+            "issued": 2025,
+            "published-online": 2025,
+            "published-print": 2026,
+            "created": 2025
+          },
+          "journal": null,
+          "volume": null,
+          "issue": null,
+          "page": null
+        },
+        "crossref_title_similarity": 0.7213,
+        "crossref_is_title_prefix": true
+      }
+    },
+    {
+      "key": "FDA_FAERS_QDE",
+      "doi": null,
+      "pmid": null,
+      "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "misc",
+        "bib_title": "FDA Adverse Event Reporting System (FAERS) Quarterly Data Extract Files",
+        "bib_year": "2026",
+        "url_check": {
+          "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "content_type": "text/html;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 1593.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "key": "FDA_DataIntegrity_2018",
+      "doi": null,
+      "pmid": null,
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "misc",
+        "bib_title": "Data Integrity and Compliance With Drug CGMP: Questions and Answers",
+        "bib_year": null,
+        "url_check": {
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+          "content_type": "text/html; charset=utf-8",
+          "content_length": "9013",
+          "elapsed_ms": 2375.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "key": "FDA_GMLP",
+      "doi": null,
+      "pmid": null,
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles",
+      "status": "PASS",
+      "notes": "Verified live against authoritative API/endpoint.",
+      "evidence": {
+        "bib_type": "misc",
+        "bib_title": "Good Machine Learning Practice for Medical Device Development: Guiding Principles",
+        "bib_year": null,
+        "url_check": {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles",
+          "content_type": "text/html; charset=utf-8",
+          "content_length": "8497",
+          "elapsed_ms": 2328.0,
+          "error": null
+        }
+      }
+    }
+  ],
+  "source_register_summary": {
+    "PASS": 49,
+    "FAIL": 1
+  },
+  "source_register_csv_issues": [
+    {
+      "source_id": "S12",
+      "csv_line": 13,
+      "raw_column_count": 12,
+      "expected_column_count": 9,
+      "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+      "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+    },
+    {
+      "source_id": "S13",
+      "csv_line": 14,
+      "raw_column_count": 12,
+      "expected_column_count": 9,
+      "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+      "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+    },
+    {
+      "source_id": "S14",
+      "csv_line": 15,
+      "raw_column_count": 12,
+      "expected_column_count": 9,
+      "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+      "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+    },
+    {
+      "source_id": "S15",
+      "csv_line": 16,
+      "raw_column_count": 12,
+      "expected_column_count": 9,
+      "issue": "Unquoted commas inside URL field broke naive RFC-4180 CSV parsing; reconstructed URL for audit.",
+      "reconstructed_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
+    }
+  ],
+  "source_register_entries": [
+    {
+      "source_id": "S01",
+      "category": "pharmacovigilance",
+      "name": "FDA FAERS Quarterly Data Extract Files",
+      "supported_claim": "Lists official quarterly ASCII extracts; confirms 2026Q3 as latest complete quarter",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "pharmacovigilance",
+        "name": "FDA FAERS Quarterly Data Extract Files",
+        "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "content_type": "text/html;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 1593.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S02",
+      "category": "pharmacovigilance",
+      "name": "FDA FAERS 2026Q3 ASCII Extract",
+      "supported_claim": "Primary spontaneous reporting dataset for Milestone 1 retrospective pilot",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "pharmacovigilance",
+        "name": "FDA FAERS 2026Q3 ASCII Extract",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+          "content_type": "application/zip",
+          "content_length": "0",
+          "elapsed_ms": 1891.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S03",
+      "category": "pharmacovigilance",
+      "name": "openFDA Drug Event Documentation",
+      "supported_claim": "FAERS field definitions and API reference documentation",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "pharmacovigilance",
+        "name": "openFDA Drug Event Documentation",
+        "url": "https://open.fda.gov/apis/drug/event/",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://open.fda.gov/apis/drug/event/",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://open.fda.gov/apis/drug/event/",
+          "content_type": "text/html; charset=utf-8",
+          "content_length": "130850",
+          "elapsed_ms": 1110.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S04",
+      "category": "drug_label",
+      "name": "openFDA Label - Imatinib Mesylate",
+      "supported_claim": "Verified brand/substance names, indications, and absence of cardiac boxed warning in inspected label",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_label",
+        "name": "openFDA Label - Imatinib Mesylate",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22IMATINIB%22&limit=3",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22IMATINIB%22&limit=3",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22IMATINIB%22&limit=3",
+          "content_type": "application/json; charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 3891.0,
+          "error": null
+        },
+        "label_count": 3,
+        "has_boxed_warning": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "source_id": "S05",
+      "category": "drug_label",
+      "name": "openFDA Label - Dasatinib",
+      "supported_claim": "Verified generic/substance names and Ph+ CML/ALL indications",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_label",
+        "name": "openFDA Label - Dasatinib",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22DASATINIB%22&limit=3",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22DASATINIB%22&limit=3",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22DASATINIB%22&limit=3",
+          "content_type": "application/json; charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 796.0,
+          "error": null
+        },
+        "label_count": 3,
+        "has_boxed_warning": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "source_id": "S06",
+      "category": "drug_label",
+      "name": "openFDA Label - Nilotinib",
+      "supported_claim": "Verified boxed warning for QT prolongation and sudden deaths",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_label",
+        "name": "openFDA Label - Nilotinib",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22NILOTINIB%22&limit=3",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22NILOTINIB%22&limit=3",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22NILOTINIB%22&limit=3",
+          "content_type": "application/json; charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 625.0,
+          "error": null
+        },
+        "label_count": 3,
+        "has_boxed_warning": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "source_id": "S07",
+      "category": "drug_label",
+      "name": "openFDA Label - Ponatinib (Iclusig)",
+      "supported_claim": "Verified boxed warning for arterial occlusive events, VTE, heart failure, and hepatotoxicity",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_label",
+        "name": "openFDA Label - Ponatinib (Iclusig)",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22PONATINIB%22&limit=3",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22PONATINIB%22&limit=3",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22PONATINIB%22&limit=3",
+          "content_type": "application/json; charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 594.0,
+          "error": null
+        },
+        "label_count": 1,
+        "has_boxed_warning": [
+          true
+        ]
+      }
+    },
+    {
+      "source_id": "S08",
+      "category": "drug_identity",
+      "name": "RxNorm API - Imatinib (282388)",
+      "supported_claim": "Authoritative RxNorm concept identifier for imatinib",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm API - Imatinib (282388)",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=imatinib",
+        "doi_or_pmid": "RxCUI:282388",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=imatinib",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=imatinib",
+          "content_type": "application/json;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 2204.0,
+          "error": null
+        },
+        "returned_rxcui": [
+          "282388"
+        ]
+      }
+    },
+    {
+      "source_id": "S09",
+      "category": "drug_identity",
+      "name": "RxNorm API - Dasatinib (475342)",
+      "supported_claim": "Authoritative RxNorm concept identifier for dasatinib",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm API - Dasatinib (475342)",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=dasatinib",
+        "doi_or_pmid": "RxCUI:475342",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=dasatinib",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=dasatinib",
+          "content_type": "application/json;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 281.0,
+          "error": null
+        },
+        "returned_rxcui": [
+          "475342"
+        ]
+      }
+    },
+    {
+      "source_id": "S10",
+      "category": "drug_identity",
+      "name": "RxNorm API - Nilotinib (662281)",
+      "supported_claim": "Authoritative RxNorm concept identifier for nilotinib",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm API - Nilotinib (662281)",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=nilotinib",
+        "doi_or_pmid": "RxCUI:662281",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=nilotinib",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=nilotinib",
+          "content_type": "application/json;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 297.0,
+          "error": null
+        },
+        "returned_rxcui": [
+          "662281"
+        ]
+      }
+    },
+    {
+      "source_id": "S11",
+      "category": "drug_identity",
+      "name": "RxNorm API - Ponatinib (1364347)",
+      "supported_claim": "Authoritative RxNorm concept identifier for ponatinib",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm API - Ponatinib (1364347)",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=ponatinib",
+        "doi_or_pmid": "RxCUI:1364347",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=ponatinib",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=ponatinib",
+          "content_type": "application/json;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 344.0,
+          "error": null
+        },
+        "returned_rxcui": [
+          "1364347"
+        ]
+      }
+    },
+    {
+      "source_id": "S12",
+      "category": "drug_identity",
+      "name": "PubChem - Imatinib (CID 5291)",
+      "supported_claim": "Verified MW 493.6 and InChIKey KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+      "status": "PASS",
+      "notes": "CSV formatting issue: unquoted commas in URL field (reconstructed for check)",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "PubChem - Imatinib (CID 5291)",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "doi_or_pmid": "CID:5291",
+        "csv_malformed": true,
+        "http": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 2219.0,
+          "error": null
+        },
+        "pubchem_props": {
+          "CID": 5291,
+          "MolecularFormula": "C29H31N7O",
+          "MolecularWeight": "493.6",
+          "ConnectivitySMILES": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+          "InChIKey": "KTUFNOKKBVMGRW-UHFFFAOYSA-N"
+        }
+      }
+    },
+    {
+      "source_id": "S13",
+      "category": "drug_identity",
+      "name": "PubChem - Dasatinib (CID 3062316)",
+      "supported_claim": "Verified MW 488.0 and InChIKey ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+      "status": "PASS",
+      "notes": "CSV formatting issue: unquoted commas in URL field (reconstructed for check)",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "PubChem - Dasatinib (CID 3062316)",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "doi_or_pmid": "CID:3062316",
+        "csv_malformed": true,
+        "http": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 531.0,
+          "error": null
+        },
+        "pubchem_props": {
+          "CID": 3062316,
+          "MolecularFormula": "C22H26ClN7O2S",
+          "MolecularWeight": "488.0",
+          "ConnectivitySMILES": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO",
+          "InChIKey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N"
+        }
+      }
+    },
+    {
+      "source_id": "S14",
+      "category": "drug_identity",
+      "name": "PubChem - Nilotinib (CID 644241)",
+      "supported_claim": "Verified MW 529.5 and InChIKey HHZIURLSWUIHRB-UHFFFAOYSA-N",
+      "status": "PASS",
+      "notes": "CSV formatting issue: unquoted commas in URL field (reconstructed for check)",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "PubChem - Nilotinib (CID 644241)",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "doi_or_pmid": "CID:644241",
+        "csv_malformed": true,
+        "http": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 437.0,
+          "error": null
+        },
+        "pubchem_props": {
+          "CID": 644241,
+          "MolecularFormula": "C28H22F3N7O",
+          "MolecularWeight": "529.5",
+          "ConnectivitySMILES": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+          "InChIKey": "HHZIURLSWUIHRB-UHFFFAOYSA-N"
+        }
+      }
+    },
+    {
+      "source_id": "S15",
+      "category": "drug_identity",
+      "name": "PubChem - Ponatinib (CID 24826799)",
+      "supported_claim": "Verified MW 532.6 and InChIKey PHXJVRSECIGDHY-UHFFFAOYSA-N",
+      "status": "PASS",
+      "notes": "CSV formatting issue: unquoted commas in URL field (reconstructed for check)",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "PubChem - Ponatinib (CID 24826799)",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "doi_or_pmid": "CID:24826799",
+        "csv_malformed": true,
+        "http": {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 484.0,
+          "error": null
+        },
+        "pubchem_props": {
+          "CID": 24826799,
+          "MolecularFormula": "C29H27F3N6O",
+          "MolecularWeight": "532.6",
+          "ConnectivitySMILES": "CC1=C(C=C(C=C1)C(=O)NC2=CC(=C(C=C2)CN3CCN(CC3)C)C(F)(F)F)C#CC4=CN=C5N4N=CC=C5",
+          "InChIKey": "PHXJVRSECIGDHY-UHFFFAOYSA-N"
+        }
+      }
+    },
+    {
+      "source_id": "S16",
+      "category": "bioactivity",
+      "name": "ChEMBL - Imatinib (CHEMBL941)",
+      "supported_claim": "Verified IC50 record counts: ABL1 n=72, KDR n=2, hERG n=0",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL941 (censored IC50=0, other types/units={'IC50': 1, 'Ki': 1})",
+      "evidence": {
+        "category": "bioactivity",
+        "name": "ChEMBL - Imatinib (CHEMBL941)",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=IMATINIB",
+        "doi_or_pmid": "CHEMBL941",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=IMATINIB",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=IMATINIB",
+          "content_type": "application/json",
+          "content_length": "7259",
+          "elapsed_ms": 3438.0,
+          "error": null
+        },
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL941",
+          "m2_reported_herg_ic50_n": 0,
+          "live_queried_exact_ic50_nM": 0,
+          "live_queried_total_herg": 2,
+          "live_all_linked_exact_ic50_nM": 0,
+          "live_all_linked_total_herg": 2
+        }
+      }
+    },
+    {
+      "source_id": "S17",
+      "category": "bioactivity",
+      "name": "ChEMBL - Dasatinib anhydrous (CHEMBL1421)",
+      "supported_claim": "Canonical parent of CHEMBL5416410; IC50 record counts: ABL1 n=35, KDR n=0, hERG n=0",
+      "status": "FAIL",
+      "notes": "Related ChEMBL form(s) contain 8 additional hERG records not under CHEMBL1421: {'CHEMBL5416410': 8} (all-linked exact-nM IC50=4)",
+      "evidence": {
+        "category": "bioactivity",
+        "name": "ChEMBL - Dasatinib anhydrous (CHEMBL1421)",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1421.json",
+        "doi_or_pmid": "CHEMBL1421",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1421.json",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1421.json",
+          "content_type": "application/json",
+          "content_length": "5279",
+          "elapsed_ms": 640.0,
+          "error": null
+        },
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL1421",
+          "m2_reported_herg_ic50_n": 0,
+          "live_queried_exact_ic50_nM": 0,
+          "live_queried_total_herg": 0,
+          "live_all_linked_exact_ic50_nM": 4,
+          "live_all_linked_total_herg": 8
+        }
+      }
+    },
+    {
+      "source_id": "S18",
+      "category": "bioactivity",
+      "name": "ChEMBL - Nilotinib (CHEMBL255863)",
+      "supported_claim": "Verified IC50 record counts: ABL1 n=52, KDR n=0, hERG n=3",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 2 additional hERG records on CHEMBL255863 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 3, 'pIC50': 1})",
+      "evidence": {
+        "category": "bioactivity",
+        "name": "ChEMBL - Nilotinib (CHEMBL255863)",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=NILOTINIB",
+        "doi_or_pmid": "CHEMBL255863",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=NILOTINIB",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=NILOTINIB",
+          "content_type": "application/json",
+          "content_length": "6037",
+          "elapsed_ms": 172.0,
+          "error": null
+        },
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL255863",
+          "m2_reported_herg_ic50_n": 3,
+          "live_queried_exact_ic50_nM": 3,
+          "live_queried_total_herg": 5,
+          "live_all_linked_exact_ic50_nM": 3,
+          "live_all_linked_total_herg": 5
+        }
+      }
+    },
+    {
+      "source_id": "S19",
+      "category": "bioactivity",
+      "name": "ChEMBL - Ponatinib (CHEMBL1171837)",
+      "supported_claim": "Verified IC50 record counts: ABL1 n=37, KDR n=8, hERG n=2",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1171837 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 2})",
+      "evidence": {
+        "category": "bioactivity",
+        "name": "ChEMBL - Ponatinib (CHEMBL1171837)",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=PONATINIB",
+        "doi_or_pmid": "CHEMBL1171837",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=PONATINIB",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=PONATINIB",
+          "content_type": "application/json",
+          "content_length": "5956",
+          "elapsed_ms": 141.0,
+          "error": null
+        },
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL1171837",
+          "m2_reported_herg_ic50_n": 2,
+          "live_queried_exact_ic50_nM": 2,
+          "live_queried_total_herg": 3,
+          "live_all_linked_exact_ic50_nM": 2,
+          "live_all_linked_total_herg": 3
+        }
+      }
+    },
+    {
+      "source_id": "S20",
+      "category": "structural_route_a",
+      "name": "KLIFS - Human ABL1 (kinase_ID 392)",
+      "supported_claim": "Verified 165 kinase pocket structures for ABL1",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "KLIFS - Human ABL1 (kinase_ID 392)",
+        "url": "https://klifs.net/api/kinase_ID?kinase_name=ABL1&species=Human",
+        "doi_or_pmid": "UniProt:P00519",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://klifs.net/api/kinase_ID?kinase_name=ABL1&species=Human",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://klifs.net/api/kinase_ID?kinase_name=ABL1&species=Human",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 2937.0,
+          "error": null
+        },
+        "klifs_kinase_id_resp": [
+          {
+            "kinase_ID": 392,
+            "name": "ABL1",
+            "HGNC": "ABL1",
+            "family": "Abl",
+            "group": "TK",
+            "kinase_class": "",
+            "species": "Human",
+            "full_name": "ABL proto-oncogene 1, non-receptor tyrosine kinase",
+            "uniprot": "P00519",
+            "iuphar": 1923,
+            "pocket": "HKLGGGQYGEVYEVAVKTLEFLKEAAVMKEIKPNLVQLLGVYIITEFMTYGNLLDYLREYLEKKNFIHRDLAARNCLVVADFGLS"
+          }
+        ],
+        "live_structure_count": 165
+      }
+    },
+    {
+      "source_id": "S21",
+      "category": "structural_route_a",
+      "name": "KLIFS - Human KDR/VEGFR2 (kinase_ID 485)",
+      "supported_claim": "Verified 63 kinase pocket structures for KDR",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "KLIFS - Human KDR/VEGFR2 (kinase_ID 485)",
+        "url": "https://klifs.net/api/kinase_ID?kinase_name=KDR&species=Human",
+        "doi_or_pmid": "UniProt:P35968",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://klifs.net/api/kinase_ID?kinase_name=KDR&species=Human",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://klifs.net/api/kinase_ID?kinase_name=KDR&species=Human",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 219.0,
+          "error": null
+        },
+        "klifs_kinase_id_resp": [
+          {
+            "kinase_ID": 485,
+            "name": "KDR",
+            "HGNC": "KDR",
+            "family": "VEGFR",
+            "group": "TK",
+            "kinase_class": "",
+            "species": "Human",
+            "full_name": "kinase insert domain receptor",
+            "uniprot": "P35968",
+            "iuphar": 1813,
+            "pocket": "KPLGRGAFGQVIEVAVKMLALMSELKILIHIGLNVVNLLGAMVIVEFCKFGNLSTYLRSFLASRKCIHRDLAARNILLICDFGLA"
+          }
+        ],
+        "live_structure_count": 63
+      }
+    },
+    {
+      "source_id": "S22",
+      "category": "structural_route_a",
+      "name": "RCSB PDB - ABL1 Representative Complexes",
+      "supported_claim": "87 total ABL1 entries; representative X-ray resolutions 2.10-2.40 A",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "RCSB PDB - ABL1 Representative Complexes",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1IEP",
+        "doi_or_pmid": "PDB:1IEP;2GQG;3CS9;3OXZ",
+        "csv_malformed": false,
+        "rcsb_entries": [
+          {
+            "pdb_id": "1IEP",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.1,
+            "title": "CRYSTAL STRUCTURE OF THE C-ABL KINASE DOMAIN IN COMPLEX WITH STI-571.",
+            "release_date": "2001-04-18T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "2GQG",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.4,
+            "title": "X-ray Crystal Structure of Dasatinib (BMS-354825) Bound to Activated ABL Kinase Domain",
+            "release_date": "2006-11-21T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "3CS9",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.21,
+            "title": "Human ABL kinase in complex with nilotinib",
+            "release_date": "2008-04-22T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "3OXZ",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.2,
+            "title": "Crystal structure of ABL kinase domain bound with a DFG-out inhibitor AP24534",
+            "release_date": "2010-12-15T00:00:00.000+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "S23",
+      "category": "structural_route_a",
+      "name": "RCSB PDB - KDR Representative Complexes",
+      "supported_claim": "54 total KDR entries; representative X-ray resolutions 1.55-2.03 A",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "RCSB PDB - KDR Representative Complexes",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/3WZE",
+        "doi_or_pmid": "PDB:3WZE;4ASD;3VHE",
+        "csv_malformed": false,
+        "rcsb_entries": [
+          {
+            "pdb_id": "3WZE",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 1.9,
+            "title": "KDR in complex with ligand sorafenib",
+            "release_date": "2015-05-27T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "4ASD",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.03,
+            "title": "Crystal Structure of VEGFR2 (Juxtamembrane and Kinase Domains) in Complex with SORAFENIB (BAY 43-9006)",
+            "release_date": "2012-09-26T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "3VHE",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 1.55,
+            "title": "Crystal structure of human VEGFR2 kinase domain with a novel pyrrolopyrimidine inhibitor.",
+            "release_date": "2011-11-02T00:00:00.000+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "S24",
+      "category": "structural_route_a",
+      "name": "AlphaFold DB v6 - ABL1",
+      "supported_claim": "Confirms v6 availability (cifUrl verified live)",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "AlphaFold DB v6 - ABL1",
+        "url": "https://alphafold.ebi.ac.uk/api/prediction/P00519",
+        "doi_or_pmid": "AF-P00519-F1-model_v6",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/P00519",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://alphafold.ebi.ac.uk/api/prediction/P00519",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 1812.0,
+          "error": null
+        },
+        "afdb_latest_version": 6,
+        "afdb_entry_id": "AF-P00519-F1",
+        "afdb_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.cif"
+      }
+    },
+    {
+      "source_id": "S25",
+      "category": "structural_route_a",
+      "name": "AlphaFold DB v6 - KDR/VEGFR2",
+      "supported_claim": "Confirms v6 availability (cifUrl verified live)",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "AlphaFold DB v6 - KDR/VEGFR2",
+        "url": "https://alphafold.ebi.ac.uk/api/prediction/P35968",
+        "doi_or_pmid": "AF-P35968-F1-model_v6",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/P35968",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://alphafold.ebi.ac.uk/api/prediction/P35968",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 172.0,
+          "error": null
+        },
+        "afdb_latest_version": 6,
+        "afdb_entry_id": "AF-P35968-F1",
+        "afdb_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-model_v6.cif"
+      }
+    },
+    {
+      "source_id": "S26",
+      "category": "structural_route_b",
+      "name": "RCSB PDB - hERG/KCNH2 Cryo-EM Structures",
+      "supported_claim": "23 total KCNH2 entries; cryo-EM tetrameric resolutions 3.7-4.0 A; excluded from KLIFS",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_b",
+        "name": "RCSB PDB - hERG/KCNH2 Cryo-EM Structures",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/5VA1",
+        "doi_or_pmid": "PDB:5VA1;5VA2;5VA3",
+        "csv_malformed": false,
+        "rcsb_entries": [
+          {
+            "pdb_id": "5VA1",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 3.7,
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "release_date": "2017-05-03T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "5VA2",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 3.8,
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "release_date": "2017-05-03T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "5VA3",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 4.0,
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "release_date": "2017-05-03T00:00:00.000+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "S27",
+      "category": "structural_route_b",
+      "name": "AlphaFold DB v6 - hERG/KCNH2",
+      "supported_claim": "Confirms v6 monomeric chain only; does not represent functional tetramer",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_b",
+        "name": "AlphaFold DB v6 - hERG/KCNH2",
+        "url": "https://alphafold.ebi.ac.uk/api/prediction/Q12809",
+        "doi_or_pmid": "AF-Q12809-F1-model_v6",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/Q12809",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://alphafold.ebi.ac.uk/api/prediction/Q12809",
+          "content_type": "application/json",
+          "content_length": null,
+          "elapsed_ms": 125.0,
+          "error": null
+        },
+        "afdb_latest_version": 6,
+        "afdb_entry_id": "AF-Q12809-F1",
+        "afdb_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-model_v6.cif"
+      }
+    },
+    {
+      "source_id": "S28",
+      "category": "literature",
+      "name": "READUS-PV Development and Statement",
+      "supported_claim": "Reporting standard for pharmacovigilance disproportionality analyses",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "READUS-PV Development and Statement",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38713346/",
+        "doi_or_pmid": "DOI:10.1007/s40264-024-01421-9;PMID:38713346",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1007/s40264-024-01421-9",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+          "subtitle": null,
+          "year": 2024,
+          "years_all_fields": {
+            "issued": 2024,
+            "published-online": 2024,
+            "published-print": 2024,
+            "created": 2024
+          },
+          "journal": "Drug Safety",
+          "volume": "47",
+          "issue": "6",
+          "page": "575-584"
+        },
+        "pubmed": {
+          "pmid": "38713346",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement.",
+          "pubdate": "2024 Jun",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "47",
+          "issue": "6",
+          "pages": "575-584",
+          "doi": "10.1007/s40264-024-01421-9"
+        }
+      }
+    },
+    {
+      "source_id": "S29",
+      "category": "literature",
+      "name": "READUS-PV Explanation and Elaboration",
+      "supported_claim": "Detailed operational guidance for READUS-PV items",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "READUS-PV Explanation and Elaboration",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38713347/",
+        "doi_or_pmid": "DOI:10.1007/s40264-024-01423-7;PMID:38713347",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1007/s40264-024-01423-7",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration",
+          "subtitle": null,
+          "year": 2024,
+          "years_all_fields": {
+            "issued": 2024,
+            "published-online": 2024,
+            "published-print": 2024,
+            "created": 2024
+          },
+          "journal": "Drug Safety",
+          "volume": "47",
+          "issue": "6",
+          "page": "585-599"
+        },
+        "pubmed": {
+          "pmid": "38713347",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration.",
+          "pubdate": "2024 Jun",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "47",
+          "issue": "6",
+          "pages": "585-599",
+          "doi": "10.1007/s40264-024-01423-7"
+        }
+      }
+    },
+    {
+      "source_id": "S30",
+      "category": "literature",
+      "name": "Noren et al. (2013) Shrinkage O/E Ratios",
+      "supported_claim": "WHO-UMC shrunk IC and IC025 formulation",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Noren et al. (2013) Shrinkage O/E Ratios",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21705438/",
+        "doi_or_pmid": "DOI:10.1177/0962280211403604;PMID:21705438",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1177/0962280211403604",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery",
+          "subtitle": null,
+          "year": 2011,
+          "years_all_fields": {
+            "issued": 2011,
+            "published-online": 2011,
+            "published-print": 2013,
+            "created": 2011
+          },
+          "journal": "Statistical Methods in Medical Research",
+          "volume": "22",
+          "issue": "1",
+          "page": "57-69"
+        },
+        "pubmed": {
+          "pmid": "21705438",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery.",
+          "pubdate": "2013 Feb",
+          "source": "Stat Methods Med Res",
+          "fulljournalname": "Statistical methods in medical research",
+          "volume": "22",
+          "issue": "1",
+          "pages": "57-69",
+          "doi": "10.1177/0962280211403604"
+        }
+      }
+    },
+    {
+      "source_id": "S31",
+      "category": "literature",
+      "name": "Bate et al. (1998) BCPNN",
+      "supported_claim": "Original Bayesian Information Component framework",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Bate et al. (1998) BCPNN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9696956/",
+        "doi_or_pmid": "DOI:10.1007/s002280050466;PMID:9696956",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1007/s002280050466",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "A Bayesian neural network method for adverse drug reaction signal generation",
+          "subtitle": null,
+          "year": 1998,
+          "years_all_fields": {
+            "issued": 1998,
+            "published-print": 1998,
+            "created": 2002
+          },
+          "journal": "European Journal of Clinical Pharmacology",
+          "volume": "54",
+          "issue": "4",
+          "page": "315-321"
+        },
+        "pubmed": {
+          "pmid": "9696956",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "A Bayesian neural network method for adverse drug reaction signal generation.",
+          "pubdate": "1998 Jun",
+          "source": "Eur J Clin Pharmacol",
+          "fulljournalname": "European journal of clinical pharmacology",
+          "volume": "54",
+          "issue": "4",
+          "pages": "315-21",
+          "doi": "10.1007/s002280050466"
+        }
+      }
+    },
+    {
+      "source_id": "S32",
+      "category": "literature",
+      "name": "Evans et al. (2001) PRR",
+      "supported_claim": "Proportional Reporting Ratio definition and chi-square screening",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Evans et al. (2001) PRR",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11828828/",
+        "doi_or_pmid": "DOI:10.1002/pds.677;PMID:11828828",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1002/pds.677",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports",
+          "subtitle": null,
+          "year": 2001,
+          "years_all_fields": {
+            "issued": 2001,
+            "published-online": 2001,
+            "published-print": 2001,
+            "created": 2002
+          },
+          "journal": "Pharmacoepidemiology and Drug Safety",
+          "volume": "10",
+          "issue": "6",
+          "page": "483-486"
+        },
+        "pubmed": {
+          "pmid": "11828828",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports.",
+          "pubdate": "2001 Oct-Nov",
+          "source": "Pharmacoepidemiol Drug Saf",
+          "fulljournalname": "Pharmacoepidemiology and drug safety",
+          "volume": "10",
+          "issue": "6",
+          "pages": "483-6",
+          "doi": "10.1002/pds.677"
+        }
+      }
+    },
+    {
+      "source_id": "S33",
+      "category": "literature",
+      "name": "Rothman et al. (2004) ROR",
+      "supported_claim": "Reporting Odds Ratio rationale relative to PRR",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Rothman et al. (2004) ROR",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15317031/",
+        "doi_or_pmid": "DOI:10.1002/pds.1001;PMID:15317031",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1002/pds.1001",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The reporting odds ratio and its advantages over the proportional reporting ratio",
+          "subtitle": null,
+          "year": 2004,
+          "years_all_fields": {
+            "issued": 2004,
+            "published-online": 2004,
+            "published-print": 2004,
+            "created": 2004
+          },
+          "journal": "Pharmacoepidemiology and Drug Safety",
+          "volume": "13",
+          "issue": "8",
+          "page": "519-523"
+        },
+        "pubmed": {
+          "pmid": "15317031",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "The reporting odds ratio and its advantages over the proportional reporting ratio.",
+          "pubdate": "2004 Aug",
+          "source": "Pharmacoepidemiol Drug Saf",
+          "fulljournalname": "Pharmacoepidemiology and drug safety",
+          "volume": "13",
+          "issue": "8",
+          "pages": "519-23",
+          "doi": "10.1002/pds.1001"
+        }
+      }
+    },
+    {
+      "source_id": "S34",
+      "category": "literature",
+      "name": "Mozzicato (2007) Standardised MedDRA Queries",
+      "supported_claim": "Defines SMQ validation context vs. informal PT groupings",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Mozzicato (2007) Standardised MedDRA Queries",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17604415/",
+        "doi_or_pmid": "DOI:10.2165/00002018-200730070-00009;PMID:17604415",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.2165/00002018-200730070-00009",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Standardised MedDRA Queries",
+          "subtitle": "Their Role in Signal Detection",
+          "year": 2007,
+          "years_all_fields": {
+            "issued": 2007,
+            "published-print": 2007,
+            "created": 2007
+          },
+          "journal": "Drug Safety",
+          "volume": "30",
+          "issue": "7",
+          "page": "617-619"
+        },
+        "pubmed": {
+          "pmid": "17604415",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Standardised MedDRA queries: their role in signal detection.",
+          "pubdate": "2007",
+          "source": "Drug Saf",
+          "fulljournalname": "Drug safety",
+          "volume": "30",
+          "issue": "7",
+          "pages": "617-9",
+          "doi": "10.2165/00002018-200730070-00009"
+        }
+      }
+    },
+    {
+      "source_id": "S35",
+      "category": "literature",
+      "name": "Kanev et al. (2021) KLIFS Overhaul",
+      "supported_claim": "Kinase-ligand interaction fingerprint and pocket structure database",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Kanev et al. (2021) KLIFS Overhaul",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33084889/",
+        "doi_or_pmid": "DOI:10.1093/nar/gkaa895;PMID:33084889",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1093/nar/gkaa895",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "KLIFS: an overhaul after the first 5 years of supporting kinase research",
+          "subtitle": null,
+          "year": 2020,
+          "years_all_fields": {
+            "issued": 2020,
+            "published-online": 2020,
+            "published-print": 2021,
+            "created": 2020
+          },
+          "journal": "Nucleic Acids Research",
+          "volume": "49",
+          "issue": "D1",
+          "page": "D562-D569"
+        },
+        "pubmed": {
+          "pmid": "33084889",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "KLIFS: an overhaul after the first 5 years of supporting kinase research.",
+          "pubdate": "2021 Jan 8",
+          "source": "Nucleic Acids Res",
+          "fulljournalname": "Nucleic acids research",
+          "volume": "49",
+          "issue": "D1",
+          "pages": "D562-D569",
+          "doi": "10.1093/nar/gkaa895"
+        }
+      }
+    },
+    {
+      "source_id": "S36",
+      "category": "literature",
+      "name": "Varadi et al. (2024) AlphaFold DB",
+      "supported_claim": "AlphaFold Protein Structure Database architecture and confidence metrics",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Varadi et al. (2024) AlphaFold DB",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37933859/",
+        "doi_or_pmid": "DOI:10.1093/nar/gkad1011;PMID:37933859",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1093/nar/gkad1011",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+          "subtitle": null,
+          "year": 2023,
+          "years_all_fields": {
+            "issued": 2023,
+            "published-online": 2023,
+            "published-print": 2024,
+            "created": 2023
+          },
+          "journal": "Nucleic Acids Research",
+          "volume": "52",
+          "issue": "D1",
+          "page": "D368-D375"
+        },
+        "pubmed": {
+          "pmid": "37933859",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences.",
+          "pubdate": "2024 Jan 5",
+          "source": "Nucleic Acids Res",
+          "fulljournalname": "Nucleic acids research",
+          "volume": "52",
+          "issue": "D1",
+          "pages": "D368-D375",
+          "doi": "10.1093/nar/gkad1011"
+        }
+      }
+    },
+    {
+      "source_id": "S37",
+      "category": "literature",
+      "name": "Bohus et al. (2026) AlphaFold DB v4 vs v6",
+      "supported_claim": "Recent empirical assessment of structural errors across AFDB v4 and v6",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Bohus et al. (2026) AlphaFold DB v4 vs v6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224529/",
+        "doi_or_pmid": "DOI:10.1186/s13321-026-01285-4;PMID:43224529",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1186/s13321-026-01285-4",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Analysis of structural errors in the AlphaFold DB v4 and v6\ufeff",
+          "subtitle": null,
+          "year": 2026,
+          "years_all_fields": {
+            "issued": 2026,
+            "published-online": 2026,
+            "created": 2026
+          },
+          "journal": "Journal of Cheminformatics",
+          "volume": "18",
+          "issue": "1",
+          "page": null
+        },
+        "pubmed": {
+          "pmid": "43224529",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Analysis of structural errors in the AlphaFold DB v4 and v6\ufeff.",
+          "pubdate": "2026 Sep 18",
+          "source": "J Cheminform",
+          "fulljournalname": "Journal of cheminformatics",
+          "volume": "18",
+          "issue": "1",
+          "pages": "",
+          "doi": "10.1186/s13321-026-01285-4"
+        }
+      }
+    },
+    {
+      "source_id": "S38",
+      "category": "literature",
+      "name": "Wang and MacKinnon (2017) hERG Cryo-EM",
+      "supported_claim": "Experimental tetrameric open hERG cryo-EM channel structure",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Wang and MacKinnon (2017) hERG Cryo-EM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28431243/",
+        "doi_or_pmid": "DOI:10.1016/j.cell.2017.03.048;PMID:28431243",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1016/j.cell.2017.03.048",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cryo-EM Structure of the Open Human Ether-\u00e0-go-go -Related K + Channel hERG",
+          "subtitle": null,
+          "year": 2017,
+          "years_all_fields": {
+            "issued": 2017,
+            "published-print": 2017,
+            "created": 2017
+          },
+          "journal": "Cell",
+          "volume": "169",
+          "issue": "3",
+          "page": "422-430.e10"
+        },
+        "pubmed": {
+          "pmid": "28431243",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cryo-EM Structure of the Open Human Ether-\u00e0-go-go-Related K(+) Channel hERG.",
+          "pubdate": "2017 Apr 20",
+          "source": "Cell",
+          "fulljournalname": "Cell",
+          "volume": "169",
+          "issue": "3",
+          "pages": "422-430.e10",
+          "doi": "10.1016/j.cell.2017.03.048"
+        }
+      }
+    },
+    {
+      "source_id": "S39",
+      "category": "literature",
+      "name": "Singh et al. (2020) BCR-ABL1 TKI Cardiotoxicity",
+      "supported_claim": "Mechanistic and clinical overview of BCR-ABL1 TKI cardiotoxicity",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "literature",
+        "name": "Singh et al. (2020) BCR-ABL1 TKI Cardiotoxicity",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32470534/",
+        "doi_or_pmid": "DOI:10.1016/j.ijcard.2020.05.077;PMID:32470534",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.1016/j.ijcard.2020.05.077",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib",
+          "subtitle": null,
+          "year": 2020,
+          "years_all_fields": {
+            "issued": 2020,
+            "published-print": 2020,
+            "created": 2020
+          },
+          "journal": "International Journal of Cardiology",
+          "volume": "316",
+          "issue": null,
+          "page": "214-221"
+        },
+        "pubmed": {
+          "pmid": "32470534",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib.",
+          "pubdate": "2020 Oct 1",
+          "source": "Int J Cardiol",
+          "fulljournalname": "International journal of cardiology",
+          "volume": "316",
+          "issue": "",
+          "pages": "214-221",
+          "doi": "10.1016/j.ijcard.2020.05.077"
+        }
+      }
+    },
+    {
+      "source_id": "S40",
+      "category": "governance",
+      "name": "CIOMS Working Group XIV Report",
+      "supported_claim": "AI in pharmacovigilance governance principles and human oversight",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "governance",
+        "name": "CIOMS Working Group XIV Report",
+        "url": "https://cioms.ch/working-groups/working-group-xiv-artificial-intelligence-in-pharmacovigilance/",
+        "doi_or_pmid": "DOI:10.56759/cdob6397",
+        "csv_malformed": false,
+        "crossref": {
+          "doi": "10.56759/cdob6397",
+          "status_code": 200,
+          "error": null,
+          "ok": true,
+          "title": "Artificial Intelligence in Pharmacovigilance",
+          "subtitle": null,
+          "year": 2025,
+          "years_all_fields": {
+            "issued": 2025,
+            "published-online": 2025,
+            "published-print": 2026,
+            "created": 2025
+          },
+          "journal": null,
+          "volume": null,
+          "issue": null,
+          "page": null
+        }
+      }
+    },
+    {
+      "source_id": "S41",
+      "category": "governance",
+      "name": "READUS-PV Statement Portal",
+      "supported_claim": "Checklist and reporting resources for disproportionality analyses",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "governance",
+        "name": "READUS-PV Statement Portal",
+        "url": "https://readus-statement.org/",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://readus-statement.org/",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://readus-statement.org/",
+          "content_type": "text/html; charset=UTF-8",
+          "content_length": null,
+          "elapsed_ms": 3172.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S42",
+      "category": "governance",
+      "name": "FDA Data Integrity and Compliance With Drug CGMP",
+      "supported_claim": "ALCOA+ data integrity concepts referenced for internal controls",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "governance",
+        "name": "FDA Data Integrity and Compliance With Drug CGMP",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+          "content_type": "text/html; charset=utf-8",
+          "content_length": "9013",
+          "elapsed_ms": 2375.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S43",
+      "category": "governance",
+      "name": "FDA Good Machine Learning Practice Principles",
+      "supported_claim": "Guiding principles for model validation, provenance, and transparency",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "governance",
+        "name": "FDA Good Machine Learning Practice Principles",
+        "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles",
+          "content_type": "text/html; charset=utf-8",
+          "content_length": "8497",
+          "elapsed_ms": 2328.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S44",
+      "category": "governance",
+      "name": "ICH Efficacy Guidelines Index",
+      "supported_claim": "Parent index for ICH E2 pharmacovigilance guidelines",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "governance",
+        "name": "ICH Efficacy Guidelines Index",
+        "url": "https://www.ich.org/page/efficacy-guidelines",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ich.org/page/efficacy-guidelines",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://ich.org/guidelines-products/",
+          "content_type": "text/html; charset=UTF-8",
+          "content_length": "45611",
+          "elapsed_ms": 5907.0,
+          "error": null
+        }
+      }
+    },
+    {
+      "source_id": "S45",
+      "category": "drug_identity",
+      "name": "RxNorm/PubChem/ChEMBL/RCSB - Bosutinib",
+      "supported_claim": "Verified added TKI: ABL1 IC50 n=14 (med 258.0 nM), hERG IC50 n=1 (1010.0 nM), co-crystal 3UE4",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL288441 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 1, 'Inhibition': 2})",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm/PubChem/ChEMBL/RCSB - Bosutinib",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL288441.json",
+        "doi_or_pmid": "CHEMBL288441;RxCUI:1307619;CID:5328940;PDB:3UE4",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL288441.json",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL288441.json",
+          "content_type": "application/json",
+          "content_length": "5464",
+          "elapsed_ms": 2063.0,
+          "error": null
+        },
+        "rxnorm_returned": [
+          "1307619"
+        ],
+        "pubchem_props": {
+          "CID": 5328940,
+          "MolecularWeight": "530.4",
+          "InChIKey": "UBPYILGKFZZVDX-UHFFFAOYSA-N"
+        },
+        "rcsb_entries": [
+          {
+            "pdb_id": "3UE4",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.424,
+            "title": "Structural and spectroscopic analysis of the kinase inhibitor bosutinib binding to the Abl tyrosine kinase domain",
+            "release_date": "2012-04-18T00:00:00.000+00:00"
+          }
+        ],
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL288441",
+          "m2_reported_herg_ic50_n": 1,
+          "live_queried_exact_ic50_nM": 1,
+          "live_queried_total_herg": 4,
+          "live_all_linked_exact_ic50_nM": 1,
+          "live_all_linked_total_herg": 4
+        }
+      }
+    },
+    {
+      "source_id": "S46",
+      "category": "drug_identity",
+      "name": "RxNorm/PubChem/ChEMBL/RCSB - Asciminib",
+      "supported_claim": "Verified STAMP allosteric inhibitor (excluded from KLIFS ATP-pocket subset); hERG IC50 n=1 (26000.0 nM)",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 3 additional hERG records on CHEMBL4208229 (censored IC50=1, other types/units={'IC50': 2, 'Inhibition': 2})",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm/PubChem/ChEMBL/RCSB - Asciminib",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL4208229.json",
+        "doi_or_pmid": "CHEMBL4208229;RxCUI:2584304;CID:72165228;PDB:8SSN;5MO4",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL4208229.json",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL4208229.json",
+          "content_type": "application/json",
+          "content_length": "6084",
+          "elapsed_ms": 281.0,
+          "error": null
+        },
+        "rxnorm_returned": [
+          "2584304"
+        ],
+        "pubchem_props": {
+          "CID": 72165228,
+          "MolecularWeight": "449.8",
+          "InChIKey": "VOVZXURTCKPRDQ-CQSZACIVSA-N"
+        },
+        "rcsb_entries": [
+          {
+            "pdb_id": "8SSN",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.86,
+            "title": "Abl kinase in complex with SKI and asciminib",
+            "release_date": "2023-09-06T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "5MO4",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.17,
+            "title": "ABL1 kinase (T334I_D382N) in complex with asciminib and nilotinib",
+            "release_date": "2017-04-05T00:00:00.000+00:00"
+          }
+        ],
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL4208229",
+          "m2_reported_herg_ic50_n": 1,
+          "live_queried_exact_ic50_nM": 1,
+          "live_queried_total_herg": 4,
+          "live_all_linked_exact_ic50_nM": 1,
+          "live_all_linked_total_herg": 4
+        }
+      }
+    },
+    {
+      "source_id": "S47",
+      "category": "drug_identity",
+      "name": "RxNorm/PubChem/ChEMBL/RCSB - Sunitinib",
+      "supported_claim": "Verified added RCC/VEGFR2 TKI: KDR IC50 n=67 (med 28.5 nM), hERG IC50 n=5 (med 500.0 nM), KDR co-crystal 4AGD",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL535 (censored IC50=0, other types/units={'AC50': 1, 'IC50': 5})",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm/PubChem/ChEMBL/RCSB - Sunitinib",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL535.json",
+        "doi_or_pmid": "CHEMBL535;RxCUI:357977;CID:5329102;PDB:4AGD",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL535.json",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL535.json",
+          "content_type": "application/json",
+          "content_length": "5303",
+          "elapsed_ms": 328.0,
+          "error": null
+        },
+        "rxnorm_returned": [
+          "357977"
+        ],
+        "pubchem_props": {
+          "CID": 5329102,
+          "MolecularWeight": "398.5",
+          "InChIKey": "WINHZLLDWRZWRT-ATVHPVEESA-N"
+        },
+        "rcsb_entries": [
+          {
+            "pdb_id": "4AGD",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.81,
+            "title": "CRYSTAL STRUCTURE OF VEGFR2 (JUXTAMEMBRANE AND KINASE DOMAINS) IN COMPLEX WITH SUNITINIB (SU11248) (N-2-diethylaminoethyl)-5-((Z)-(5- fluoro-2-oxo-1H-indol-3-ylidene)methyl)-2,4-dimethyl-1H-pyrrole-3- carboxamide)",
+            "release_date": "2012-09-26T00:00:00.000+00:00"
+          }
+        ],
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL535",
+          "m2_reported_herg_ic50_n": 5,
+          "live_queried_exact_ic50_nM": 5,
+          "live_queried_total_herg": 6,
+          "live_all_linked_exact_ic50_nM": 5,
+          "live_all_linked_total_herg": 6
+        }
+      }
+    },
+    {
+      "source_id": "S48",
+      "category": "drug_identity",
+      "name": "RxNorm/PubChem/ChEMBL/RCSB - Axitinib",
+      "supported_claim": "Verified added RCC/VEGFR2 TKI: KDR IC50 n=7 (med 0.2 nM), ABL1 IC50 n=8 (med 1.8 nM), co-crystals 4WA9/4AG8",
+      "status": "PASS",
+      "notes": "Milestone 2 exact-nM IC50 filter omitted 1 additional hERG records on CHEMBL1289926 (censored IC50=0, other types/units={'AC50': 1})",
+      "evidence": {
+        "category": "drug_identity",
+        "name": "RxNorm/PubChem/ChEMBL/RCSB - Axitinib",
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1289926.json",
+        "doi_or_pmid": "CHEMBL1289926;RxCUI:1242999;CID:6450551;PDB:4WA9;4AG8",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1289926.json",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1289926.json",
+          "content_type": "application/json",
+          "content_length": "5293",
+          "elapsed_ms": 531.0,
+          "error": null
+        },
+        "rxnorm_returned": [
+          "1242999"
+        ],
+        "pubchem_props": {
+          "CID": 6450551,
+          "MolecularWeight": "386.5",
+          "InChIKey": "RITAVMQDGBJQJZ-FMIVXFBMSA-N"
+        },
+        "rcsb_entries": [
+          {
+            "pdb_id": "4WA9",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.2,
+            "title": "The crystal structure of human abl1 wild type kinase domain in complex with axitinib",
+            "release_date": "2015-02-11T00:00:00.000+00:00"
+          },
+          {
+            "pdb_id": "4AG8",
+            "ok": true,
+            "status_code": 200,
+            "error": null,
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 1.95,
+            "title": "CRYSTAL STRUCTURE OF THE VEGFR2 KINASE DOMAIN IN COMPLEX WITH AXITINIB (AG-013736) (N-Methyl-2-(3-((E)-2-pyridin-2-yl-vinyl)-1H- indazol-6-ylsulfanyl)-benzamide)",
+            "release_date": "2012-09-26T00:00:00.000+00:00"
+          }
+        ],
+        "chembl_herg_audit_ref": {
+          "queried_chembl_id": "CHEMBL1289926",
+          "m2_reported_herg_ic50_n": 0,
+          "live_queried_exact_ic50_nM": 0,
+          "live_queried_total_herg": 1,
+          "live_all_linked_exact_ic50_nM": 0,
+          "live_all_linked_total_herg": 1
+        }
+      }
+    },
+    {
+      "source_id": "S49",
+      "category": "structural_route_a",
+      "name": "AlphaFold DB v6 PAE Matrices (ABL1/KDR/KCNH2)",
+      "supported_claim": "Verified v6 PAE JSON matrices downloaded and SHA-256 hashed",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "structural_route_a",
+        "name": "AlphaFold DB v6 PAE Matrices (ABL1/KDR/KCNH2)",
+        "url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.json",
+        "doi_or_pmid": "AF-P00519-F1;AF-P35968-F1;AF-Q12809-F1",
+        "csv_malformed": false,
+        "pae_checks": [
+          {
+            "url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.json",
+            "ok": true,
+            "status_code": 200,
+            "final_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.json",
+            "content_type": "application/octet-stream",
+            "content_length": null,
+            "elapsed_ms": 109.0,
+            "error": null
+          },
+          {
+            "url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-predicted_aligned_error_v6.json",
+            "ok": true,
+            "status_code": 200,
+            "final_url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-predicted_aligned_error_v6.json",
+            "content_type": "application/octet-stream",
+            "content_length": null,
+            "elapsed_ms": 1015.0,
+            "error": null
+          },
+          {
+            "url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-predicted_aligned_error_v6.json",
+            "ok": true,
+            "status_code": 200,
+            "final_url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-predicted_aligned_error_v6.json",
+            "content_type": "application/octet-stream",
+            "content_length": null,
+            "elapsed_ms": 1500.0,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "S50",
+      "category": "regulatory_transition",
+      "name": "FDA AEMS Launch Transition (March 11 2026)",
+      "supported_claim": "Documents FDA transition from FAERS branding to AEMS retaining legacy ASCII zip conventions",
+      "status": "PASS",
+      "notes": "Verified live.",
+      "evidence": {
+        "category": "regulatory_transition",
+        "name": "FDA AEMS Launch Transition (March 11 2026)",
+        "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+        "doi_or_pmid": "N/A",
+        "csv_malformed": false,
+        "http": {
+          "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "ok": true,
+          "status_code": 200,
+          "final_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+          "content_type": "text/html;charset=utf-8",
+          "content_length": null,
+          "elapsed_ms": 1593.0,
+          "error": null
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "P4B_BIB_TOTAL",
+      "category": "phase4b_references_bib",
+      "claim": "All 16 entries in references.bib verified live",
+      "status": "PASS",
+      "notes": "Individual entry details in artifacts/source_claim_audit.json",
+      "evidence": {
+        "PASS": 16
+      }
+    },
+    {
+      "check_id": "P4B_SOURCE_REGISTER_TOTAL",
+      "category": "phase4b_source_register",
+      "claim": "All 50 entries in docs/source_register.csv verified live",
+      "status": "FAIL",
+      "notes": "4 CSV formatting issue(s) detected (unquoted commas in URL fields S12-S15). Details in artifacts/source_claim_audit.json",
+      "evidence": {
+        "PASS": 49,
+        "FAIL": 1
+      }
+    }
+  ]
+}

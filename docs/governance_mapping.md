@@ -1,32 +1,28 @@
-# Governance Mapping (Protocol v2.0.1)
+# Governance Mapping (Protocol v2.1)
 
-Passing automated pytest checks and maintaining SHA-256 lineage manifests does **not** constitute formal GxP validation, certification, or compliance. No QMS, VMP, IQ/OQ/PQ, or independent audit has been executed.
+Passing automated pytest checks and maintaining SHA-256 lineage manifests does not constitute formal GxP validation, certification, or compliance. No QMS, VMP, IQ/OQ/PQ, or external audit has been executed.
 
 ## Seven CIOMS Working Group XIV (2025) Principles
 
-Reference: CIOMS Working Group XIV, *Artificial Intelligence in Pharmacovigilance* (2025, DOI: `10.56759/cdob6397`).
+Reference: CIOMS Working Group XIV, Artificial Intelligence in Pharmacovigilance (2025, DOI 10.56759/cdob6397).
 
-| Principle | Implemented Prototype Control | Gap / Out-of-Scope Recommendation |
+| Principle | Implemented prototype control | Gap or out-of-scope recommendation |
 | --- | --- | --- |
-| 1. Risk-based approach | Dual-route separation (Route A kinases vs. Route B non-kinase `hERG`), strict non-causality scope, Group 8 fault-injection prioritizing high-impact silent distortions (`FI-01`–`FI-08`) | Formal regulatory risk classification and QMS escalation workflow |
-| 2. Human oversight | No automated causal or clinical action decisions; independent FAERS and structural dimensions (no composite score); explicit static-clash and pLDDT interpretation guards | Independent clinical safety board / qualified person (QPPV) review |
-| 3. Validity and robustness | Closed-form/`scipy` statistical oracles, Kabsch rigid-body oracle, exact permutation p-values, Bondi vdW sensitivity (`0.70`/`0.75`/`0.80`), narrow/broad PT and indication sensitivities, Group 8 recall/FP/FN | External validation in independent databases (VigiBase, EudraVigilance) and prospective studies |
-| 4. Transparency | Complete `source_register.csv`, `decisions_log.md` (`D001`–`D024`), unadjusted ROR/PRR segregated from Haldane-Anscombe `+0.5`, explicit missing-structure labels, AI-assistance disclosure | Licensed MedDRA dictionary & validated SMQ access |
-| 5. Data privacy | Uses exclusively public, de-identified FDA AEMS/FAERS quarterly ASCII extracts; no patient-identifiable data or external uploads | Formal DPIA / HIPAA/GDPR governance if linked to EHR data |
-| 6. Fairness and equity | Reports demographics (`sex`, `age`, `reporter_country`) in `cohort_characteristics.json`; explicit missingness reporting (`INDI` 46% known for dasatinib vs. >81% others) | Subpopulation equity stratification across under-represented geographies and ancestries |
-| 7. Governance and accountability | Git history, immutable SHA-256 manifests (`input_lineage.json`, `multi_quarter_lineage.json`, `structural_lineage.json`), automated number audit (`audit_manuscript_numbers.py`) | Institutional CSV/IQ/OQ/PQ, Part 11 e-signatures, tamper-evident audit server |
+| 1. Risk-based approach | Dual-route separation (Route A kinases and Route B non-kinase hERG), strict non-causality scope, controlled fault injection prioritizing high-impact silent distortions (FI-01 to FI-08) | Formal regulatory risk classification and QMS escalation workflow |
+| 2. Human oversight | No automated causal or clinical decisions; independent FAERS and structural dimensions with no composite score; explicit static-clash and pLDDT interpretation guards | Independent clinical safety board or qualified person (QPPV) review |
+| 3. Validity and robustness | Closed-form and SciPy statistical oracles, Kabsch rigid-body oracle, exact permutation p-values, Bondi vdW sensitivity (0.70, 0.75, 0.80), narrow and broad PT sets, indication-restricted sensitivities, independent SQL re-execution of all 480 result rows, seeded-fault recall, false-positive and false-negative reporting | External validation in independent databases (VigiBase, EudraVigilance) and prospective studies |
+| 4. Transparency | Complete source register, decisions log (D001 to D030), unadjusted ROR and PRR segregated from Haldane-Anscombe +0.5 values, explicit missing-structure labels, AI-assistance disclosure | Licensed MedDRA dictionary and validated SMQ access |
+| 5. Data privacy | Uses only public, de-identified FDA AEMS/FAERS quarterly ASCII extracts; no patient-identifiable data and no external uploads of data | Formal data-protection impact assessment (HIPAA/GDPR) if linked to EHR data |
+| 6. Fairness and equity | Reports sex, age, and reporter country for every cohort and discloses indication-label completeness per drug (Table 1) | Subpopulation equity stratification across under-represented geographies and ancestries |
+| 7. Governance and accountability | Git history with tagged freeze, SHA-256 manifests (input lineage, multi-quarter lineage, structural lineage), automated number audit restricted to version 2.1 artifacts | Institutional CSV and IQ/OQ/PQ, Part 11 electronic signatures, tamper-evident audit server |
 
 ## ALCOA+ Summary
 
-- **Attributable:** Git commits, source register URLs/PMIDs/DOIs, software versions in JSON outputs.
-- **Legible:** UTF-8 Markdown, CSV, JSON, BibTeX, ZSTD Parquet, B&W vector figures.
-- **Contemporaneous:** UTC ISO-8601 timestamps on downloads, API checks, pipeline runs, and pytest logs.
-- **Original:** Raw FDA zips untouched under `data/raw/` with SHA-256 and `zipfile.testzip()` CRC verification (`Accept-Encoding: identity`).
-- **Accurate:** Independent statistical/geometric oracles, raw-to-Parquet row reconciliation, automated manuscript number audit.
-- **Complete:** Cumulative `DELETE` union, cross-quarter deduplication, `prod_ai`/`INDI`/structural eligibility missingness disclosed.
-- **Consistent:** Deterministic tie-breaks (`caseversion`, `fda_dt`, `primaryid`, `source_quarter`), schema-drift audit across quarters.
-- **Enduring / Available:** Locked `pyproject.toml`/`.python-version`, `download_state.json` checkpointing, zero-budget public endpoints (gap: no WORM archive).
-
-## READUS-PV (2024) Alignment
-
-References: Fusaroli et al. (2024), *Drug Safety* 47(6):575–584 (`10.1007/s40264-024-01421-9`) and 47(6):585–599 (`10.1007/s40264-024-01423-7`). Detailed item-by-item table with exact manuscript section/table locations is compiled in `manuscript/supplementary_material.md` during Phase 4.
+- Attributable: Git commits, source register URLs, PMIDs and DOIs, and software versions recorded in JSON outputs.
+- Legible: UTF-8 Markdown, CSV, JSON, BibTeX, ZSTD Parquet, and black-and-white vector figures.
+- Contemporaneous: UTC ISO-8601 timestamps on downloads, API checks, pipeline runs, and pytest records.
+- Original: Raw FDA archives are kept unmodified under data/raw with SHA-256 and zip CRC verification (Accept-Encoding: identity).
+- Accurate: Independent statistical and geometric oracles, raw-to-Parquet row reconciliation, independent SQL re-execution, and an automated manuscript number audit.
+- Complete: Cumulative DELETE union, cross-quarter deduplication, and disclosure of active-ingredient, indication, and structural-eligibility missingness.
+- Consistent: Deterministic tie-breaks (case version, FDA date, primary identifier, source quarter) and a schema-drift audit across all quarters.
+- Enduring and available: Locked pyproject.toml and Python version, download-state checkpointing, public zero-cost endpoints (gap: no write-once archive).

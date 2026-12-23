@@ -128,3 +128,20 @@ def test_processed_parquet_schemas_and_row_counts(record_verification) -> None:
         expected="All 6 processed Parquet tables match lineage row counts and required columns",
         actual=", ".join(checked),
     )
+
+
+def test_source_register_csv_valid(record_verification) -> None:
+    import csv
+
+    reg_path = ROOT / "docs" / "source_register.csv"
+    assert reg_path.is_file()
+    with reg_path.open("r", encoding="utf-8", newline="") as fh:
+        rows = list(csv.reader(fh))
+    assert len(rows) >= 51
+    bad_rows = [i + 1 for i, r in enumerate(rows) if len(r) != 9]
+    assert not bad_rows, f"Malformed CSV lines in source_register.csv: {bad_rows}"
+    record_verification(
+        test_group="Group 1: Provenance, Schema & SHA-256 Integrity",
+        expected="All rows in docs/source_register.csv have exactly 9 columns",
+        actual=f"{len(rows)} valid 9-column rows",
+    )
