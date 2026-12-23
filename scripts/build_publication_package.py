@@ -134,7 +134,10 @@ def main() -> None:
         "ChEMBL API entries.\n\n"
         "Raw FDA archives, DuckDB databases, and downloaded structure binaries are excluded from version "
         "control via `.gitignore` and can be regenerated deterministically using `scripts/fetch_all_quarters.py`, "
-        "`src/pv_pipeline/multi_quarter_pipeline.py`, and `src/structural_layer/`.\n",
+        "`src/pv_pipeline/multi_quarter_pipeline.py`, and `src/structural_layer/`. Source code, audit outputs, "
+        "and release `v2.1.0` are available at https://github.com/Kaled-Bouchagraoui/tki-cardiotoxicity-pv and "
+        "archived on Zenodo at https://doi.org/10.5281/zenodo.25560578 (concept DOI: "
+        "https://doi.org/10.5281/zenodo.25560577).\n",
         encoding="utf-8",
     )
 
@@ -184,7 +187,9 @@ def main() -> None:
         "4,224,973 deduplicated cases) with an empirical evaluation of AlphaFold DB v6 structural substitution across "
         "ABL1, KDR, and hERG/KCNH2, alongside a controlled fault-injection verification harness.\n\n"
         "All data are public, all numerical claims are programmatically audited against executed v2.1 artifacts, "
-        "and AI-assisted coding/drafting is disclosed in the manuscript. This research received no specific grant "
+        "and AI-assisted coding/drafting is disclosed in the manuscript. Study code, audit outputs, and release "
+        "v2.1.0 are available at https://github.com/Kaled-Bouchagraoui/tki-cardiotoxicity-pv and archived on "
+        "Zenodo at https://doi.org/10.5281/zenodo.25560578. This research received no specific grant "
         "from any public, commercial, or not-for-profit funding agency, and I declare no competing financial "
         "interests.\n\n"
         "Sincerely,\n"

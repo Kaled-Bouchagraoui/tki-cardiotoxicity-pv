@@ -35,4 +35,8 @@ def test_license_and_zenodo_metadata_present_and_consistent() -> None:
     if zen.is_file():
         data = json.loads(zen.read_text(encoding="utf-8"))
         assert data.get("license") == "MIT"
-        assert "KALED" not in json.dumps(data).upper()
+        raw_upper = json.dumps(data).upper()
+        assert "KALED.BOUCHAGRAOUI" not in raw_upper
+        assert "C:\\\\USERS" not in raw_upper
+        assert "C:/USERS" not in raw_upper
+        assert "FILE:///" not in raw_upper
