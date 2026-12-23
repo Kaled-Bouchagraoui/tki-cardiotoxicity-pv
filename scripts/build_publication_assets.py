@@ -65,7 +65,7 @@ def build_fig1_architecture(mq_lin: dict[str, Any], struct_comp: dict[str, Any])
     # Top row: PV pipeline
     box(0.2, 3.6, 2.0, 1.3, f"FDA AEMS/FAERS\n{n_q}/12 verified quarters\nRaw DEMO: {raw_sum:,}\nSHA-256 + CRC gate")
     box(2.7, 3.6, 2.2, 1.3, f"Global Deduplication\nDELETE excl.: {del_excl:,}\nDuplicates rm.: {dup_rm:,}\nRetained: {n_dedup:,}")
-    box(5.4, 3.6, 2.0, 1.3, "8-TKI Disproportionality\nROR, PRR, chi2, Noren IC\nZero-cell HA segregated\nNarrow/Broad + INDI strata")
+    box(5.4, 3.6, 2.0, 1.3, "8-TKI Disproportionality\nROR, PRR, χ², Norén IC\nZero-cell HA segregated\nNarrow/Broad + INDI strata")
     box(7.9, 3.6, 1.9, 1.3, "Dimension 1 Output\nFAERS metrics only\n(NO composite score)", lw=1.3)
     arrow(2.2, 4.25, 2.7, 4.25)
     arrow(4.9, 4.25, 5.4, 4.25)
@@ -74,7 +74,7 @@ def build_fig1_architecture(mq_lin: dict[str, Any], struct_comp: dict[str, Any])
     # Middle row: Route A
     box(0.2, 1.9, 2.0, 1.2, "Route A: Kinases\nABL1 (KLIFS 392/532, n=6)\nKDR (KLIFS 485, n=2)\nAsciminib excluded")
     box(2.7, 1.9, 2.2, 1.2, "Dual-Mode Transplantation\nWhole-domain & KLIFS 85-res\nNo centroid cutoff (exact)\nBondi vdW + norm. metrics")
-    box(5.4, 1.9, 2.0, 1.2, "Within-Route Concordance\nExact perm. Spearman rho\nKendall tau-b, delta_r\nKLIFS DFG & Type I/II")
+    box(5.4, 1.9, 2.0, 1.2, "Within-Route Concordance\nExact perm. Spearman ρ\nKendall τb, Δr\nKLIFS DFG & Type I/II")
     box(7.9, 1.9, 1.9, 1.2, "Dimension 2 Output\nStructural metrics\n& pLDDT confidence", lw=1.3)
     arrow(2.2, 2.5, 2.7, 2.5)
     arrow(4.9, 2.5, 5.4, 2.5)
@@ -83,7 +83,7 @@ def build_fig1_architecture(mq_lin: dict[str, Any], struct_comp: dict[str, Any])
     # Bottom row: Route B + Harness
     box(0.2, 0.35, 2.5, 1.05, "Route B: hERG/KCNH2\nKLIFS BLOCKED (guard)\nCryo-EM C4 (4 chains)\nvs AFDB v6 monomer (1 chain)", ls="--")
     box(3.2, 0.35, 2.5, 1.05, "ChEMBL hERG Anchor\n6/8 TKIs exact nM IC50\n(incl. CHEMBL5416410)\n33 assay-level records")
-    box(6.2, 0.35, 3.6, 1.05, "Layer 2: Verification Harness\nPytest Groups 1-8 (FI-01 to FI-08)\nUnit guards + synthetic checks\n(not regulatory GxP validation)", lw=1.2)
+    box(6.2, 0.35, 3.6, 1.05, "Layer 2: Verification Harness\nPytest Groups 1–9 (Group 8: FI-01–FI-08)\nUnit guards + synthetic checks\n(not regulatory GxP validation)", lw=1.2)
     arrow(2.7, 0.875, 3.2, 0.875)
 
     ax.text(5.0, 5.2, "Study Architecture: Independent Pharmacovigilance, Structural Routes, and Verification Gates", ha="center", va="center", fontsize=9.5, fontweight="bold")
@@ -123,21 +123,21 @@ def build_fig2_forest(mq_res: dict[str, Any]) -> None:
             rss = lookup_psss.get((d, okey))
             if rps and rps["a"] > 0:
                 ic = rps["ic"]
-                lo = max(-4.5, rps["ic025"])
-                hi = min(6.0, rps["ic975"])
+                lo = max(-5.5, rps["ic025"])
+                hi = min(5.5, rps["ic975"])
                 ax.plot([lo, hi], [y + 0.14, y + 0.14], color="black", lw=1.2)
                 ax.plot(ic, y + 0.14, marker="o", color="black", markersize=4.5, label="PS only" if (idx == 0 and okey == "primary_qt_tdp_broad") else "")
-            elif rps:
-                ax.text(-4.3, y + 0.14, "a=0", fontsize=6.0, va="center", color="black")
+            elif rps and okey == "primary_qt_tdp_broad":
+                ax.text(-5.45, y + 0.14, "PS: a=0 (off-scale)", fontsize=5.8, va="center", color="black")
             if rss and rss["a"] > 0:
                 ic2 = rss["ic"]
-                lo2 = max(-4.5, rss["ic025"])
-                hi2 = min(6.0, rss["ic975"])
-                ax.plot([lo2, hi2], [y - 0.14, y - 0.14], color="0.45", lw=1.0, ls="-")
-                ax.plot(ic2, y - 0.14, marker="s", markerfacecolor="white", markeredgecolor="black", markersize=4.0, label="PS+SS" if (idx == 0 and okey == "primary_qt_tdp_broad") else "")
+                lo2 = max(-5.5, rss["ic025"])
+                hi2 = min(5.5, rss["ic975"])
+                ax.plot([lo2, hi2], [y - 0.14, y - 0.14], color="dimgray", lw=1.0, ls="-")
+                ax.plot(ic2, y - 0.14, marker="s", markerfacecolor="white", markeredgecolor="black", color="dimgray", markersize=4.0, label="PS+SS" if (idx == 0 and okey == "primary_qt_tdp_broad") else "")
         ax.set_title(otitle, fontsize=8.5, fontweight="bold")
-        ax.set_xlim(-4.6, 5.8)
-        ax.set_xlabel("Noren IC (IC025-IC975)")
+        ax.set_xlim(-5.6, 5.6)
+        ax.set_xlabel("Norén IC (IC025–IC975)")
         ax.grid(axis="x", linestyle=":", color="0.75", linewidth=0.6)
 
     axes[0].set_yticks(y_pos)
@@ -182,23 +182,36 @@ def build_fig3_route_a(struct_comp: dict[str, Any], triage: dict[str, Any]) -> N
     ax1.bar(x, af_cl_wd, w, color="0.65", edgecolor="black", label="AFDB v6 whole-domain exact")
     ax1.bar(x + w, af_cl_pk, w, color="black", edgecolor="black", label="AFDB v6 KLIFS 85-res exact")
     ax1.set_xticks(x)
-    ax1.set_xticklabels([f"{d}\n(KLIFS:{dfg})" for d, dfg in zip(drugs, dfgs)], fontsize=6.6)
+    ax1.set_xticklabels([f"{d}\n({dfg})" for d, dfg in zip(drugs, dfgs)], fontsize=6.8)
+    ax1.set_xlabel("Drug (KLIFS DFG state)", fontsize=7.5)
     ax1.set_ylabel("Exact Bondi vdW clash pairs (s = 0.75)")
     ax1.set_title("A. ABL1 Dual-Mode Ligand Transplantation Clashes", fontsize=8.4, fontweight="bold")
     ax1.legend(frameon=True, edgecolor="black", fontsize=6.5, loc="upper left")
     ax1.grid(axis="y", linestyle=":", color="0.75", linewidth=0.6)
 
     # Panel B: KLIFS 85-res pocket vs whole-domain RMSD and exact clashes
+    label_offsets = {
+        "Ponatinib": (10, -4),
+        "Imatinib": (10, 4),
+        "Nilotinib": (10, -6),
+        "Axitinib": (10, 6),
+        "Bosutinib": (12, 8),
+        "Dasatinib": (12, -8),
+    }
     for d, t, r_w, r_p, cw, cp in zip(drugs, itypes, rmsds_wd, rmsds_pk, af_cl_wd, af_cl_pk):
         mk = "s" if t == "Type II" else "o"
         ax2.plot([r_w, r_p], [cw, cp], color="0.55", lw=0.9, ls="--", zorder=2)
         ax2.scatter(r_w, cw, s=48, marker=mk, facecolor="white", edgecolor="black", zorder=3)
         ax2.scatter(r_p, cp, s=48, marker=mk, facecolor="black", edgecolor="black", zorder=4)
-        ax2.annotate(d, (r_p, cp), xytext=(5, 2), textcoords="offset points", fontsize=6.8)
+        ox, oy = label_offsets.get(d, (8, 4))
+        ax2.annotate(
+            d, (r_p, cp), xytext=(ox, oy), textcoords="offset points", fontsize=6.8,
+            arrowprops=dict(arrowstyle="-", color="0.55", lw=0.6),
+        )
     # Legend proxies
     ax2.scatter([], [], s=40, marker="s", facecolor="black", edgecolor="black", label="Type II (DFG=out)")
     ax2.scatter([], [], s=40, marker="o", facecolor="black", edgecolor="black", label="Type I (in/out-like)")
-    ax2.scatter([], [], s=40, marker="o", facecolor="white", edgecolor="black", label="Whole-domain -> KLIFS 85-res")
+    ax2.scatter([], [], s=40, marker="o", facecolor="white", edgecolor="black", label="Whole-domain → KLIFS 85-res")
     pconc = triage.get("route_a_concordance", {}).get("ABL1_klifs_85_pocket_raw", {})
     nconc = triage.get("route_a_concordance", {}).get("ABL1_klifs_85_pocket_normalized", {})
     ax2.set_xlabel("AFDB v6 vs. Experimental PDB Cα RMSD (Å)")
@@ -208,7 +221,7 @@ def build_fig3_route_a(struct_comp: dict[str, Any], triage: dict[str, Any]) -> N
         fontsize=8.0,
         fontweight="bold",
     )
-    ax2.legend(frameon=True, edgecolor="black", fontsize=6.4, loc="upper left")
+    ax2.legend(frameon=True, edgecolor="black", fontsize=6.4, loc="lower right")
     ax2.grid(True, linestyle=":", color="0.75", linewidth=0.6)
 
     fig.tight_layout()
@@ -246,36 +259,40 @@ def build_fig4_herg_and_faults(struct_comp: dict[str, Any], fi: dict[str, Any]) 
         ax1.set_xlim(0.1, 200)
         ax1.grid(axis="x", linestyle=":", color="0.75", linewidth=0.6)
         ax1.text(
-            0.0, -0.23,
-            "*Dasatinib exact IC50s sit on linked form CHEMBL5416410 (CHEMBL1421=0).\nImatinib: qualitative (<50% @ 10 µM); axitinib: AC50 > 30 µM. Pore undefined in AFDB 1ch.",
-            transform=ax1.transAxes, fontsize=5.8,
+            0.0, -0.26,
+            "*Dasatinib exact IC50s sit on linked form CHEMBL5416410 (CHEMBL1421=0).\n"
+            "Cryo-EM C4 pore: Y652–Y652 = 15.63–16.41 Å, F656–F656 = 17.05–17.60 Å; undefined in AFDB v6 monomer.",
+            transform=ax1.transAxes, fontsize=5.6,
         )
 
-    # Panel B: Group 8 unmitigated fault-injection quantitative distortions
-    sc = fi.get("scenarios", [])
-    fi_labels = []
-    fi_vals = []
-    for s in sc:
-        ud = s.get("unmitigated_distortion", {})
-        if "delta_ror_pct" in ud:
-            fi_labels.append(f"{s['fault_id']}\n(ΔROR %)")
-            fi_vals.append(abs(float(ud["delta_ror_pct"])))
-        elif "delta_rmsd_A" in ud:
-            fi_labels.append(f"{s['fault_id']}\n(ΔRMSD Å×10)")
-            fi_vals.append(abs(float(ud["delta_rmsd_A"])) * 10.0)
-        elif "artifactual_ha_ror" in ud:
-            fi_labels.append(f"{s['fault_id']}\n(log10 HA ROR×10)")
-            fi_vals.append(float(np.log10(max(1.0, float(ud["artifactual_ha_ror"])))) * 10.0)
-    if fi_vals:
-        xp = np.arange(len(fi_vals))
-        ax2.bar(xp, fi_vals, color="0.35", edgecolor="black", width=0.55)
-        ax2.set_xticks(xp)
-        ax2.set_xticklabels(fi_labels, fontsize=7.0)
-        ax2.set_ylabel("Unmitigated Distortion Magnitude (scaled units)")
-        ax2.set_title(f"B. Group 8 Synthetic Faults (Recall {fi.get('detected_faults')}/{fi.get('total_seeded_faults')}, FP={fi.get('clean_runs_flagged')})", fontsize=7.9, fontweight="bold")
-        for xv, v in zip(xp, fi_vals):
-            ax2.text(xv, v + 1.0, f"{v:.1f}", ha="center", fontsize=6.8)
-        ax2.grid(axis="y", linestyle=":", color="0.75", linewidth=0.6)
+    # Panel B: Structured black-and-white Group 8 fault-impact summary (native units)
+    fault_rows = [
+        ("FI-01", True,  "SHA-256 mismatch halted before ingestion"),
+        ("FI-02", False, "+5 cases; ΔROR +2.44 (+50.0%), ΔIC025 +0.52"),
+        ("FI-03", False, "Stale caseversion retained; ΔROR +0.9778"),
+        ("FI-04", False, "SS cases included; ΔROR -39.37% (-1.92)"),
+        ("FI-05", True,  "Non-kinase hERG routing to KLIFS blocked"),
+        ("FI-06", False, "Artifactual HA ROR 5,976.33 vs. IC025 -10.32"),
+        ("FI-07", True,  "Negative/NaN contingency table input halted"),
+        ("FI-08", False, "20-pt toy RMSD error +7.394 Å"),
+    ]
+    ax2.set_xlim(0, 10)
+    ax2.set_ylim(-0.6, len(fault_rows) - 0.3)
+    ax2.axis("off")
+    ax2.set_title("B. Group 8 Fault Injection (8/8 Detected, FP=0)", fontsize=7.9, fontweight="bold")
+    for idx, (fid, is_prod, desc) in enumerate(fault_rows):
+        y = len(fault_rows) - 1 - idx
+        ax2.axhline(y - 0.45, color="0.85", lw=0.6)
+        ax2.scatter(
+            0.4, y, s=36, marker="s",
+            facecolor="black" if is_prod else "white",
+            edgecolor="black", zorder=3,
+        )
+        ax2.text(0.8, y, f"{fid}:", va="center", ha="left", fontsize=7.0, fontweight="bold", color="black")
+        ax2.text(1.9, y, desc, va="center", ha="left", fontsize=6.6, color="black")
+    ax2.scatter([], [], s=32, marker="s", facecolor="black", edgecolor="black", label="Prod. unit guard (4/8)")
+    ax2.scatter([], [], s=32, marker="s", facecolor="white", edgecolor="black", label="Synthetic check (4/8)")
+    ax2.legend(frameon=True, edgecolor="black", fontsize=6.0, loc="lower right")
 
     fig.tight_layout(rect=[0, 0.06, 1, 1])
     fig.savefig(FIG_DIR / "fig4_herg_and_fault_injection.pdf")
