@@ -95,7 +95,7 @@ tki-cardiotoxicity-pv/
 
 ## Author
 
-Kaled Bouchagraoui — Independent Researcher  
+Kaled Bouchagraoui, Independent Researcher  
 ORCID: https://orcid.org/0009-0002-0808-5929  
 Email: kaledbouchagraoui7@gmail.com  
 License: MIT (code and documentation)

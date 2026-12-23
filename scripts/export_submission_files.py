@@ -308,7 +308,7 @@ def _export_title_page(out_path: pathlib.Path) -> None:
     lines = [
         ("Title: ", "Structural Substitution of AlphaFold DB v6 Models in Tyrosine Kinase Inhibitor Cardiotoxicity Pharmacovigilance: A 12-Quarter FDA AEMS/FAERS Disproportionality and Audit Study"),
         ("Running Head: ", "AlphaFold DB v6 Structural Substitution in TKI Cardiotoxicity Pharmacovigilance"),
-        ("Article Type: ", "Original Research Article (Drug Safety — Traditional Subscription Track)"),
+        ("Article Type: ", "Original Research Article (Drug Safety, Traditional Subscription Track)"),
         ("Author: ", "Kaled Bouchagraoui"),
         ("Affiliation: ", "Independent Researcher"),
         ("ORCID: ", "https://orcid.org/0009-0002-0808-5929"),

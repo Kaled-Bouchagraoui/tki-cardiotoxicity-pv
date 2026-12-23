@@ -5,6 +5,7 @@ Binding rules for writing, code, data integrity, and presentation in `tki-cardio
 ## 1. Zero AI Language and Zero Filler Rule
 - Write concise scientific prose suitable for *Drug Safety* or *CPT: Pharmacometrics & Systems Pharmacology*.
 - **Banned words and phrases:** *delve, underscore, pivotal, tapestry, landscape, realm, robust* (permitted only when referring to formal statistical or CIOMS WG XIV validity/robustness), *leverage, utilize* (write *use*), *facilitate, comprehensive, meticulous, groundbreaking, paradigm, synergy, interplay, multifaceted, nuanced, paramount, holistic, actionable, game-changer, illuminate, shed light on, it is worth noting, notably, importantly, furthermore* (as a mechanical opener), *moreover* (as a mechanical opener), *in conclusion, overall, serves as a testament to, paves the way for, bridges the gap*.
+- **No em dashes:** Do not use em dashes (`—`) in prose, headings, titles, READMEs, release notes, or public posts. Use commas, colons, parentheses, or separate sentences instead.
 - **No meta-prose or throat-clearing:** Never announce what a paragraph is about to cover. Open with the direct fact, method, count, estimate, or limitation.
 - **No padding, repetition, or promotional language:** Remove any sentence that adds no verifiable fact, method detail, number, or limitation.
 - **Style:** Active voice, concrete verbs, exact counts, point estimates with 95% confidence or credibility intervals, and short declarative sentences. Distinguish observed counts, statistical estimates, and biological hypotheses explicitly.
