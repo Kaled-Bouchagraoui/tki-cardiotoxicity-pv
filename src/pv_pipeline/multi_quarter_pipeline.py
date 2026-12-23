@@ -429,7 +429,7 @@ def run_multi_quarter_pipeline() -> dict[str, Any]:
                 "demo_rows_excluded_by_deleted": matched_deleted,
                 "cross_quarter_duplicates_removed": dup_removed,
                 "dedup_demo_rows": dedup_demo_rows,
-                "dedup_parquet_path": str(demo_dedup_pq),
+                "dedup_parquet_path": demo_dedup_pq.relative_to(ROOT).as_posix() if demo_dedup_pq.is_relative_to(ROOT) else str(demo_dedup_pq),
             },
             "outcome_total_cases_pooled": outcome_totals,
             "retired_negative_control": "Hallux valgus (retired per D018: n=0 in 2026Q3)",

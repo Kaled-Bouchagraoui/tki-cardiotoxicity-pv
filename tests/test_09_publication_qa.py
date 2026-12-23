@@ -40,3 +40,15 @@ def test_license_and_zenodo_metadata_present_and_consistent() -> None:
         assert "C:\\\\USERS" not in raw_upper
         assert "C:/USERS" not in raw_upper
         assert "FILE:///" not in raw_upper
+
+
+def test_artifacts_contain_no_local_user_paths() -> None:
+    import re
+    artifacts_dir = ROOT / "artifacts"
+    user_path_re = re.compile(r"[A-Za-z]:[/\\]{1,2}Users[/\\]{1,2}", re.IGNORECASE)
+    for path in sorted(artifacts_dir.iterdir()):
+        if path.suffix.lower() not in {".json", ".md", ".csv"}:
+            continue
+        raw = path.read_text(encoding="utf-8")
+        assert not user_path_re.search(raw), f"Local user path exposed in {path.name}"
+        assert "file:///C:" not in raw and "file:///c:" not in raw, f"file:/// URI exposed in {path.name}"

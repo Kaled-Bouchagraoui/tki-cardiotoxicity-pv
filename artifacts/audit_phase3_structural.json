@@ -4871,7 +4871,7 @@
           },
           "cached": false,
           "status_code": 200,
-          "cache_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\structures\\klifs_audit_cache\\structures_list_392.json",
+          "cache_path": "data/structures/klifs_audit_cache/structures_list_392.json",
           "size_bytes": 110038,
           "sha256": "a72e0f25a38f9e920973c70a5ab69d62c7c2560d4633a6474601bf0444181f0b",
           "fetched_utc": "2026-12-23T07:22:39.579397+00:00"
@@ -4883,7 +4883,7 @@
           },
           "cached": false,
           "status_code": 200,
-          "cache_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\structures\\klifs_audit_cache\\structures_list_485.json",
+          "cache_path": "data/structures/klifs_audit_cache/structures_list_485.json",
           "size_bytes": 41596,
           "sha256": "4b58cdaeba0c619d58b3c0b0cdccdfae092235618fcd06c5e9db15d03eb21927",
           "fetched_utc": "2026-12-23T07:22:39.979680+00:00"

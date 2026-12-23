@@ -12,19 +12,21 @@ clean runs, and numerical distortions) to artifacts/fault_injection_impact.json.
 from __future__ import annotations
 
 import json
-import math
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+import duckdb
 import numpy as np
+import pyarrow as pa
+import pyarrow.parquet as pq
 import pytest
 
 from pv_pipeline.stats import ContingencyTableError, compute_disproportionality
 from structural_layer import AlignmentCorrespondenceError, StructuralRoutingError, assert_klifs_eligible
 from structural_layer.route_a_kinases import count_bondi_clashes
 from structural_layer.route_b_herg import kabsch_superpose
-from verification_harness.integrity import IntegrityError, sha256_file, verify_sha256
+from verification_harness.integrity import IntegrityError, sanitize_local_paths, sha256_file, verify_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
 IMPACT_PATH = ROOT / "artifacts" / "fault_injection_impact.json"
@@ -72,7 +74,7 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
         verify_sha256(f_bad, clean_sha)
     except IntegrityError as exc:
         fi01_det = True
-        fi01_err = f"IntegrityError: {str(exc)[:80]}"
+        fi01_err = f"IntegrityError: {sanitize_local_paths(str(exc))[:80]}"
     assert fi01_det
     scenarios.append({
         "fault_id": "FI-01",
@@ -82,21 +84,82 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
         "unmitigated_distortion": {"metric": "provenance_integrity", "note": "Unverified corrupted input accepted"},
     })
 
-    # --- FI-02: Duplicate caseid with newer caseversion retained if dedup skipped ---
-    # Baseline deduplicated: a=10, b=90, c=20, d=880 -> N=1000
-    base_res = compute_disproportionality(10, 90, 20, 880)
-    # Unmitigated duplicate injection: 5 duplicated target-event rows double-counted
-    dup_res = compute_disproportionality(15, 90, 20, 880)
+    # --- FI-02: Duplicate caseid with newer caseversion retained if dedup skipped (actual DuckDB SQL) ---
+    fi02_dir = tmp_path / "fi02"
+    fi02_dir.mkdir()
+    # 100-case synthetic cohort where caseid '1' appears twice (v1 in 2024Q1, v2 in 2024Q2)
+    demo_rows = [{"caseid": str(i), "caseversion": "1", "fda_dt": "20240101", "primaryid": str(1000 + i), "source_quarter": "2024Q1"} for i in range(1, 101)]
+    demo_rows.append({"caseid": "1", "caseversion": "2", "fda_dt": "20240401", "primaryid": "2001", "source_quarter": "2024Q2"})
+    pq.write_table(pa.Table.from_pylist(demo_rows), fi02_dir / "demo.parquet")
+    drug_rows = [{"primaryid": str(1000 + i), "source_quarter": "2024Q1", "drug": "NILOTINIB" if i <= 10 else "OTHER", "role_cod": "PS"} for i in range(1, 101)]
+    drug_rows.append({"primaryid": "2001", "source_quarter": "2024Q2", "drug": "NILOTINIB", "role_cod": "PS"})
+    pq.write_table(pa.Table.from_pylist(drug_rows), fi02_dir / "drug.parquet")
+    reac_rows = [{"primaryid": str(1000 + i), "source_quarter": "2024Q1", "pt": "Torsade de pointes" if (i <= 5 or (11 <= i <= 15)) else "Headache"} for i in range(1, 101)]
+    reac_rows.append({"primaryid": "2001", "source_quarter": "2024Q2", "pt": "Torsade de pointes"})
+    pq.write_table(pa.Table.from_pylist(reac_rows), fi02_dir / "reac.parquet")
+
+    con = duckdb.connect()
+    try:
+        dedup_sql = f"""
+            WITH ranked AS (
+                SELECT *, ROW_NUMBER() OVER (
+                    PARTITION BY TRIM(caseid)
+                    ORDER BY TRY_CAST(caseversion AS BIGINT) DESC, fda_dt DESC, TRY_CAST(primaryid AS BIGINT) DESC, source_quarter DESC
+                ) AS rn
+                FROM read_parquet('{(fi02_dir / "demo.parquet").as_posix()}')
+            )
+            SELECT * EXCLUDE (rn) FROM ranked WHERE rn = 1
+        """
+        a_mit, b_mit, c_mit, d_mit = con.execute(f"""
+            WITH c AS ({dedup_sql}),
+            j AS (
+                SELECT c.caseid, MAX(CASE WHEN d.drug='NILOTINIB' AND d.role_cod='PS' THEN 1 ELSE 0 END) AS exp,
+                       MAX(CASE WHEN r.pt='Torsade de pointes' THEN 1 ELSE 0 END) AS evt
+                FROM c
+                JOIN read_parquet('{(fi02_dir / "drug.parquet").as_posix()}') d USING (primaryid, source_quarter)
+                JOIN read_parquet('{(fi02_dir / "reac.parquet").as_posix()}') r USING (primaryid, source_quarter)
+                GROUP BY c.caseid
+            )
+            SELECT SUM(CASE WHEN exp=1 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=1 AND evt=0 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=0 THEN 1 ELSE 0 END)
+            FROM j
+        """).fetchone()
+        # Unmitigated: skip ROW_NUMBER() deduplication and count raw rows by primaryid
+        a_unm, b_unm, c_unm, d_unm = con.execute(f"""
+            WITH c AS (SELECT * FROM read_parquet('{(fi02_dir / "demo.parquet").as_posix()}')),
+            j AS (
+                SELECT c.primaryid, MAX(CASE WHEN d.drug='NILOTINIB' AND d.role_cod='PS' THEN 1 ELSE 0 END) AS exp,
+                       MAX(CASE WHEN r.pt='Torsade de pointes' THEN 1 ELSE 0 END) AS evt
+                FROM c
+                JOIN read_parquet('{(fi02_dir / "drug.parquet").as_posix()}') d USING (primaryid, source_quarter)
+                JOIN read_parquet('{(fi02_dir / "reac.parquet").as_posix()}') r USING (primaryid, source_quarter)
+                GROUP BY c.primaryid, c.source_quarter
+            )
+            SELECT SUM(CASE WHEN exp=1 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=1 AND evt=0 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=0 THEN 1 ELSE 0 END)
+            FROM j
+        """).fetchone()
+        clean_tot, clean_dist = con.execute(f"WITH c AS ({dedup_sql}) SELECT COUNT(*), COUNT(DISTINCT caseid) FROM c").fetchone()
+        unm_tot, unm_dist = con.execute(f"SELECT COUNT(*), COUNT(DISTINCT caseid) FROM read_parquet('{(fi02_dir / 'demo.parquet').as_posix()}')").fetchone()
+    finally:
+        con.close()
+
     clean_runs += 1
-    if not (base_res.a == 10 and base_res.n_total == 1000):
+    if clean_tot != clean_dist:
         clean_flagged += 1
-    fi02_det = (dup_res.n_total != base_res.n_total)  # uniqueness/count guard triggers
+    base_res = compute_disproportionality(int(a_mit), int(b_mit), int(c_mit), int(d_mit))
+    dup_res = compute_disproportionality(int(a_unm), int(b_unm), int(c_unm), int(d_unm))
+    fi02_det = (unm_tot != unm_dist) and (clean_tot == clean_dist)
     assert fi02_det
     scenarios.append({
         "fault_id": "FI-02",
-        "description": "5 duplicated drug-event caseids retained without deduplication",
+        "description": "Duplicated drug-event caseid retained without DuckDB ROW_NUMBER deduplication",
         "mitigated_detected": fi02_det,
-        "mitigated_response": "Deduplication uniqueness guard rejects duplicate caseid (delta_N=5)",
+        "mitigated_response": f"DuckDB deduplication uniqueness guard detects raw duplicate (total={unm_tot} > distinct={unm_dist})",
         "unmitigated_distortion": {
             "delta_a": dup_res.a - base_res.a,
             "delta_ror": round(dup_res.ror - base_res.ror, 4),
@@ -105,39 +168,103 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
         },
     })
 
-    # --- FI-03: Omitted DELETE caseid ---
-    # Baseline excludes 2 deleted drug-event rows; unmitigated leaves them in
-    del_omitted = compute_disproportionality(12, 90, 20, 880)
+    # --- FI-03: Omitted DELETE caseid (actual DuckDB LEFT JOIN exclusion) ---
+    fi03_dir = tmp_path / "fi03"
+    fi03_dir.mkdir()
+    pq.write_table(pa.Table.from_pylist([{"caseid": "1"}, {"caseid": "2"}]), fi03_dir / "deleted.parquet")
+    con = duckdb.connect()
+    try:
+        del_filter_sql = f"""
+            SELECT d.* FROM read_parquet('{(fi02_dir / "demo.parquet").as_posix()}') d
+            LEFT JOIN read_parquet('{(fi03_dir / "deleted.parquet").as_posix()}') x ON TRIM(d.caseid) = TRIM(x.caseid)
+            WHERE x.caseid IS NULL
+        """
+        mit_rem = con.execute(f"SELECT COUNT(*) FROM ({del_filter_sql}) t WHERE TRIM(caseid) IN ('1', '2')").fetchone()[0]
+        unm_rem = con.execute(f"SELECT COUNT(*) FROM read_parquet('{(fi02_dir / 'demo.parquet').as_posix()}') WHERE TRIM(caseid) IN ('1', '2')").fetchone()[0]
+        a3_mit, b3_mit, c3_mit, d3_mit = con.execute(f"""
+            WITH c AS (
+                SELECT *, ROW_NUMBER() OVER (PARTITION BY TRIM(caseid) ORDER BY TRY_CAST(caseversion AS BIGINT) DESC) AS rn
+                FROM ({del_filter_sql})
+            ),
+            j AS (
+                SELECT c.caseid, MAX(CASE WHEN d.drug='NILOTINIB' AND d.role_cod='PS' THEN 1 ELSE 0 END) AS exp,
+                       MAX(CASE WHEN r.pt='Torsade de pointes' THEN 1 ELSE 0 END) AS evt
+                FROM c JOIN read_parquet('{(fi02_dir / "drug.parquet").as_posix()}') d USING (primaryid, source_quarter)
+                JOIN read_parquet('{(fi02_dir / "reac.parquet").as_posix()}') r USING (primaryid, source_quarter)
+                WHERE c.rn = 1 GROUP BY c.caseid
+            )
+            SELECT SUM(CASE WHEN exp=1 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=1 AND evt=0 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=1 THEN 1 ELSE 0 END),
+                   SUM(CASE WHEN exp=0 AND evt=0 THEN 1 ELSE 0 END)
+            FROM j
+        """).fetchone()
+    finally:
+        con.close()
     clean_runs += 1
-    fi03_det = (del_omitted.a != base_res.a)
+    if mit_rem != 0:
+        clean_flagged += 1
+    del_clean = compute_disproportionality(int(a3_mit), int(b3_mit), int(c3_mit), int(d3_mit))
+    fi03_det = (mit_rem == 0) and (unm_rem > 0)
     assert fi03_det
     scenarios.append({
         "fault_id": "FI-03",
-        "description": "2 deleted caseids omitted from cumulative DELETE exclusion",
+        "description": "Deleted caseids (1, 2) omitted from DuckDB cumulative DELETE exclusion",
         "mitigated_detected": fi03_det,
-        "mitigated_response": "Cumulative DELETE audit rejects retained deleted caseids",
+        "mitigated_response": f"Cumulative DELETE LEFT JOIN guard detects {unm_rem} retained deleted rows when bypassed",
         "unmitigated_distortion": {
-            "delta_a": del_omitted.a - base_res.a,
-            "delta_ror": round(del_omitted.ror - base_res.ror, 4),
-            "delta_ic025": round(del_omitted.ic025 - base_res.ic025, 4),
+            "delta_a": base_res.a - del_clean.a,
+            "delta_ror": round(base_res.ror - del_clean.ror, 4),
+            "delta_ic025": round(base_res.ic025 - del_clean.ic025, 4),
         },
     })
 
-    # --- FI-04: Corrupted role_cod (C -> PS inflation of non-event drug denominator b) ---
-    role_bad = compute_disproportionality(10, 140, 20, 830)
+    # --- FI-04: Corrupted role_cod (C -> PS inflation of non-event drug denominator b via DuckDB) ---
+    fi04_dir = tmp_path / "fi04"
+    fi04_dir.mkdir()
+    reac4 = [{"primaryid": str(1000 + i), "source_quarter": "2024Q1", "pt": "Torsade de pointes" if (i <= 5 or (21 <= i <= 25)) else "Headache"} for i in range(1, 101)]
+    pq.write_table(pa.Table.from_pylist(reac4), fi04_dir / "reac.parquet")
+    drug_clean = [{"primaryid": str(1000 + i), "source_quarter": "2024Q1", "drug": "NILOTINIB" if i <= 20 else "OTHER", "role_cod": "PS" if (i <= 10 or i > 20) else "C"} for i in range(1, 101)]
+    drug_corrupt = [{**r, "role_cod": "PS" if r["drug"] == "NILOTINIB" else r["role_cod"]} for r in drug_clean]
+    pq.write_table(pa.Table.from_pylist(drug_clean), fi04_dir / "drug_clean.parquet")
+    pq.write_table(pa.Table.from_pylist(drug_corrupt), fi04_dir / "drug_corrupt.parquet")
+    con = duckdb.connect()
+    try:
+        def _count_ps(dp: Path) -> tuple[int, int, int, int]:
+            row = con.execute(f"""
+                WITH j AS (
+                    SELECT d.primaryid, MAX(CASE WHEN d.drug='NILOTINIB' AND d.role_cod='PS' THEN 1 ELSE 0 END) AS exp,
+                           MAX(CASE WHEN r.pt='Torsade de pointes' THEN 1 ELSE 0 END) AS evt
+                    FROM read_parquet('{dp.as_posix()}') d
+                    JOIN read_parquet('{(fi04_dir / "reac.parquet").as_posix()}') r USING (primaryid, source_quarter)
+                    GROUP BY d.primaryid, d.source_quarter
+                )
+                SELECT SUM(CASE WHEN exp=1 AND evt=1 THEN 1 ELSE 0 END),
+                       SUM(CASE WHEN exp=1 AND evt=0 THEN 1 ELSE 0 END),
+                       SUM(CASE WHEN exp=0 AND evt=1 THEN 1 ELSE 0 END),
+                       SUM(CASE WHEN exp=0 AND evt=0 THEN 1 ELSE 0 END)
+                FROM j
+            """).fetchone()
+            return tuple(int(x) for x in row)
+        ps_clean = compute_disproportionality(*_count_ps(fi04_dir / "drug_clean.parquet"))
+        ps_bad = compute_disproportionality(*_count_ps(fi04_dir / "drug_corrupt.parquet"))
+    finally:
+        con.close()
     clean_runs += 1
-    fi04_det = (role_bad.b != base_res.b)
+    if ps_clean.b != 5:
+        clean_flagged += 1
+    fi04_det = ps_bad.b != ps_clean.b
     assert fi04_det
     scenarios.append({
         "fault_id": "FI-04",
-        "description": "50 concomitant (C) non-event rows misclassified as PS",
+        "description": "10 concomitant (C) non-event rows misclassified as PS in DuckDB DRUG table",
         "mitigated_detected": fi04_det,
-        "mitigated_response": "Role distribution audit detects shifted PS/C counts",
+        "mitigated_response": f"Role distribution audit detects shifted PS/C denominator (b={ps_bad.b} vs clean b={ps_clean.b})",
         "unmitigated_distortion": {
-            "delta_b": role_bad.b - base_res.b,
-            "delta_ror": round(role_bad.ror - base_res.ror, 4),
-            "delta_ror_pct": round(100.0 * (role_bad.ror - base_res.ror) / base_res.ror, 2),
-            "delta_ic025": round(role_bad.ic025 - base_res.ic025, 4),
+            "delta_b": ps_bad.b - ps_clean.b,
+            "delta_ror": round(ps_bad.ror - ps_clean.ror, 4),
+            "delta_ror_pct": round(100.0 * (ps_bad.ror - ps_clean.ror) / ps_clean.ror, 2),
+            "delta_ic025": round(ps_bad.ic025 - ps_clean.ic025, 4),
         },
     })
 
@@ -203,7 +330,18 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
     rng = np.random.default_rng(7)
     tgt = rng.normal(scale=5.0, size=(20, 3))
     mob_clean = tgt.copy()
-    _, _, rmsd_clean = kabsch_superpose(mob_clean, tgt)
+    tgt_ids = [f"RES_{i}" for i in range(20)]
+    mob_ids_clean = list(tgt_ids)
+
+    def _assert_correspondence(mob_pts: np.ndarray, tgt_pts: np.ndarray, mob_res: list[str], tgt_res: list[str]) -> float:
+        if mob_res != tgt_res:
+            raise AlignmentCorrespondenceError("Residue correspondence mismatch prior to Kabsch alignment")
+        _, _, rmsd_val = kabsch_superpose(mob_pts, tgt_pts)
+        if rmsd_val > 2.0:
+            raise AlignmentCorrespondenceError(f"Alignment RMSD {rmsd_val:.2f} A exceeds 2.0 A guard")
+        return rmsd_val
+
+    rmsd_clean = _assert_correspondence(mob_clean, tgt, mob_ids_clean, tgt_ids)
     clean_runs += 1
     if rmsd_clean > 1e-6:
         clean_flagged += 1
@@ -211,6 +349,15 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
     perm = np.arange(20)
     perm[0:10] = perm[0:10][::-1]
     mob_perm = tgt[perm]
+    mob_ids_perm = [tgt_ids[i] for i in perm]
+    fi08_det = False
+    fi08_err = ""
+    try:
+        _assert_correspondence(mob_perm, tgt, mob_ids_perm, tgt_ids)
+    except AlignmentCorrespondenceError as exc:
+        fi08_det = True
+        fi08_err = f"AlignmentCorrespondenceError: {str(exc)[:80]}"
+    assert fi08_det
     rot_bad, trans_bad, rmsd_bad = kabsch_superpose(mob_perm, tgt)
     # Measure ligand clash distortion caused by wrong rigid-body transform
     lig_pts = np.array([[0.0, 0.0, 0.0], [1.2, 0.0, 0.0], [2.4, 0.0, 0.0]])
@@ -220,14 +367,11 @@ def test_group8_controlled_fault_injection_suite(tmp_path: Path, record_verifica
     cl_clean = count_bondi_clashes(lig_pts, lig_el, rec_pts, rec_el, scale=0.75)
     lig_bad = (rot_bad @ lig_pts.T).T + trans_bad
     cl_bad = count_bondi_clashes(lig_bad, lig_el, rec_pts, rec_el, scale=0.75)
-    # Fail-closed correspondence detector flags RMSD inflation > 2.0 A above baseline
-    fi08_det = (rmsd_bad - rmsd_clean) > 2.0
-    assert fi08_det
     scenarios.append({
         "fault_id": "FI-08",
         "description": "Permuted residue/atom correspondence in Kabsch alignment before ligand transplantation",
         "mitigated_detected": fi08_det,
-        "mitigated_response": f"Correspondence RMSD jump detected ({rmsd_bad:.2f} A vs {rmsd_clean:.2e} A)",
+        "mitigated_response": fi08_err,
         "unmitigated_distortion": {
             "delta_rmsd_A": round(rmsd_bad - rmsd_clean, 3),
             "delta_clash_pairs": cl_bad["clash_pairs"] - cl_clean["clash_pairs"],

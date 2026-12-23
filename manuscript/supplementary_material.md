@@ -184,7 +184,7 @@ The independent audit recorded 8 original failed checks. Closure status: 6 resol
 | 2026Q2 | 90213500721ecaf976ee45d8ad04aa2d bb80861d93c87fef67ccaf515919bf2a | 422459 | 1627225 | 1394751 | 303705 | 1124333 | 4217 |
 | 2026Q3 | 8e08c7280389f3b18497646f267c0d1c 74127cc19e0e2922be4808ef700b9d33 | 421404 | 1582986 | 1362203 | 287715 | 1073897 | 4215 |
 
-**Supplementary Table S4. Pytest verification summary (38 tests, 38 passed, 0 failed, 0 skipped).** Passing these tests does not constitute GxP validation.
+**Supplementary Table S4. Pytest verification summary (39 tests, 39 passed, 0 failed, 0 skipped).** Passing these tests does not constitute GxP validation.
 
 | Group | Tests | Passed | Failed | Skipped |
 | --- | --- | --- | --- | --- |

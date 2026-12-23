@@ -5,9 +5,35 @@ from __future__ import annotations
 import hashlib
 import importlib.metadata
 import platform
+import re
 import sys
 from pathlib import Path
 from typing import Iterable
+
+_LOCAL_PATH_PATTERNS = [
+    re.compile(r"file:///([A-Za-z]:[/\\][^\s)\"'`>]+)", re.IGNORECASE),
+    re.compile(r"[A-Za-z]:\\(?:Users|home|Documents and Settings)\\[^\s)\"'`>]+", re.IGNORECASE),
+    re.compile(r"[A-Za-z]:/(?:Users|home)/[^\s)\"'`>]+", re.IGNORECASE),
+    re.compile(r"[A-Za-z]:[/\\][^\s)\"'`>]*\.gemini[/\\][^\s)\"'`>]+", re.IGNORECASE),
+]
+
+
+def sanitize_local_paths(text: str) -> str:
+    """Redact Windows/local user-specific paths while preserving relative paths."""
+    out = text
+    for pat in _LOCAL_PATH_PATTERNS:
+        out = pat.sub("<REDACTED_LOCAL_PATH>", out)
+    return out
+
+
+def to_rel_posix(path: Path, root: Path | None = None) -> str:
+    """Return a repository-relative POSIX path when under root, else a redacted string."""
+    if root is not None:
+        try:
+            return path.resolve().relative_to(root.resolve()).as_posix()
+        except ValueError:
+            pass
+    return sanitize_local_paths(path.as_posix())
 
 
 class IntegrityError(RuntimeError):

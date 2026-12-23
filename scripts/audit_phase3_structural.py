@@ -132,7 +132,8 @@ def http_get_with_retry(
     meta: dict[str, Any] = {"url": url, "params": params, "cached": False}
     if cache_path is not None and cache_path.is_file() and cache_path.stat().st_size > 20:
         raw = cache_path.read_text(encoding="utf-8")
-        meta.update({"cached": True, "cache_path": str(cache_path), "size_bytes": cache_path.stat().st_size, "sha256": sha256_file(cache_path)})
+        rel_cache = cache_path.relative_to(ROOT).as_posix() if cache_path.is_relative_to(ROOT) else cache_path.name
+        meta.update({"cached": True, "cache_path": rel_cache, "size_bytes": cache_path.stat().st_size, "sha256": sha256_file(cache_path)})
         return (json.loads(raw) if expect_json else raw), meta
 
     last_err = None
@@ -145,7 +146,8 @@ def http_get_with_retry(
             if cache_path is not None:
                 cache_path.parent.mkdir(parents=True, exist_ok=True)
                 cache_path.write_text(text, encoding="utf-8")
-                meta.update({"cache_path": str(cache_path), "size_bytes": cache_path.stat().st_size, "sha256": sha256_file(cache_path)})
+                rel_cache = cache_path.relative_to(ROOT).as_posix() if cache_path.is_relative_to(ROOT) else cache_path.name
+                meta.update({"cache_path": rel_cache, "size_bytes": cache_path.stat().st_size, "sha256": sha256_file(cache_path)})
             meta["fetched_utc"] = utc_now()
             return (r.json() if expect_json else text), meta
         except Exception as exc:

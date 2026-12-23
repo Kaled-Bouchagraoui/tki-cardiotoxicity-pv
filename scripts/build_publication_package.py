@@ -2,31 +2,17 @@ from __future__ import annotations
 
 import json
 import pathlib
-import re
 import shutil
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+if str(ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT / "src"))
+
+from verification_harness.integrity import sanitize_local_paths as sanitize  # noqa: E402
+
 ART = ROOT / "artifacts"
 PUB = ROOT / "publication"
-
-_PATH_PATTERNS = [
-    # file:///C:/Users/... or file:///C:\Users\...
-    re.compile(r"file:///([A-Za-z]:[/\\][^\s)\"'`>]+)", re.IGNORECASE),
-    # Windows backslash paths: C:\Users\name\... or D:\...
-    re.compile(r"[A-Za-z]:\\(?:Users|home|Documents and Settings)\\[^\s)\"'`>]+", re.IGNORECASE),
-    # Windows forward-slash paths: C:/Users/name/...
-    re.compile(r"[A-Za-z]:/(?:Users|home)/[^\s)\"'`>]+", re.IGNORECASE),
-    # Generic drive-letter user/workspace paths
-    re.compile(r"[A-Za-z]:[/\\][^\s)\"'`>]*\.gemini[/\\][^\s)\"'`>]+", re.IGNORECASE),
-]
-
-
-def sanitize(text: str) -> str:
-    """Redact Windows backslash/forward-slash paths, file:/// URLs, and user-specific paths."""
-    out = text
-    for pat in _PATH_PATTERNS:
-        out = pat.sub("<REDACTED_LOCAL_PATH>", out)
-    return out
 
 
 def _load_json(name: str) -> dict:

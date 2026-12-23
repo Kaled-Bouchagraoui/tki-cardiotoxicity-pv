@@ -133,9 +133,9 @@ All four pytest groups ran against genuine FAERS `2026Q3` data and passed withou
 
 ```text
 ============================= test session starts =============================
-platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\KALED.BOUCHAGRAOUI\.gemini\antigravity\scratch\tki-cardiotoxicity-pv\.venv\Scripts\python.exe
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- .venv/Scripts/python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\KALED.BOUCHAGRAOUI\.gemini\antigravity\scratch\tki-cardiotoxicity-pv
+rootdir: .
 configfile: pyproject.toml
 testpaths: tests
 collecting ... collected 22 items

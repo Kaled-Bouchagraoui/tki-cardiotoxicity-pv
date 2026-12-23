@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Structure-Informed TKI Cardiotoxicity Pharmacovigilance and GxP-Aligned Verification Harness"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Bouchagraoui"
+    given-names: "Kaled"
+    orcid: "https://orcid.org/0009-0002-0808-5929"
+version: "2.1.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/Kaled-Bouchagraoui/tki-cardiotoxicity-pv"
+doi: "10.5281/zenodo.25560578"
+keywords:
+  - pharmacovigilance
+  - FAERS
+  - tyrosine kinase inhibitors
+  - AlphaFold
+  - hERG
+  - disproportionality

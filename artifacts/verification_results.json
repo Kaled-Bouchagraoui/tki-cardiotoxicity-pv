@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T09:47:38.926936+00:00",
+  "generated_utc": "2026-12-23T21:17:19.364940+00:00",
   "software_version": {
     "python": "3.12.10",
     "python_full": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
@@ -13,8 +13,8 @@
   },
   "disclaimer": "Automated software verification results mapped to ALCOA+ and CIOMS WG XIV principles. Passing these tests does NOT constitute formal GxP validation, certification, or regulatory compliance.",
   "summary": {
-    "total": 38,
-    "passed": 38,
+    "total": 39,
+    "passed": 39,
     "failed": 0,
     "skipped": 0,
     "error": 0
@@ -38,7 +38,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:22.339405+00:00"
+      "timestamp_utc": "2026-12-23T21:17:16.455489+00:00"
     },
     {
       "test_name": "tests/test_01_provenance_schema.py::test_input_lineage_manifest_completeness",
@@ -58,7 +58,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:22.347913+00:00"
+      "timestamp_utc": "2026-12-23T21:17:16.457259+00:00"
     },
     {
       "test_name": "tests/test_01_provenance_schema.py::test_raw_archive_and_extracted_files_sha256_integrity",
@@ -78,7 +78,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:23.673607+00:00"
+      "timestamp_utc": "2026-12-23T21:17:16.981891+00:00"
     },
     {
       "test_name": "tests/test_01_provenance_schema.py::test_processed_parquet_schemas_and_row_counts",
@@ -98,7 +98,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.196485+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.060704+00:00"
     },
     {
       "test_name": "tests/test_01_provenance_schema.py::test_source_register_csv_valid",
@@ -118,7 +118,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.205098+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.064043+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_exact_ror_prr_chi2_against_closed_form_and_scipy",
@@ -138,7 +138,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.222066+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.066277+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_noren_2013_shrunk_ic_and_ic025_oracle",
@@ -158,7 +158,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.229026+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.067927+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_zero_cell_no_silent_substitution",
@@ -178,7 +178,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.235073+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.069038+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_sparse_cell_flag_without_ha_when_nonzero",
@@ -198,7 +198,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.241348+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.070147+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_null_independence_table_yields_unity_and_zero_chi2",
@@ -218,7 +218,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.246592+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.071254+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_invalid_counts_fail_closed[args0]",
@@ -238,7 +238,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.250734+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.071805+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_invalid_counts_fail_closed[args1]",
@@ -258,7 +258,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.255514+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.072906+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_invalid_counts_fail_closed[args2]",
@@ -278,7 +278,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.259742+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.073475+00:00"
     },
     {
       "test_name": "tests/test_02_statistical_oracles.py::test_invalid_counts_fail_closed[args3]",
@@ -298,7 +298,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.262860+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.074656+00:00"
     },
     {
       "test_name": "tests/test_03_determinism_fail_closed.py::test_disproportionality_is_deterministic_across_repeated_runs",
@@ -318,7 +318,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.277492+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.078473+00:00"
     },
     {
       "test_name": "tests/test_03_determinism_fail_closed.py::test_tampered_sha256_fails_closed",
@@ -338,7 +338,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.321195+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.089655+00:00"
     },
     {
       "test_name": "tests/test_03_determinism_fail_closed.py::test_missing_file_sha256_fails_closed",
@@ -358,7 +358,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.335629+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.092477+00:00"
     },
     {
       "test_name": "tests/test_03_determinism_fail_closed.py::test_missing_required_column_fails_closed",
@@ -378,7 +378,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.340136+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.093648+00:00"
     },
     {
       "test_name": "tests/test_03_determinism_fail_closed.py::test_nan_and_inf_and_string_counts_fail_closed",
@@ -398,7 +398,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.344219+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.095916+00:00"
     },
     {
       "test_name": "tests/test_04_control_calibration.py::test_synthetic_positive_control_signal_detection",
@@ -418,7 +418,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.349537+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.098207+00:00"
     },
     {
       "test_name": "tests/test_04_control_calibration.py::test_synthetic_negative_control_null_behavior",
@@ -438,7 +438,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.355184+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.099414+00:00"
     },
     {
       "test_name": "tests/test_04_control_calibration.py::test_live_faers_positive_controls_direction_and_integrity",
@@ -458,7 +458,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.367569+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.102300+00:00"
     },
     {
       "test_name": "tests/test_04_control_calibration.py::test_live_faers_negative_controls_non_elevation_and_sparsity",
@@ -478,7 +478,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:24.378086+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.104582+00:00"
     },
     {
       "test_name": "tests/test_05_multi_quarter_dedup.py::test_synthetic_cross_quarter_dedup_and_cumulative_delete",
@@ -498,7 +498,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:36.333130+00:00"
+      "timestamp_utc": "2026-12-23T21:17:17.979794+00:00"
     },
     {
       "test_name": "tests/test_05_multi_quarter_dedup.py::test_live_multi_quarter_dedup_uniqueness",
@@ -518,7 +518,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.359336+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.844005+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_kabsch_rmsd_exact_rigid_body_oracle",
@@ -538,7 +538,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.379835+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.849258+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_herg_klifs_routing_fails_closed",
@@ -558,7 +558,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.383687+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.851415+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_kabsch_shape_mismatch_and_nan_fail_closed",
@@ -578,7 +578,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.392842+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.852494+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_structural_files_sha256_and_herg_stoichiometry",
@@ -598,7 +598,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.549581+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.913317+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_bondi_clash_no_10a_centroid_clipping",
@@ -618,7 +618,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.559612+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.914343+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_route_a_klifs_species_and_pocket_integrity",
@@ -638,7 +638,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.579129+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.918105+00:00"
     },
     {
       "test_name": "tests/test_06_structural_integrity.py::test_route_b_herg_all_linked_chembl_records",
@@ -658,7 +658,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.586466+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.919727+00:00"
     },
     {
       "test_name": "tests/test_07_triage_rank_shift.py::test_exact_permutation_spearman_and_kendall_oracles",
@@ -678,7 +678,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.839363+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.958545+00:00"
     },
     {
       "test_name": "tests/test_07_triage_rank_shift.py::test_rank_evaluation_fails_closed_on_nan_or_mismatch",
@@ -698,7 +698,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.845211+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.959525+00:00"
     },
     {
       "test_name": "tests/test_07_triage_rank_shift.py::test_triage_artifact_has_no_mean_rank_composite_and_protects_plddt",
@@ -718,7 +718,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.852128+00:00"
+      "timestamp_utc": "2026-12-23T21:17:18.961320+00:00"
     },
     {
       "test_name": "tests/test_08_fault_injection.py::test_group8_controlled_fault_injection_suite",
@@ -738,7 +738,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.905827+00:00"
+      "timestamp_utc": "2026-12-23T21:17:19.203965+00:00"
     },
     {
       "test_name": "tests/test_09_publication_qa.py::test_sanitize_redacts_all_four_local_path_formats",
@@ -758,7 +758,7 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.911242+00:00"
+      "timestamp_utc": "2026-12-23T21:17:19.206022+00:00"
     },
     {
       "test_name": "tests/test_09_publication_qa.py::test_license_and_zenodo_metadata_present_and_consistent",
@@ -778,7 +778,27 @@
         "requests": "2.34.2",
         "pytest": "9.2.0"
       },
-      "timestamp_utc": "2026-12-23T09:47:38.916582+00:00"
+      "timestamp_utc": "2026-12-23T21:17:19.211548+00:00"
+    },
+    {
+      "test_name": "tests/test_09_publication_qa.py::test_artifacts_contain_no_local_user_paths",
+      "test_group": "Group 9: Publication Package QA",
+      "expected": "assertion passes",
+      "actual": "PASSED",
+      "status": "PASSED",
+      "failure_details": null,
+      "software_version": {
+        "python": "3.12.10",
+        "python_full": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "duckdb": "2.0.1",
+        "pandas": "3.1.2",
+        "pyarrow": "27.0.0",
+        "scipy": "1.18.1",
+        "requests": "2.34.2",
+        "pytest": "9.2.0"
+      },
+      "timestamp_utc": "2026-12-23T21:17:19.362932+00:00"
     }
   ]
 }

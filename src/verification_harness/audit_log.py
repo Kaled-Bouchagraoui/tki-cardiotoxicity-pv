@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from verification_harness.integrity import collect_software_versions
+from verification_harness.integrity import collect_software_versions, sanitize_local_paths
 
 
 @dataclass
@@ -54,4 +54,4 @@ def write_verification_report(
         "records": [r.to_dict() for r in records],
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    out_path.write_text(sanitize_local_paths(json.dumps(payload, indent=2)), encoding="utf-8")

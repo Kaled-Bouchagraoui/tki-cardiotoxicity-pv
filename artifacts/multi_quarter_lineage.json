@@ -37,7 +37,7 @@
     "demo_rows_excluded_by_deleted": 27088,
     "cross_quarter_duplicates_removed": 641514,
     "dedup_demo_rows": 4224973,
-    "dedup_parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\pooled_m2\\demo_dedup_all.parquet"
+    "dedup_parquet_path": "data/processed/pooled_m2/demo_dedup_all.parquet"
   },
   "outcome_total_cases_pooled": {
     "primary_qt_tdp_broad": 8507,

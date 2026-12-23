@@ -12,7 +12,7 @@ This repository evaluates whether substituting static monomeric AlphaFold DB v6 
   - Primary negative controls: appendicitis (`0/8` positive IC025) and carpal tunnel syndrome (`0/8`); inguinal hernia (`1/8`, imatinib `a=6`, ROR `3.69`, `IC025 0.19`; `0/12` quarters positive).
 - **Structural Route A (`ABL1`, `KDR`):** Static monomeric AFDB v6 (`AF-P00519-F1-model_v6.cif`, `DFG-in-like`) clashed heavily with `DFG=out` Type II ABL1 inhibitors under prespecified KLIFS 85-residue pocket alignment (`54.0` vs. `3.67` mean clashes at `s=0.75`; `14.73×` raw, `11.13×` atom-normalized), attenuating normalized rank concordance to Kendall `τb=0.60` (exact `p=0.13611`) compared with raw clashes (`τb=0.9661`, `p=0.00556`) and whole-domain sensitivity (`τb=1.00`, `p=0.00278`). Note that PDB `1IEP` and `3OXZ` are *Mus musculus* Abl1 (`P00520`, KLIFS `532`, 85/85 pocket residues identical to human `P00519`), and `asciminib` is excluded as an allosteric myristoyl-pocket inhibitor.
 - **Structural Route B (`hERG`/`KCNH2`):** Isolated from KLIFS via a fail-closed guard (`StructuralRoutingError`). Monomeric `AF-Q12809-F1-model_v6.cif` lacks homotetrameric `C4` pore geometry (`5VA1`, `5VA2`, `5VA3`; opposing `Y652–Y652` `15.63–16.41 Å`, `F656–F656` `17.05–17.60 Å`). All-linked ChEMBL `CHEMBL240` auditing captured `33` records across `10` documents and `26` assays (including dasatinib salt form `CHEMBL5416410`, median `IC50` `32.98 µM`, raising exact-IC50 coverage to `6/8` TKIs).
-- **Verification Harness (Groups 1–9):** `38/38` pytest tests pass. Group 8 detected `8/8` seeded faults (`0/8` false positives); `4/8` (`FI-01`, `FI-05`, `FI-06`, `FI-07`) invoke production unit guards directly, `3/8` (`FI-02`–`FI-04`) are synthetic post-hoc count checks, and `1/8` (`FI-08`) checks a synthetic 20-point RMSD threshold.
+- **Verification Harness (Groups 1–9):** `39/39` pytest tests pass locally (`33/33` offline tests in GitHub Actions CI, excluding `6` data-dependent tests that require gitignored local FDA/PDB/AFDB binaries). Group 8 detected `8/8` seeded faults (`0/8` false positives): `FI-01`, `FI-05`, `FI-06`, and `FI-07` invoke production unit guards directly; `FI-02`, `FI-03`, and `FI-04` execute DuckDB SQL deduplication, cumulative `DELETE` exclusion, and `role_cod` filtering on deterministic Parquet fixtures; and `FI-08` invokes the Kabsch residue-correspondence guard (`AlignmentCorrespondenceError`).
 
 ## Disclaimers and AI Disclosure
 
@@ -25,11 +25,45 @@ This repository evaluates whether substituting static monomeric AlphaFold DB v6 
 
 Pinned to Python 3.12 (`.python-version`) and managed with `uv` (`pyproject.toml`):
 
-```powershell
-uv sync --python 3.12
+```bash
+# macOS / Linux / Windows (uv)
+uv sync --python 3.12 --frozen
 ```
 
 ## Reproduction Steps
+
+### macOS / Linux
+
+```bash
+# 1. Verify live endpoints, drug identifiers, structural accessions, and references
+uv run python scripts/preflight_check.py
+
+# 2. Download verified FDA AEMS/FAERS quarters (2023Q4-2026Q3) with Accept-Encoding: identity
+uv run python scripts/fetch_all_quarters.py
+
+# 3. Convert verified ZIPs to ZSTD Parquet and run multi-quarter pipeline
+uv run python scripts/convert_verified_zips.py
+uv run python -m pv_pipeline.multi_quarter_pipeline
+
+# 4. Run structural analyses (Route A and Route B) and concordance evaluation
+uv run python -m structural_layer.fetch_structures
+uv run python -m structural_layer.route_a_kinases
+uv run python -m structural_layer.route_b_herg
+uv run python -m triage_eval.triage_comparison
+
+# 5. Run independent audits, rebuild figures/tables/package/exports, and run pytest
+uv run python scripts/audit_phase2_data.py
+uv run python scripts/audit_phase3_structural.py
+uv run python scripts/audit_phase4_5_bio_stats.py
+uv run python scripts/audit_phase6_temporal.py
+uv run python scripts/build_publication_assets.py
+uv run python scripts/build_publication_package.py
+uv run python scripts/export_submission_files.py
+uv run python scripts/audit_manuscript_numbers.py
+uv run pytest -v
+```
+
+### Windows (PowerShell)
 
 ```powershell
 # 1. Verify live endpoints, drug identifiers, structural accessions, and references
@@ -79,7 +113,7 @@ tki-cardiotoxicity-pv/
 │   ├── triage_eval/            # Exact permutation concordance & rank displacement
 │   └── verification_harness/   # Integrity checks, audit log, control definitions
 ├── scripts/                    # Fetch, conversion, audits, asset/package/export builders
-├── tests/                      # Pytest Groups 1–9 (38 tests)
+├── tests/                      # Pytest Groups 1–9 (39 tests)
 ├── artifacts/                  # Executed JSON/CSV/MD audit outputs and lineage manifests
 ├── manuscript/                 # Source manuscript, supplement, figures, and tables
 └── publication/                # Allowlisted, sanitized submission package & .zenodo.json

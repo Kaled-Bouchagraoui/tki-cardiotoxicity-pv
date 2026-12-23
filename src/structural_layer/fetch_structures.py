@@ -75,7 +75,7 @@ def download_file(url: str, dest: Path, timeout: int = 90) -> dict[str, Any]:
     if dest.is_file() and dest.stat().st_size > 1000:
         return {
             "url": url,
-            "local_path": str(dest),
+            "local_path": dest.relative_to(ROOT).as_posix() if dest.is_relative_to(ROOT) else dest.name,
             "reused": True,
             "size_bytes": dest.stat().st_size,
             "sha256": sha256_file(dest),
@@ -89,7 +89,7 @@ def download_file(url: str, dest: Path, timeout: int = 90) -> dict[str, Any]:
             dest.write_bytes(r.content)
             return {
                 "url": url,
-                "local_path": str(dest),
+                "local_path": dest.relative_to(ROOT).as_posix() if dest.is_relative_to(ROOT) else dest.name,
                 "reused": False,
                 "status_code": r.status_code,
                 "size_bytes": dest.stat().st_size,

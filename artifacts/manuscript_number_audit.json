@@ -1,145 +1,145 @@
 {
-  "generated_utc": "2026-12-23T09:57:58.457885+00:00",
-  "artifact_number_bank_size": 39627,
-  "total_tokens_checked": 1832,
-  "total_tokens_matched": 1832,
+  "generated_utc": "2026-12-23T21:17:12.765991+00:00",
+  "artifact_number_bank_size": 39632,
+  "total_tokens_checked": 1835,
+  "total_tokens_matched": 1835,
   "match_rate_pct": 100.0,
   "files": [
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\manuscript.md",
-      "tokens_checked": 364,
-      "tokens_matched": 364,
+      "file": "manuscript/manuscript.md",
+      "tokens_checked": 365,
+      "tokens_matched": 365,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\supplementary_material.md",
+      "file": "manuscript/supplementary_material.md",
       "tokens_checked": 194,
       "tokens_matched": 194,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table1_cohort_characteristics.md",
+      "file": "manuscript/tables/table1_cohort_characteristics.md",
       "tokens_checked": 46,
       "tokens_matched": 46,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table2_primary_disproportionality.md",
+      "file": "manuscript/tables/table2_primary_disproportionality.md",
       "tokens_checked": 333,
       "tokens_matched": 333,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table3_structural_comparability.md",
+      "file": "manuscript/tables/table3_structural_comparability.md",
       "tokens_checked": 73,
       "tokens_matched": 73,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table4_fault_injection.md",
-      "tokens_checked": 10,
-      "tokens_matched": 10,
+      "file": "manuscript/tables/table4_fault_injection.md",
+      "tokens_checked": 11,
+      "tokens_matched": 11,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table5_chembl_herg_assay_level.md",
+      "file": "manuscript/tables/table5_chembl_herg_assay_level.md",
       "tokens_checked": 23,
       "tokens_matched": 23,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table6_temporal_persistence.md",
+      "file": "manuscript/tables/table6_temporal_persistence.md",
       "tokens_checked": 61,
       "tokens_matched": 61,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\tableS1_chembl_herg_assay_level.md",
+      "file": "manuscript/tables/tableS1_chembl_herg_assay_level.md",
       "tokens_checked": 23,
       "tokens_matched": 23,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\tableS2_temporal_persistence.md",
+      "file": "manuscript/tables/tableS2_temporal_persistence.md",
       "tokens_checked": 61,
       "tokens_matched": 61,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\submission_abstract.md",
+      "file": "publication/submission_abstract.md",
       "tokens_checked": 13,
       "tokens_matched": 13,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\cover_letter_draft.md",
+      "file": "publication/cover_letter_draft.md",
       "tokens_checked": 1,
       "tokens_matched": 1,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table1_cohort_characteristics.md",
+      "file": "publication/tables/table1_cohort_characteristics.md",
       "tokens_checked": 46,
       "tokens_matched": 46,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table2_primary_disproportionality.md",
+      "file": "publication/tables/table2_primary_disproportionality.md",
       "tokens_checked": 333,
       "tokens_matched": 333,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table3_structural_comparability.md",
+      "file": "publication/tables/table3_structural_comparability.md",
       "tokens_checked": 73,
       "tokens_matched": 73,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table4_fault_injection.md",
-      "tokens_checked": 10,
-      "tokens_matched": 10,
+      "file": "publication/tables/table4_fault_injection.md",
+      "tokens_checked": 11,
+      "tokens_matched": 11,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table5_chembl_herg_assay_level.md",
+      "file": "publication/tables/table5_chembl_herg_assay_level.md",
       "tokens_checked": 23,
       "tokens_matched": 23,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\table6_temporal_persistence.md",
+      "file": "publication/tables/table6_temporal_persistence.md",
       "tokens_checked": 61,
       "tokens_matched": 61,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\tableS1_chembl_herg_assay_level.md",
+      "file": "publication/tables/tableS1_chembl_herg_assay_level.md",
       "tokens_checked": 23,
       "tokens_matched": 23,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
     {
-      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\publication\\tables\\tableS2_temporal_persistence.md",
+      "file": "publication/tables/tableS2_temporal_persistence.md",
       "tokens_checked": 61,
       "tokens_matched": 61,
       "unmatched_count": 0,

@@ -138,7 +138,7 @@ def audit_file(md_path: Path, bank: set[float]) -> dict[str, Any]:
             unmatched.append(tok)
 
     return {
-        "file": str(md_path),
+        "file": md_path.relative_to(ROOT).as_posix(),
         "tokens_checked": checked,
         "tokens_matched": matched,
         "unmatched_count": len(unmatched),

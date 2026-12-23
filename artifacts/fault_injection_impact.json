@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T09:47:38.899500+00:00",
+  "generated_utc": "2026-12-23T21:17:19.195410+00:00",
   "total_seeded_faults": 8,
   "detected_faults": 8,
   "false_negatives": 0,
@@ -12,7 +12,7 @@
       "fault_id": "FI-01",
       "description": "1-byte corruption in raw archive/table copy",
       "mitigated_detected": true,
-      "mitigated_response": "IntegrityError: SHA-256 mismatch for C:\\Users\\KALED.BOUCHAGRAOUI\\AppData\\Local\\Temp\\pytest-of-KA",
+      "mitigated_response": "IntegrityError: SHA-256 mismatch for <REDACTED_LOCAL_PATH> expected=63c6a95cfc2eaef771e0dfd8c3cc",
       "unmitigated_distortion": {
         "metric": "provenance_integrity",
         "note": "Unverified corrupted input accepted"
@@ -20,37 +20,37 @@
     },
     {
       "fault_id": "FI-02",
-      "description": "5 duplicated drug-event caseids retained without deduplication",
+      "description": "Duplicated drug-event caseid retained without DuckDB ROW_NUMBER deduplication",
       "mitigated_detected": true,
-      "mitigated_response": "Deduplication uniqueness guard rejects duplicate caseid (delta_N=5)",
+      "mitigated_response": "DuckDB deduplication uniqueness guard detects raw duplicate (total=101 > distinct=100)",
       "unmitigated_distortion": {
-        "delta_a": 5,
-        "delta_ror": 2.4444,
-        "delta_ror_pct": 50.0,
-        "delta_ic025": 0.52
+        "delta_a": 1,
+        "delta_ror": 3.4,
+        "delta_ror_pct": 20.0,
+        "delta_ic025": 0.2092
       }
     },
     {
       "fault_id": "FI-03",
-      "description": "2 deleted caseids omitted from cumulative DELETE exclusion",
+      "description": "Deleted caseids (1, 2) omitted from DuckDB cumulative DELETE exclusion",
       "mitigated_detected": true,
-      "mitigated_response": "Cumulative DELETE audit rejects retained deleted caseids",
+      "mitigated_response": "Cumulative DELETE LEFT JOIN guard detects 3 retained deleted rows when bypassed",
       "unmitigated_distortion": {
         "delta_a": 2,
-        "delta_ror": 0.9778,
-        "delta_ic025": 0.2477
+        "delta_ror": 6.8,
+        "delta_ic025": 0.7798
       }
     },
     {
       "fault_id": "FI-04",
-      "description": "50 concomitant (C) non-event rows misclassified as PS",
+      "description": "10 concomitant (C) non-event rows misclassified as PS in DuckDB DRUG table",
       "mitigated_detected": true,
-      "mitigated_response": "Role distribution audit detects shifted PS/C counts",
+      "mitigated_response": "Role distribution audit detects shifted PS/C denominator (b=15 vs clean b=5)",
       "unmitigated_distortion": {
-        "delta_b": 50,
-        "delta_ror": -1.9246,
-        "delta_ror_pct": -39.37,
-        "delta_ic025": -0.5146
+        "delta_b": 10,
+        "delta_ror": -12.0,
+        "delta_ror_pct": -70.59,
+        "delta_ic025": -0.737
       }
     },
     {
@@ -88,7 +88,7 @@
       "fault_id": "FI-08",
       "description": "Permuted residue/atom correspondence in Kabsch alignment before ligand transplantation",
       "mitigated_detected": true,
-      "mitigated_response": "Correspondence RMSD jump detected (7.39 A vs 1.99e-15 A)",
+      "mitigated_response": "AlignmentCorrespondenceError: Residue correspondence mismatch prior to Kabsch alignment",
       "unmitigated_distortion": {
         "delta_rmsd_A": 7.394,
         "delta_clash_pairs": 0,
