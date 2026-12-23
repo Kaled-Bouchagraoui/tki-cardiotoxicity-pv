@@ -132,7 +132,28 @@ def fmt_authors(e: dict, cache: dict) -> str:
     return untex(e.get("author", ""))
 
 
-def fmt_entry(e: dict, cache: dict) -> tuple[str, str]:
+# Ordered Drug Safety numbered [1]-[16] citation order of first appearance in manuscript.md
+ORDERED_KEYS = [
+    "Singh2020TKICardiotox",
+    "Varadi2024AFDB",
+    "Bohus2026AFDBv6",
+    "Kanev2021KLIFS",
+    "Wang2017hERG",
+    "Fusaroli2024READUS_Statement",
+    "Fusaroli2024READUS_EE",
+    "FDA_FAERS_QDE",
+    "Mozzicato2007SMQ",
+    "Rothman2004ROR",
+    "Evans2001PRR",
+    "Bate1998BCPNN",
+    "Noren2013Shrinkage",
+    "FDA_DataIntegrity_2018",
+    "FDA_GMLP",
+    "CIOMS2025WGXIV",
+]
+
+
+def fmt_entry(e: dict, cache: dict, idx: int) -> str:
     authors = fmt_authors(e, cache)
     year = e.get("year", "n.d.")
     if e["key"] == "Fusaroli2024READUS_Statement":
@@ -141,7 +162,7 @@ def fmt_entry(e: dict, cache: dict) -> tuple[str, str]:
         year = "2024b"
     title = untex(e.get("title", "")).rstrip(".")
     c = cache.get(e["key"], {})
-    parts = [f"{authors} ({year}) {title}."]
+    parts = [f"{idx}. {authors} ({year}) {title}."]
     if e["type"] == "article":
         vol, iss = e.get("volume"), e.get("number")
         pages = e.get("pages") or c.get("crossref_article_number") or c.get("crossref_page")
@@ -162,31 +183,31 @@ def fmt_entry(e: dict, cache: dict) -> tuple[str, str]:
         parts.append(f"https://doi.org/{e['doi']}")
     elif e.get("url"):
         parts.append(e["url"])
-    sort_key = re.sub(r"[^a-z]", "", untex(e.get("author", "")).lower().replace("é", "e").replace("š", "s")) + year
-    return sort_key, " ".join(p for p in parts if p)
+    return " ".join(p for p in parts if p)
 
 
 def check_citations(body: str) -> None:
-    labels = set(LABELS.values())
-    pat = re.compile(
-        r"((?:[A-ZÀ-Ž][A-Za-zÀ-ž]+(?: et al\.| and [A-Z][A-Za-zÀ-ž]+)?|FDA|CIOMS)), (\d{4}[ab]?|n\.d\.)"
-    )
-    found = {f"{m.group(1)}, {m.group(2)}" for m in pat.finditer(body)}
-    unknown = sorted(f for f in found if f not in labels)
-    uncited = sorted(l for l in labels if l not in found)
+    found: set[int] = set()
+    for m in re.finditer(r"\[(\d+(?:\s*,\s*\d+)*)\]", body):
+        for part in m.group(1).split(","):
+            found.add(int(part.strip()))
+    expected = set(range(1, len(ORDERED_KEYS) + 1))
+    unknown = sorted(found - expected)
+    uncited = sorted(expected - found)
     if unknown or uncited:
         print("CITATION_MISMATCH unknown_in_text=", unknown, "uncited_references=", uncited)
         sys.exit(1)
-    print(f"CITATIONS_OK {len(found)} distinct in-text citations map 1-to-1 to {len(labels)} references")
+    print(f"CITATIONS_OK {len(found)} distinct numbered in-text citations map 1-to-1 to {len(expected)} references")
 
 
 def main() -> None:
     entries = parse_bib(BIB.read_text(encoding="utf-8"))
     assert len(entries) == 16, f"expected 16 bib entries, found {len(entries)}"
-    assert {e["key"] for e in entries} == set(LABELS), "bib keys differ from LABELS"
+    by_key = {e["key"]: e for e in entries}
+    assert set(by_key) == set(ORDERED_KEYS), "bib keys differ from ORDERED_KEYS"
     cache = load_cache(entries)
-    formatted = sorted(fmt_entry(e, cache) for e in entries)
-    block = "\n\n".join(text for _, text in formatted)
+    formatted = [fmt_entry(by_key[k], cache, idx) for idx, k in enumerate(ORDERED_KEYS, start=1)]
+    block = "\n\n".join(formatted)
     md = MANUSCRIPT.read_text(encoding="utf-8")
     if START not in md or END not in md:
         print("Reference markers missing in manuscript.md")

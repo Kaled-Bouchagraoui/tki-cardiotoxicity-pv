@@ -273,7 +273,7 @@ def _verify_no_markup_leaks() -> None:
     from pypdf import PdfReader
 
     bad_tokens = ("`", "**", "*Mus", " | ", "$d_", "../docs/", "<!--", "-->")
-    for name in ("manuscript.docx", "cover_letter.docx"):
+    for name in ("manuscript.docx", "cover_letter.docx", "title_page.docx"):
         d = Document(str(SUB / name))
         texts = [p.text for p in d.paragraphs]
         for t in d.tables:
@@ -292,6 +292,66 @@ def _verify_no_markup_leaks() -> None:
             raise RuntimeError(f"Markup leak '{tok}' found in supplementary_material.pdf")
 
 
+def _export_title_page(out_path: pathlib.Path) -> None:
+    doc = Document()
+    for sec in doc.sections:
+        sec.top_margin = Inches(1.0)
+        sec.bottom_margin = Inches(1.0)
+        sec.left_margin = Inches(1.0)
+        sec.right_margin = Inches(1.0)
+    normal = doc.styles["Normal"]
+    normal.font.name = "Times New Roman"
+    normal.font.size = Pt(11)
+    normal.font.color.rgb = RGBColor(0, 0, 0)
+    normal.paragraph_format.line_spacing = 1.5
+
+    lines = [
+        ("Title: ", "Structural Substitution of AlphaFold DB v6 Models in Tyrosine Kinase Inhibitor Cardiotoxicity Pharmacovigilance: A 12-Quarter FDA AEMS/FAERS Disproportionality and Audit Study"),
+        ("Running Head: ", "AlphaFold DB v6 Structural Substitution in TKI Cardiotoxicity Pharmacovigilance"),
+        ("Article Type: ", "Original Research Article (Drug Safety — Traditional Subscription Track)"),
+        ("Author: ", "Kaled Bouchagraoui"),
+        ("Affiliation: ", "Independent Researcher"),
+        ("ORCID: ", "https://orcid.org/0009-0002-0808-5929"),
+        ("Corresponding Author Email: ", "kaledbouchagraoui7@gmail.com"),
+        ("Funding: ", "This research received no specific grant from any public, commercial, or not-for-profit funding agency."),
+        ("Conflicts of Interest: ", "The author declares no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper."),
+        ("Ethics Approval: ", "Not applicable (exclusively public, de-identified FDA AEMS/FAERS and public structural/bioactivity data)."),
+        ("Data & Code Archive: ", "https://github.com/Kaled-Bouchagraoui/tki-cardiotoxicity-pv; Zenodo DOI: https://doi.org/10.5281/zenodo.25560578 (concept DOI: https://doi.org/10.5281/zenodo.25560577)"),
+        ("AI-Assistance Disclosure: ", "An automated coding assistant drafted code, audit scripts, and manuscript prose under human-authored study instructions. All numerical values were audited programmatically against executed v2.1 artifacts."),
+    ]
+    for label, val in lines:
+        p = doc.add_paragraph()
+        r1 = p.add_run(label)
+        r1.bold = True
+        p.add_run(val)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(str(out_path))
+
+
+def _export_standalone_figures() -> None:
+    import shutil
+
+    import numpy as np
+    from PIL import Image
+
+    fig_src = PUB / "figures"
+    fig_out = SUB / "figures"
+    if fig_out.exists():
+        shutil.rmtree(fig_out)
+    fig_out.mkdir(parents=True, exist_ok=True)
+
+    for pdf_path in sorted(fig_src.glob("*.pdf")):
+        shutil.copy2(pdf_path, fig_out / pdf_path.name)
+
+    for png_path in sorted(fig_src.glob("*.png")):
+        im = Image.open(png_path).convert("L")
+        arr = np.asarray(im)
+        assert arr.ndim == 2, f"Expected grayscale array for {png_path.name}"
+        dpi = im.info.get("dpi", (300.0, 300.0))
+        tif_path = fig_out / f"{png_path.stem}.tif"
+        im.save(tif_path, format="TIFF", compression="tiff_lzw", dpi=(max(300, round(dpi[0])), max(300, round(dpi[1]))))
+
+
 def main() -> None:
     SUB.mkdir(parents=True, exist_ok=True)
     main_tables = [
@@ -302,7 +362,9 @@ def main() -> None:
     ]
     md_to_docx(PUB / "manuscript.md", SUB / "manuscript.docx", double_space=True, append_tables=main_tables)
     md_to_docx(PUB / "cover_letter_draft.md", SUB / "cover_letter.docx", double_space=False)
+    _export_title_page(SUB / "title_page.docx")
     md_to_bw_pdf(PUB / "supplementary_material.md", SUB / "supplementary_material.pdf")
+    _export_standalone_figures()
     _verify_no_markup_leaks()
     print("EXPORTED_SUBMISSION_FILES_VERIFIED")
 

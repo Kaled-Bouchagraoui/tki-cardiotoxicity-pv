@@ -109,6 +109,7 @@ def audit_file(md_path: Path, bank: set[float]) -> dict[str, Any]:
     cleaned = re.sub(r"\b(?:CHEMBL\d+|CID:?\s*\d+|PMID:?\s*\d+|RxCUI:?\s*\d+|AF-[A-Z0-9]+-F1)\b", " ", cleaned)
     cleaned = re.sub(r"\b[0-9][A-Z0-9]{3}\b", " ", cleaned)
     cleaned = re.sub(r"\[[^\]]*\]\([^)]*\)", " ", cleaned)
+    cleaned = re.sub(r"\[\d+(?:\s*,\s*\d+)*\]", " ", cleaned)
     cleaned = re.sub(r"\b20\d{2}Q[1-4]\b", " ", cleaned)
     cleaned = re.sub(r"\b20\d{2}-\d{2}-\d{2}\b", " ", cleaned)
     cleaned = re.sub(r"\bFI-0[1-8]\b", " ", cleaned)

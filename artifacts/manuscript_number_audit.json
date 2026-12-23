@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-23T09:44:52.466766+00:00",
+  "generated_utc": "2026-12-23T09:57:58.457885+00:00",
   "artifact_number_bank_size": 39627,
-  "total_tokens_checked": 1828,
-  "total_tokens_matched": 1828,
+  "total_tokens_checked": 1832,
+  "total_tokens_matched": 1832,
   "match_rate_pct": 100.0,
   "files": [
     {
       "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\manuscript.md",
-      "tokens_checked": 360,
-      "tokens_matched": 360,
+      "tokens_checked": 364,
+      "tokens_matched": 364,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
