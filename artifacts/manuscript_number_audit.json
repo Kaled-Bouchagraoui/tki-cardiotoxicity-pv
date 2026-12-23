@@ -1,0 +1,46 @@
+{
+  "generated_utc": "2026-12-22T21:32:25.741633+00:00",
+  "artifact_number_bank_size": 21363,
+  "total_tokens_checked": 692,
+  "total_tokens_matched": 691,
+  "match_rate_pct": 99.86,
+  "files": [
+    {
+      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\manuscript.md",
+      "tokens_checked": 273,
+      "tokens_matched": 272,
+      "unmatched_count": 1,
+      "unmatched_samples": [
+        "20.9"
+      ]
+    },
+    {
+      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table1_cohort_characteristics.md",
+      "tokens_checked": 46,
+      "tokens_matched": 46,
+      "unmatched_count": 0,
+      "unmatched_samples": []
+    },
+    {
+      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table2_primary_disproportionality.md",
+      "tokens_checked": 335,
+      "tokens_matched": 335,
+      "unmatched_count": 0,
+      "unmatched_samples": []
+    },
+    {
+      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table3_structural_comparability.md",
+      "tokens_checked": 29,
+      "tokens_matched": 29,
+      "unmatched_count": 0,
+      "unmatched_samples": []
+    },
+    {
+      "file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\manuscript\\tables\\table4_fault_injection.md",
+      "tokens_checked": 9,
+      "tokens_matched": 9,
+      "unmatched_count": 0,
+      "unmatched_samples": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "generated_utc": "2026-12-22T21:30:03.036023+00:00",
+  "window_label": "2023Q4-2026Q3 (12/12 quarters)",
+  "is_partial_window": false,
+  "verified_quarters": [
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "missing_quarters": [],
+  "quarter_checksums": {
+    "2023Q4": "7e6b72848ed670900eaf78d24983c845f077091f71ffa7b9c310d590faebac62",
+    "2024Q1": "12a086c473666c2c323c13ae82e0cf333ac2c8e63538ec5488054fcad5d5ae18",
+    "2024Q2": "5d4d58828916a3823ae12c97d64d2849723d964793e4d1e436d98833f72ff05b",
+    "2024Q3": "c13ce123e26e12d1533ebf494e482e7ae697d18b7169b9627f8b576a75111030",
+    "2024Q4": "3866a1ccc5b08fcbc35c333239efd651ca08fa861244ac90f73d46ca5b17ab59",
+    "2025Q1": "51c1dc440733fbbb0b6913b5382ce5b9a3510642a0c6bfd6239d26aa18346b69",
+    "2025Q2": "e731a72f1c85b79c5d86706d9f8708cc2f4cef75c0a9caac7c28074da02a9074",
+    "2025Q3": "a02b89ba6bc56e7c8c197f44389f1d3a816fe1bc2c1374b70a50dacf3d7012c3",
+    "2025Q4": "1a31e6fdedd7442ffb0cd9d0dc8d2d27ee738e5ee2da34e629d82e47f8d418b6",
+    "2026Q1": "ed36733361701ed5cf9bf240be4a360a765126e9ca06b3e5fd3fae7fe2ae5813",
+    "2026Q2": "90213500721ecaf976ee45d8ad04aa2dbb80861d93c87fef67ccaf515919bf2a",
+    "2026Q3": "8e08c7280389f3b18497646f267c0d1c74127cc19e0e2922be4808ef700b9d33"
+  },
+  "deduplication": {
+    "raw_demo_rows_sum": 4893575,
+    "deleted_all_distinct_caseids": 58402,
+    "demo_rows_excluded_by_deleted": 27088,
+    "cross_quarter_duplicates_removed": 641514,
+    "dedup_demo_rows": 4224973,
+    "dedup_parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\pooled_m2\\demo_dedup_all.parquet"
+  },
+  "outcome_total_cases_pooled": {
+    "primary_qt_tdp_broad": 8507,
+    "primary_qt_tdp_narrow": 8027,
+    "secondary_heart_failure_broad": 29873,
+    "secondary_heart_failure_narrow": 23735,
+    "secondary_arterial_occlusive_broad": 62344,
+    "secondary_arterial_occlusive_narrow": 23228,
+    "pos_ctrl_pleural_effusion": 10367,
+    "neg_ctrl_inguinal_hernia": 1099,
+    "neg_ctrl_appendicitis": 2222,
+    "neg_ctrl_carpal_tunnel": 2621,
+    "neg_ctrl_umbilical_hernia_eval": 905,
+    "neg_ctrl_lipoma_eval": 554
+  },
+  "retired_negative_control": "Hallux valgus (retired per D018: n=0 in 2026Q3)",
+  "software_version": {
+    "python": "3.12.10",
+    "python_full": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "duckdb": "2.0.1",
+    "pandas": "3.1.2",
+    "pyarrow": "27.0.0",
+    "scipy": "1.18.1",
+    "requests": "2.34.2",
+    "pytest": "9.2.0"
+  }
+}

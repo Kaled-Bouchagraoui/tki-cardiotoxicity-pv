@@ -1,0 +1,99 @@
+{
+  "generated_utc": "2026-12-22T21:30:48.372421+00:00",
+  "total_seeded_faults": 8,
+  "detected_faults": 8,
+  "false_negatives": 0,
+  "detection_rate_recall": 1.0,
+  "clean_control_runs": 8,
+  "clean_runs_flagged": 0,
+  "false_positive_rate": 0.0,
+  "scenarios": [
+    {
+      "fault_id": "FI-01",
+      "description": "1-byte corruption in raw archive/table copy",
+      "mitigated_detected": true,
+      "mitigated_response": "IntegrityError: SHA-256 mismatch for C:\\Users\\KALED.BOUCHAGRAOUI\\AppData\\Local\\Temp\\pytest-of-KA",
+      "unmitigated_distortion": {
+        "metric": "provenance_integrity",
+        "note": "Unverified corrupted input accepted"
+      }
+    },
+    {
+      "fault_id": "FI-02",
+      "description": "5 duplicated drug-event caseids retained without deduplication",
+      "mitigated_detected": true,
+      "mitigated_response": "Deduplication uniqueness guard rejects duplicate caseid (delta_N=5)",
+      "unmitigated_distortion": {
+        "delta_a": 5,
+        "delta_ror": 2.4444,
+        "delta_ror_pct": 50.0,
+        "delta_ic025": 0.52
+      }
+    },
+    {
+      "fault_id": "FI-03",
+      "description": "2 deleted caseids omitted from cumulative DELETE exclusion",
+      "mitigated_detected": true,
+      "mitigated_response": "Cumulative DELETE audit rejects retained deleted caseids",
+      "unmitigated_distortion": {
+        "delta_a": 2,
+        "delta_ror": 0.9778,
+        "delta_ic025": 0.2477
+      }
+    },
+    {
+      "fault_id": "FI-04",
+      "description": "50 concomitant (C) non-event rows misclassified as PS",
+      "mitigated_detected": true,
+      "mitigated_response": "Role distribution audit detects shifted PS/C counts",
+      "unmitigated_distortion": {
+        "delta_b": 50,
+        "delta_ror": -1.9246,
+        "delta_ror_pct": -39.37,
+        "delta_ic025": -0.5146
+      }
+    },
+    {
+      "fault_id": "FI-05",
+      "description": "Non-kinase ion channel hERG/KCNH2 routed to KLIFS kinase pipeline",
+      "mitigated_detected": true,
+      "mitigated_response": "StructuralRoutingError: KLIFS routing forbidden for non-kinase ion channel target 'KCNH2'. Route hERG/KC",
+      "unmitigated_distortion": {
+        "metric": "biological_validity",
+        "note": "Invalid non-kinase pocket mapping"
+      }
+    },
+    {
+      "fault_id": "FI-06",
+      "description": "Silent Haldane-Anscombe +0.5 substituted on double-zero cell (ponatinib/hallux valgus scale)",
+      "mitigated_detected": true,
+      "mitigated_response": "Unadjusted ROR kept None; HA ROR segregated and flagged zero_cell=True",
+      "unmitigated_distortion": {
+        "artifactual_ha_ror": 5976.33,
+        "noren_ic025": -10.32,
+        "note": "Silent substitution turns 0 observed events into ROR > 5900"
+      }
+    },
+    {
+      "fault_id": "FI-07",
+      "description": "Negative/NaN count injected into 2x2 contingency table",
+      "mitigated_detected": true,
+      "mitigated_response": "ContingencyTableError: Contingency cell 'a' must be >= 0, got -5",
+      "unmitigated_distortion": {
+        "metric": "undefined_math",
+        "note": "Negative/NaN cell produces invalid log/CI"
+      }
+    },
+    {
+      "fault_id": "FI-08",
+      "description": "Permuted residue/atom correspondence in Kabsch alignment before ligand transplantation",
+      "mitigated_detected": true,
+      "mitigated_response": "Correspondence RMSD jump detected (7.39 A vs 1.99e-15 A)",
+      "unmitigated_distortion": {
+        "delta_rmsd_A": 7.394,
+        "delta_clash_pairs": 0,
+        "note": "Misaligned transform shifts ligand centroid relative to pocket cavity"
+      }
+    }
+  ]
+}

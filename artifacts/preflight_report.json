@@ -1,0 +1,1385 @@
+{
+  "generated_utc": "2026-12-22T14:04:41.344571+00:00",
+  "faers": {
+    "page_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+    "accessed_utc": "2026-12-22T14:04:41.344571+00:00",
+    "page_status_code": 200,
+    "total_quarters_listed": 56,
+    "latest_5_quarters": [
+      {
+        "quarter": "2026Q3",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip"
+      },
+      {
+        "quarter": "2026Q2",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q2.zip"
+      },
+      {
+        "quarter": "2026Q1",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q1.zip"
+      },
+      {
+        "quarter": "2025Q4",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025Q4.zip"
+      },
+      {
+        "quarter": "2025Q3",
+        "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q3.zip"
+      }
+    ],
+    "latest_quarter_head": {
+      "quarter": "2026Q3",
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+      "status_code": 200,
+      "content_length": "0",
+      "last_modified": "Wed, 28 Oct 2026 20:28:53 GMT",
+      "etag": "639288161337115718",
+      "content_type": "application/zip"
+    },
+    "ok": true
+  },
+  "drugs": {
+    "imatinib": {
+      "name": "imatinib",
+      "accessed_utc": "2026-12-22T14:04:49.430119+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "282388",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=imatinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/imatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "cid": 5291,
+        "formula": "C29H31N7O",
+        "molecular_weight": "493.6",
+        "inchikey": "KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+        "synonyms_top12": [
+          "Imatinib",
+          "152459-95-5",
+          "Glamox",
+          "N-(4-Methyl-3-((4-(pyridin-3-yl)pyrimidin-2-yl)amino)phenyl)-4-((4-methylpiperazin-1-yl)methyl)benzamide",
+          "Imatinibum",
+          "BKJ8M8G5HI",
+          "4-[(4-methyl-1-piperazinyl)methyl]-N-[4-methyl-3-[[4-(3-pyridinyl)-2-pyrimidinyl]amino]phenyl]benzamide",
+          "NSC-743414",
+          "NSC-759854",
+          "N-(4-methyl-3-{[4-(pyridin-3-yl)pyrimidin-2-yl]amino}phenyl)-4-[(4-methylpiperazin-1-yl)methyl]benzamide",
+          "DTXSID3037125",
+          "CHEBI:45783"
+        ]
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=IMATINIB&limit=1",
+        "chembl_id": "CHEMBL941",
+        "pref_name": "IMATINIB",
+        "max_phase": "4.0",
+        "target_ic50_samples": {
+          "ABL1": {
+            "total_count": 72,
+            "target_chembl_id": "CHEMBL1862",
+            "samples": [
+              {
+                "value_nM": "38.0",
+                "pchembl_value": "7.42",
+                "assay_chembl_id": "CHEMBL846547",
+                "document_chembl_id": "CHEMBL1130562"
+              },
+              {
+                "value_nM": "38.0",
+                "pchembl_value": "7.42",
+                "assay_chembl_id": "CHEMBL882911",
+                "document_chembl_id": "CHEMBL1140446"
+              },
+              {
+                "value_nM": "40.0",
+                "pchembl_value": "7.40",
+                "assay_chembl_id": "CHEMBL888888",
+                "document_chembl_id": "CHEMBL1145434"
+              },
+              {
+                "value_nM": "470.0",
+                "pchembl_value": "6.33",
+                "assay_chembl_id": "CHEMBL892514",
+                "document_chembl_id": "CHEMBL1147914"
+              },
+              {
+                "value_nM": "1100.0",
+                "pchembl_value": "5.96",
+                "assay_chembl_id": "CHEMBL1022422",
+                "document_chembl_id": "CHEMBL1153406"
+              }
+            ]
+          },
+          "KDR": {
+            "total_count": 2,
+            "target_chembl_id": "CHEMBL279",
+            "samples": [
+              {
+                "value_nM": "25800.0",
+                "pchembl_value": "4.59",
+                "assay_chembl_id": "CHEMBL1022425",
+                "document_chembl_id": "CHEMBL1153406"
+              },
+              {
+                "value_nM": "27186.0",
+                "pchembl_value": "4.57",
+                "assay_chembl_id": "CHEMBL4012620",
+                "document_chembl_id": "CHEMBL4011618"
+              }
+            ]
+          },
+          "hERG": {
+            "total_count": 0,
+            "target_chembl_id": "CHEMBL240",
+            "samples": []
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22IMATINIB%22&limit=3",
+        "set_id": "0291eca5-7a1d-4a79-30be-252224d96509",
+        "effective_time": "20260908",
+        "brand_names": [
+          "Imatinib Mesylate"
+        ],
+        "substance_names": [
+          "IMATINIB MESYLATE"
+        ],
+        "has_boxed_warning": false,
+        "boxed_warning_excerpt": "",
+        "indications_excerpt": "1 INDICATIONS AND USAGE Imatinib mesylate is a kinase inhibitor indicated for the treatment of: \u2022 Newly diagnosed adult and pediatric patients with Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase ( 1.1 ) \u2022 Patients with Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in blast crisis (BC), accelerated phase (AP), or in chronic phase (CP) afte"
+      }
+    },
+    "dasatinib": {
+      "name": "dasatinib",
+      "accessed_utc": "2026-12-22T14:06:28.012634+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "475342",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=dasatinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "cid": 3062316,
+        "formula": "C22H26ClN7O2S",
+        "molecular_weight": "488.0",
+        "inchikey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+        "synonyms_top12": [
+          "Dasatinib",
+          "302962-49-8",
+          "Sprycel",
+          "BMS-354825",
+          "Dasatinib anhydrous",
+          "Dasatinib (anhydrous)",
+          "BMS354825",
+          "N-(2-chloro-6-methylphenyl)-2-[[6-[4-(2-hydroxyethyl)piperazin-1-yl]-2-methylpyrimidin-4-yl]amino]-1,3-thiazole-5-carboxamide",
+          "BMS 354825",
+          "dasatinibum",
+          "anh. dasatinib",
+          "N-(2-CHLORO-6-METHYLPHENYL)-2-({6-[4-(2-HYDROXYETHYL)PIPERAZIN-1-YL]-2-METHYLPYRIMIDIN-4-YL}AMINO)-1,3-THIAZOLE-5-CARBOXAMIDE"
+        ]
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=DASATINIB&limit=1",
+        "accessed_utc": "2026-12-22T14:12:26.353815+00:00",
+        "chembl_id": "CHEMBL5416410",
+        "pref_name": "DASATINIB",
+        "max_phase": "4.0",
+        "target_ic50_samples": {
+          "ABL1": {
+            "total_count": 29,
+            "target_chembl_id": "CHEMBL1862",
+            "samples": [
+              {
+                "value_nM": "4.2",
+                "pchembl_value": "8.38",
+                "assay_chembl_id": "CHEMBL901542",
+                "document_chembl_id": "CHEMBL1138257"
+              },
+              {
+                "value_nM": "14.0",
+                "pchembl_value": "7.85",
+                "assay_chembl_id": "CHEMBL924604",
+                "document_chembl_id": "CHEMBL1147060"
+              },
+              {
+                "value_nM": "3.1",
+                "pchembl_value": "8.51",
+                "assay_chembl_id": "CHEMBL1110562",
+                "document_chembl_id": "CHEMBL1155389"
+              },
+              {
+                "value_nM": "1648.0",
+                "pchembl_value": "5.78",
+                "assay_chembl_id": "CHEMBL1244573",
+                "document_chembl_id": "CHEMBL1240341"
+              },
+              {
+                "value_nM": "0.17",
+                "pchembl_value": "9.77",
+                "assay_chembl_id": "CHEMBL2320765",
+                "document_chembl_id": "CHEMBL2311339"
+              }
+            ]
+          },
+          "KDR": {
+            "total_count": 1,
+            "target_chembl_id": "CHEMBL279",
+            "samples": [
+              {
+                "value_nM": "2360.0",
+                "pchembl_value": "5.63",
+                "assay_chembl_id": "CHEMBL1022373",
+                "document_chembl_id": "CHEMBL1153429"
+              }
+            ]
+          },
+          "hERG": {
+            "total_count": 4,
+            "target_chembl_id": "CHEMBL240",
+            "samples": [
+              {
+                "value_nM": "50118.72",
+                "pchembl_value": "4.30",
+                "assay_chembl_id": "CHEMBL3430694",
+                "document_chembl_id": "CHEMBL3430320"
+              },
+              {
+                "value_nM": "50118.72",
+                "pchembl_value": "4.30",
+                "assay_chembl_id": "CHEMBL3430726",
+                "document_chembl_id": "CHEMBL3430320"
+              },
+              {
+                "value_nM": "15848.93",
+                "pchembl_value": "4.80",
+                "assay_chembl_id": "CHEMBL3430325",
+                "document_chembl_id": "CHEMBL3430320"
+              },
+              {
+                "value_nM": "14300.0",
+                "pchembl_value": "4.84",
+                "assay_chembl_id": "CHEMBL4807667",
+                "document_chembl_id": "CHEMBL4806967"
+              }
+            ]
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22DASATINIB%22&limit=3",
+        "set_id": "02b04c6f-4ea5-4fcb-bf6d-2631d5ab31e4",
+        "effective_time": "20260305",
+        "brand_names": [
+          "Dasatinib"
+        ],
+        "substance_names": [
+          "DASATINIB"
+        ],
+        "has_boxed_warning": false,
+        "boxed_warning_excerpt": "",
+        "indications_excerpt": "1 INDICATIONS AND USAGE Dasatinib tablets are indicated for the treatment of adult patients with newly diagnosed Philadelphia chromosome-positive (Ph+) chronic myeloid leukemia (CML) in chronic phase. chronic, accelerated, or myeloid or lymphoid blast phase Ph+ CML with resistance or intolerance to prior therapy including imatinib. Philadelphia chromosome-positive acute lymphoblastic leukemia (Ph+"
+      },
+      "chembl_parent": {
+        "chembl_id": "CHEMBL1421",
+        "pref_name": "DASATINIB ANHYDROUS",
+        "max_phase": "4.0",
+        "note": "Canonical parent molecule of CHEMBL5416410",
+        "target_ic50_samples": {
+          "ABL1": {
+            "total_count": 35,
+            "target_chembl_id": "CHEMBL1862",
+            "samples": [
+              {
+                "value_nM": "1.1",
+                "pchembl_value": "8.96",
+                "assay_chembl_id": "CHEMBL5680953",
+                "document_chembl_id": "CHEMBL5678804"
+              },
+              {
+                "value_nM": "0.7",
+                "pchembl_value": "9.15",
+                "assay_chembl_id": "CHEMBL5680954",
+                "document_chembl_id": "CHEMBL5678804"
+              },
+              {
+                "value_nM": "0.5",
+                "pchembl_value": "9.30",
+                "assay_chembl_id": "CHEMBL5680957",
+                "document_chembl_id": "CHEMBL5678804"
+              },
+              {
+                "value_nM": "1.1",
+                "pchembl_value": "8.96",
+                "assay_chembl_id": "CHEMBL5681148",
+                "document_chembl_id": "CHEMBL5678804"
+              },
+              {
+                "value_nM": "1.0",
+                "pchembl_value": "9.00",
+                "assay_chembl_id": "CHEMBL5681149",
+                "document_chembl_id": "CHEMBL5678804"
+              }
+            ]
+          },
+          "KDR": {
+            "total_count": 0,
+            "target_chembl_id": "CHEMBL279",
+            "samples": []
+          },
+          "hERG": {
+            "total_count": 0,
+            "target_chembl_id": "CHEMBL240",
+            "samples": []
+          }
+        }
+      }
+    },
+    "nilotinib": {
+      "name": "nilotinib",
+      "accessed_utc": "2026-12-22T14:07:14.509414+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "662281",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=nilotinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nilotinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "cid": 644241,
+        "formula": "C28H22F3N7O",
+        "molecular_weight": "529.5",
+        "inchikey": "HHZIURLSWUIHRB-UHFFFAOYSA-N",
+        "synonyms_top12": [
+          "Nilotinib",
+          "641571-10-0",
+          "AMN 107",
+          "AMN-107",
+          "nilotinibum",
+          "4-Methyl-3-((4-(3-pyridinyl)-2-pyrimidinyl)amino)-N-(5-(4-methyl-1H-imidazol-1-yl)-3-(trifluoromethyl)phenyl)benzamide",
+          "Danziten",
+          "NSC-747599",
+          "4-methyl-N-[3-(4-methylimidazol-1-yl)-5-(trifluoromethyl)phenyl]-3-[(4-pyridin-3-ylpyrimidin-2-yl)amino]benzamide",
+          "AMN 107 Base",
+          "DTXSID5042663",
+          "F41401512X"
+        ]
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=NILOTINIB&limit=1",
+        "accessed_utc": "2026-12-22T14:12:33.186383+00:00",
+        "chembl_id": "CHEMBL255863",
+        "pref_name": "NILOTINIB",
+        "max_phase": "4.0",
+        "target_ic50_samples": {
+          "ABL1": {
+            "total_count": 52,
+            "target_chembl_id": "CHEMBL1862",
+            "samples": [
+              {
+                "value_nM": "38.0",
+                "pchembl_value": "7.42",
+                "assay_chembl_id": "CHEMBL1110556",
+                "document_chembl_id": "CHEMBL1155389"
+              },
+              {
+                "value_nM": "29.9",
+                "pchembl_value": "7.52",
+                "assay_chembl_id": "CHEMBL2320765",
+                "document_chembl_id": "CHEMBL2311339"
+              },
+              {
+                "value_nM": "12.8",
+                "pchembl_value": "7.89",
+                "assay_chembl_id": "CHEMBL2320766",
+                "document_chembl_id": "CHEMBL2311339"
+              },
+              {
+                "value_nM": "15.8",
+                "pchembl_value": "7.80",
+                "assay_chembl_id": "CHEMBL2320767",
+                "document_chembl_id": "CHEMBL2311339"
+              },
+              {
+                "value_nM": "24.2",
+                "pchembl_value": "7.62",
+                "assay_chembl_id": "CHEMBL2320769",
+                "document_chembl_id": "CHEMBL2311339"
+              }
+            ]
+          },
+          "KDR": {
+            "total_count": 0,
+            "target_chembl_id": "CHEMBL279",
+            "samples": []
+          },
+          "hERG": {
+            "total_count": 3,
+            "target_chembl_id": "CHEMBL240",
+            "samples": [
+              {
+                "value_nM": "63095.73",
+                "pchembl_value": "4.20",
+                "assay_chembl_id": "CHEMBL3430710",
+                "document_chembl_id": "CHEMBL3430320"
+              },
+              {
+                "value_nM": "125.89",
+                "pchembl_value": "6.90",
+                "assay_chembl_id": "CHEMBL3430341",
+                "document_chembl_id": "CHEMBL3430320"
+              },
+              {
+                "value_nM": "450.0",
+                "pchembl_value": "6.35",
+                "assay_chembl_id": "CHEMBL4605649",
+                "document_chembl_id": "CHEMBL4602709"
+              }
+            ]
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22NILOTINIB%22&limit=3",
+        "set_id": "13b46e09-62d2-4ce9-b3c0-deafcb1f1842",
+        "effective_time": "20251120",
+        "brand_names": [
+          "nilotinib"
+        ],
+        "substance_names": [
+          "NILOTINIB"
+        ],
+        "has_boxed_warning": true,
+        "boxed_warning_excerpt": "WARNING: QT PROLONGATION and SUDDEN DEATHS Nilotinib prolongs the QT interval. Prior to nilotinib administration and periodically, monitor for hypokalemia or hypomagnesemia and correct deficiencies [ see Warnings and Precautions (5.2) ] . Obtain ECGs to monitor the QTc at baseline, seven days after initiation, and periodically thereafter, and following any dose adjustments [ see Warnings and Preca",
+        "indications_excerpt": "1 INDICATIONS AND USAGE Nilotinib capsules are a kinase inhibitor indicated for the treatment of: Adult and pediatric patients greater than or equal to 1 year of age with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase. ( 1.1 ) Adult patients with chronic phase (CP) and accelerated phase (AP) Ph+ CML resistant to or intolerant to prior therapy t"
+      }
+    },
+    "ponatinib": {
+      "name": "ponatinib",
+      "accessed_utc": "2026-12-22T14:07:59.216559+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "1364347",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=ponatinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ponatinib/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+        "cid": 24826799,
+        "formula": "C29H27F3N6O",
+        "molecular_weight": "532.6",
+        "inchikey": "PHXJVRSECIGDHY-UHFFFAOYSA-N",
+        "synonyms_top12": [
+          "PONATINIB",
+          "943319-70-8",
+          "AP24534",
+          "AP 24534",
+          "AP-24534",
+          "ponatinibum",
+          "4340891KFS",
+          "3-(2-imidazo[1,2-b]pyridazin-3-ylethynyl)-4-methyl-N-[4-[(4-methylpiperazin-1-yl)methyl]-3-(trifluoromethyl)phenyl]benzamide",
+          "CHEBI:78543",
+          "DTXSID50241426",
+          "3-(2-{imidazo[1,2-b]pyridazin-3-yl}ethynyl)-4-methyl-N-{4-[(4-methylpiperazin-1-yl)methyl]-3-(trifluoromethyl)phenyl}benzamide",
+          "3-[2-(imidazo[1,2-b]pyridazin-3-yl)ethynyl]-4-methyl-n-{4-[(4-methylpiperazin-1-yl)methyl]-3-(trifluoromethyl)phenyl}benzamide"
+        ]
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=PONATINIB&limit=1",
+        "chembl_id": "CHEMBL1171837",
+        "pref_name": "PONATINIB",
+        "max_phase": "4.0",
+        "target_ic50_samples": {
+          "ABL1": {
+            "total_count": 37,
+            "target_chembl_id": "CHEMBL1862",
+            "samples": [
+              {
+                "value_nM": "8.6",
+                "pchembl_value": "8.07",
+                "assay_chembl_id": "CHEMBL1176860",
+                "document_chembl_id": "CHEMBL1177713"
+              },
+              {
+                "value_nM": "40.0",
+                "pchembl_value": "7.40",
+                "assay_chembl_id": "CHEMBL1176861",
+                "document_chembl_id": "CHEMBL1177713"
+              },
+              {
+                "value_nM": "0.37",
+                "pchembl_value": "9.43",
+                "assay_chembl_id": "CHEMBL1176866",
+                "document_chembl_id": "CHEMBL1177713"
+              },
+              {
+                "value_nM": "2.0",
+                "pchembl_value": "8.70",
+                "assay_chembl_id": "CHEMBL1176867",
+                "document_chembl_id": "CHEMBL1177713"
+              },
+              {
+                "value_nM": "40.0",
+                "pchembl_value": "7.40",
+                "assay_chembl_id": "CHEMBL1787641",
+                "document_chembl_id": "CHEMBL1781971"
+              }
+            ]
+          },
+          "KDR": {
+            "total_count": 8,
+            "target_chembl_id": "CHEMBL279",
+            "samples": [
+              {
+                "value_nM": "4.3",
+                "pchembl_value": "8.37",
+                "assay_chembl_id": "CHEMBL3291812",
+                "document_chembl_id": "CHEMBL3286177"
+              },
+              {
+                "value_nM": "1.7",
+                "pchembl_value": "8.77",
+                "assay_chembl_id": "CHEMBL3372486",
+                "document_chembl_id": "CHEMBL3352320"
+              },
+              {
+                "value_nM": "1.5",
+                "pchembl_value": "8.82",
+                "assay_chembl_id": "CHEMBL3998350",
+                "document_chembl_id": "CHEMBL3997770"
+              },
+              {
+                "value_nM": "3.7",
+                "pchembl_value": "8.43",
+                "assay_chembl_id": "CHEMBL4002764",
+                "document_chembl_id": "CHEMBL4002548"
+              },
+              {
+                "value_nM": "2.1",
+                "pchembl_value": "8.68",
+                "assay_chembl_id": "CHEMBL4054279",
+                "document_chembl_id": "CHEMBL4052632"
+              }
+            ]
+          },
+          "hERG": {
+            "total_count": 2,
+            "target_chembl_id": "CHEMBL240",
+            "samples": [
+              {
+                "value_nM": "770.0",
+                "pchembl_value": "6.11",
+                "assay_chembl_id": "CHEMBL4605649",
+                "document_chembl_id": "CHEMBL4602709"
+              },
+              {
+                "value_nM": "8000.0",
+                "pchembl_value": "5.10",
+                "assay_chembl_id": "CHEMBL5039672",
+                "document_chembl_id": "CHEMBL5038588"
+              }
+            ]
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22PONATINIB%22&limit=3",
+        "set_id": "16d804b6-4957-43ee-b18c-3b36ec37c5ac",
+        "effective_time": "20260814",
+        "brand_names": [
+          "Iclusig"
+        ],
+        "substance_names": [
+          "PONATINIB HYDROCHLORIDE"
+        ],
+        "has_boxed_warning": true,
+        "boxed_warning_excerpt": "WARNING: ARTERIAL OCCLUSIVE EVENTS, VENOUS THROMBOEMBOLIC EVENTS, HEART FAILURE, and HEPATOTOXICITY WARNING: ARTERIAL OCCLUSIVE EVENTS, VENOUS THROMBOEMBOLIC EVENTS, HEART FAILURE, and HEPATOTOXICITY See full prescribing information for complete boxed warning. Arterial occlusive events (AOEs), including fatalities, have occurred in ICLUSIG-treated patients. AOEs included fatal myocardial infarctio",
+        "indications_excerpt": "1 INDICATIONS AND USAGE ICLUSIG \u00ae is indicated for the treatment of adult patients with: Philadelphia Chromosome-Positive Acute Lymphoblastic Leukemia (Ph+ ALL) Newly diagnosed Ph+ ALL in combination with chemotherapy. This indication is approved under accelerated approval based on minimal residual disease (MRD)-negative complete remission (CR) at the end of induction [see Clinical Studies (14) ] "
+      }
+    }
+  },
+  "structures": {
+    "route_a_kinases": {
+      "ABL1": {
+        "hgnc": "ABL1",
+        "uniprot": "P00519",
+        "klifs_eligible": true,
+        "klifs": {
+          "ok": true,
+          "url": "https://klifs.net/api/kinase_ID?kinase_name=ABL1&species=Human",
+          "kinase_ID": 392,
+          "name": "ABL1",
+          "family": "Abl",
+          "group": "TK",
+          "uniprot": "P00519",
+          "pocket_len": 85,
+          "structure_count": 165,
+          "sample_pdbs": [
+            "1opl",
+            "2e2b",
+            "2f4j",
+            "2fo0",
+            "2g1t",
+            "2g2f",
+            "2g2h",
+            "2g2i",
+            "2gqg",
+            "2hiw"
+          ]
+        },
+        "rcsb_search": {
+          "ok": true,
+          "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+          "total_count": 87,
+          "recent_pdb_ids": [
+            "9YU9",
+            "9YUB",
+            "9KS5",
+            "8SSN",
+            "8I7S"
+          ],
+          "accessed_utc": "2026-12-22T14:09:11.770636+00:00"
+        },
+        "rcsb_representatives": [
+          {
+            "pdb_id": "1IEP",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/1IEP",
+            "title": "CRYSTAL STRUCTURE OF THE C-ABL KINASE DOMAIN IN COMPLEX WITH STI-571.",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.1,
+            "deposition_date": "2001-04-10T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 4710
+          },
+          {
+            "pdb_id": "2GQG",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/2GQG",
+            "title": "X-ray Crystal Structure of Dasatinib (BMS-354825) Bound to Activated ABL Kinase Domain",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.4,
+            "deposition_date": "2006-04-20T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 4895
+          },
+          {
+            "pdb_id": "3CS9",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/3CS9",
+            "title": "Human ABL kinase in complex with nilotinib",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.21,
+            "deposition_date": "2008-04-09T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 8696
+          },
+          {
+            "pdb_id": "3OXZ",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/3OXZ",
+            "title": "Crystal structure of ABL kinase domain bound with a DFG-out inhibitor AP24534",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.2,
+            "deposition_date": "2010-09-22T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 2280
+          }
+        ],
+        "alphafold_db": {
+          "ok": true,
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/P00519",
+          "entry_id": "AF-P00519-F1",
+          "latest_version": 6,
+          "model_created_date": "2025-08-01T00:00:00Z",
+          "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.cif",
+          "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-model_v6.pdb",
+          "pae_doc_url": "https://alphafold.ebi.ac.uk/files/AF-P00519-F1-predicted_aligned_error_v6.json",
+          "global_metric_value_plddt": 63.38,
+          "sequence_length": 1130
+        }
+      },
+      "KDR": {
+        "hgnc": "KDR",
+        "uniprot": "P35968",
+        "klifs_eligible": true,
+        "klifs": {
+          "ok": true,
+          "url": "https://klifs.net/api/kinase_ID?kinase_name=KDR&species=Human",
+          "kinase_ID": 485,
+          "name": "KDR",
+          "family": "VEGFR",
+          "group": "TK",
+          "uniprot": "P35968",
+          "pocket_len": 85,
+          "structure_count": 63,
+          "sample_pdbs": [
+            "1vr2",
+            "1y6a",
+            "1y6b",
+            "1ywn",
+            "2oh4",
+            "2p2h",
+            "2p2i",
+            "2qu5",
+            "2qu6",
+            "2rl5"
+          ]
+        },
+        "rcsb_search": {
+          "ok": true,
+          "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+          "total_count": 54,
+          "recent_pdb_ids": [
+            "6XVJ",
+            "6XVK",
+            "6GQO",
+            "6GQP",
+            "6GQQ"
+          ],
+          "accessed_utc": "2026-12-22T14:09:30.621288+00:00"
+        },
+        "rcsb_representatives": [
+          {
+            "pdb_id": "3WZE",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/3WZE",
+            "title": "KDR in complex with ligand sorafenib",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 1.9,
+            "deposition_date": "2014-09-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 2587
+          },
+          {
+            "pdb_id": "4ASD",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/4ASD",
+            "title": "Crystal Structure of VEGFR2 (Juxtamembrane and Kinase Domains) in Complex with SORAFENIB (BAY 43-9006)",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 2.03,
+            "deposition_date": "2012-04-30T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 2838
+          },
+          {
+            "pdb_id": "3VHE",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/3VHE",
+            "title": "Crystal structure of human VEGFR2 kinase domain with a novel pyrrolopyrimidine inhibitor.",
+            "method": "X-RAY DIFFRACTION",
+            "resolution_A": 1.55,
+            "deposition_date": "2011-08-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 2929
+          }
+        ],
+        "alphafold_db": {
+          "ok": true,
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/P35968",
+          "entry_id": "AF-P35968-F1",
+          "latest_version": 6,
+          "model_created_date": "2025-08-01T00:00:00Z",
+          "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-model_v6.cif",
+          "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-model_v6.pdb",
+          "pae_doc_url": "https://alphafold.ebi.ac.uk/files/AF-P35968-F1-predicted_aligned_error_v6.json",
+          "global_metric_value_plddt": 71.12,
+          "sequence_length": 1356
+        }
+      }
+    },
+    "route_b_herg_non_kinase": {
+      "KCNH2": {
+        "hgnc": "KCNH2",
+        "common_name": "hERG",
+        "uniprot": "Q12809",
+        "klifs_eligible": false,
+        "klifs_routing_note": "EXPLICITLY_EXCLUDED: KCNH2/hERG is a voltage-gated potassium ion channel, not a protein kinase.",
+        "rcsb_search": {
+          "ok": true,
+          "url": "https://search.rcsb.org/rcsbsearch/v2/query",
+          "total_count": 23,
+          "recent_pdb_ids": [
+            "9CHP",
+            "9CHQ",
+            "9CHR",
+            "9CHS",
+            "8ZYN",
+            "8ZYO",
+            "8ZYP",
+            "8ZYQ",
+            "8IO4",
+            "8IO5"
+          ],
+          "accessed_utc": "2026-12-22T14:09:33.417419+00:00"
+        },
+        "rcsb_representatives": [
+          {
+            "pdb_id": "5VA1",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/5VA1",
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 3.7,
+            "deposition_date": "2017-03-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 4407
+          },
+          {
+            "pdb_id": "5VA2",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/5VA2",
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 3.8,
+            "deposition_date": "2017-03-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 4394
+          },
+          {
+            "pdb_id": "5VA3",
+            "ok": true,
+            "url": "https://data.rcsb.org/rest/v1/core/entry/5VA3",
+            "title": "Cryo-EM structure of the human ether-a-go-go related K+ channel",
+            "method": "ELECTRON MICROSCOPY",
+            "resolution_A": 4.0,
+            "deposition_date": "2017-03-24T00:00:00.000+00:00",
+            "polymer_entity_count": 1,
+            "deposited_atom_count": 4400
+          }
+        ],
+        "alphafold_db": {
+          "ok": true,
+          "url": "https://alphafold.ebi.ac.uk/api/prediction/Q12809",
+          "entry_id": "AF-Q12809-F1",
+          "latest_version": 6,
+          "model_created_date": "2025-08-01T00:00:00Z",
+          "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q12809-F1-model_v6.cif",
+          "global_metric_value_plddt": 62.75,
+          "sequence_length": 1159,
+          "stoichiometry_note": "Monomeric predicted chain only; does not represent functional hERG homotetramer."
+        }
+      }
+    }
+  },
+  "literature": {
+    "readus_pv_2024": {
+      "ok": true,
+      "query": "READUS-PV[Title/Abstract] AND \"Drug Safety\"[Journal]",
+      "count": 3,
+      "items": [
+        {
+          "pmid": "42486961",
+          "doi": "10.1007/s40264-026-01705-2",
+          "title": "Challenges and Opportunities for Signal Detection During Public Health Emergencies: An Historical Re-evaluation of the Disproportionality Analysis of the ADR Reporting of Anti-COVID-19 Monoclonal Antibodies in Vigibase.",
+          "journal": "Drug safety",
+          "pubdate": "2026 Dec",
+          "volume": "49",
+          "issue": "12",
+          "pages": "1625-1637",
+          "authors": [
+            "Luxi N",
+            "Bellitto C",
+            "Ciccimarra F",
+            "Scapini F",
+            "Arzenton E",
+            "Maccarrone F"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42486961/"
+        },
+        {
+          "pmid": "38720115",
+          "doi": "10.1007/s40264-024-01441-5",
+          "title": "Not Just Another Reporting Guideline? Here's Why READUS-PV is a Major Step Forward.",
+          "journal": "Drug safety",
+          "pubdate": "2024 Jun",
+          "volume": "47",
+          "issue": "6",
+          "pages": "571-573",
+          "authors": [
+            "Loke YK"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38720115/"
+        },
+        {
+          "pmid": "38713347",
+          "doi": "10.1007/s40264-024-01423-7",
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration.",
+          "journal": "Drug safety",
+          "pubdate": "2024 Jun",
+          "volume": "47",
+          "issue": "6",
+          "pages": "585-599",
+          "authors": [
+            "Fusaroli M",
+            "Salvo F",
+            "Begaud B",
+            "AlShammari TM",
+            "Bate A",
+            "Battini V"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38713347/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:31.798632+00:00"
+    },
+    "noren_2013": {
+      "ok": true,
+      "query": "Noren[Author] AND \"shrinkage observed-to-expected\"[Title/Abstract]",
+      "count": 2,
+      "items": [
+        {
+          "pmid": "21705438",
+          "doi": "10.1177/0962280211403604",
+          "title": "Shrinkage observed-to-expected ratios for robust and transparent large-scale pattern discovery.",
+          "journal": "Statistical methods in medical research",
+          "pubdate": "2013 Feb",
+          "volume": "22",
+          "issue": "1",
+          "pages": "57-69",
+          "authors": [
+            "Nor\u00e9n GN",
+            "Hopstadius J",
+            "Bate A"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21705438/"
+        },
+        {
+          "pmid": "18344185",
+          "doi": "10.1002/sim.3247",
+          "title": "A statistical methodology for drug-drug interaction surveillance.",
+          "journal": "Statistics in medicine",
+          "pubdate": "2008 Jul 20",
+          "volume": "27",
+          "issue": "16",
+          "pages": "3057-70",
+          "authors": [
+            "Nor\u00e9n GN",
+            "Sundberg R",
+            "Bate A",
+            "Edwards IR"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18344185/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:34.376176+00:00"
+    },
+    "evans_2001": {
+      "ok": true,
+      "query": "Evans[Author] AND \"proportional reporting ratios\"[Title/Abstract] AND 2001[DP]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "11828828",
+          "doi": "10.1002/pds.677",
+          "title": "Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports.",
+          "journal": "Pharmacoepidemiology and drug safety",
+          "pubdate": "2001 Oct-Nov",
+          "volume": "10",
+          "issue": "6",
+          "pages": "483-6",
+          "authors": [
+            "Evans SJ",
+            "Waller PC",
+            "Davis S"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11828828/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:38.787911+00:00"
+    },
+    "rothman_2004": {
+      "ok": true,
+      "query": "Rothman[Author] AND \"reporting odds ratio\"[Title/Abstract] AND 2004[DP]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "15317031",
+          "doi": "10.1002/pds.1001",
+          "title": "The reporting odds ratio and its advantages over the proportional reporting ratio.",
+          "journal": "Pharmacoepidemiology and drug safety",
+          "pubdate": "2004 Aug",
+          "volume": "13",
+          "issue": "8",
+          "pages": "519-23",
+          "authors": [
+            "Rothman KJ",
+            "Lanes S",
+            "Sacks ST"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15317031/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:43.535784+00:00"
+    },
+    "klifs_2021": {
+      "ok": true,
+      "query": "Kanev[Author] AND KLIFS[Title] AND 2021[DP]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "33084889",
+          "doi": "10.1093/nar/gkaa895",
+          "title": "KLIFS: an overhaul after the first 5 years of supporting kinase research.",
+          "journal": "Nucleic acids research",
+          "pubdate": "2021 Jan 8",
+          "volume": "49",
+          "issue": "D1",
+          "pages": "D562-D569",
+          "authors": [
+            "Kanev GK",
+            "de Graaf C",
+            "Westerman BA",
+            "de Esch IJP",
+            "Kooistra AJ"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33084889/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:47.026060+00:00"
+    },
+    "afdb_2024": {
+      "ok": true,
+      "query": "Varadi[Author] AND \"AlphaFold Protein Structure Database\"[Title] AND 2024[DP]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "37933859",
+          "doi": "10.1093/nar/gkad1011",
+          "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences.",
+          "journal": "Nucleic acids research",
+          "pubdate": "2024 Jan 5",
+          "volume": "52",
+          "issue": "D1",
+          "pages": "D368-D375",
+          "authors": [
+            "Varadi M",
+            "Bertoni D",
+            "Magana P",
+            "Paramval U",
+            "Pidruchna I",
+            "Radhakrishnan M"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37933859/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:10:55.530734+00:00"
+    },
+    "herg_cryoem_2017": {
+      "ok": true,
+      "query": "Wang[Author] AND MacKinnon[Author] AND \"hERG\"[Title] AND 2017[DP]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "28431243",
+          "doi": "10.1016/j.cell.2017.03.048",
+          "title": "Cryo-EM Structure of the Open Human Ether-\u00e0-go-go-Related K(+) Channel hERG.",
+          "journal": "Cell",
+          "pubdate": "2017 Apr 20",
+          "volume": "169",
+          "issue": "3",
+          "pages": "422-430.e10",
+          "authors": [
+            "Wang W",
+            "MacKinnon R"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28431243/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:11:00.009804+00:00"
+    },
+    "bate_1998": {
+      "ok": true,
+      "query": "Bate[Author] AND 1998[DP] AND \"Bayesian neural network\"[Title]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "9696956",
+          "doi": "10.1007/s002280050466",
+          "title": "A Bayesian neural network method for adverse drug reaction signal generation.",
+          "journal": "European journal of clinical pharmacology",
+          "pubdate": "1998 Jun",
+          "volume": "54",
+          "issue": "4",
+          "pages": "315-21",
+          "authors": [
+            "Bate A",
+            "Lindquist M",
+            "Edwards IR",
+            "Olsson S",
+            "Orre R",
+            "Lansner A"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9696956/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:12:53.360018+00:00"
+    },
+    "tki_cardiotoxicity_review": {
+      "ok": true,
+      "query": "\"tyrosine kinase inhibitors\"[Title] AND cardiotoxicity[Title] AND (\"nilotinib\"[Title/Abstract] OR \"ponatinib\"[Title/Abstract]) AND review[PT]",
+      "count": 2,
+      "items": [
+        {
+          "pmid": "32470534",
+          "doi": "10.1016/j.ijcard.2020.05.077",
+          "title": "Cardiotoxicity of the BCR-ABL1 tyrosine kinase inhibitors: Emphasis on ponatinib.",
+          "journal": "International journal of cardiology",
+          "pubdate": "2020 Oct 1",
+          "volume": "316",
+          "issue": "",
+          "pages": "214-221",
+          "authors": [
+            "Singh AP",
+            "Umbarkar P",
+            "Tousif S",
+            "Lal H"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32470534/"
+        },
+        {
+          "pmid": "19734999",
+          "doi": "10.1080/02841860903229124",
+          "title": "Cardiotoxicity induced by tyrosine kinase inhibitors.",
+          "journal": "Acta oncologica (Stockholm, Sweden)",
+          "pubdate": "2009",
+          "volume": "48",
+          "issue": "7",
+          "pages": "964-70",
+          "authors": [
+            "Orphanos GS",
+            "Ioannidis GN",
+            "Ardavanis AG"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19734999/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:11:06.472435+00:00"
+    },
+    "cioms_wg14_crossref": {
+      "ok": true,
+      "query": "CIOMS Working Group XIV artificial intelligence pharmacovigilance",
+      "items": [
+        {
+          "doi": "10.56759/cdob6397",
+          "title": "Artificial Intelligence in Pharmacovigilance",
+          "container_title": null,
+          "published": [
+            [
+              2025,
+              12,
+              2
+            ]
+          ],
+          "authors": [
+            ""
+          ],
+          "url": "https://doi.org/10.56759/cdob6397"
+        },
+        {
+          "doi": "10.1002/0470853093.ch25",
+          "title": "CIOMS Working Groups and their Contribution to Pharmacovigilance",
+          "container_title": "Pharmacovigilance",
+          "published": [
+            [
+              2002,
+              7,
+              30
+            ]
+          ],
+          "authors": [
+            "Roden, Sue"
+          ],
+          "url": "https://doi.org/10.1002/0470853093.ch25"
+        },
+        {
+          "doi": "10.56759/gjej7050",
+          "title": "CIOMS Cumulative Pharmacovigilance Glossary",
+          "container_title": null,
+          "published": [
+            [
+              2021,
+              3,
+              25
+            ]
+          ],
+          "authors": [
+            ""
+          ],
+          "url": "https://doi.org/10.56759/gjej7050"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:11:25.216512+00:00"
+    },
+    "afdb_v6_news": {
+      "ok": true,
+      "query": "\"AlphaFold\"[Title] AND \"v6\"[Title/Abstract]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "43224529",
+          "doi": "10.1186/s13321-026-01285-4",
+          "title": "Analysis of structural errors in the AlphaFold DB v4 and v6\ufeff.",
+          "journal": "Journal of cheminformatics",
+          "pubdate": "2026 Sep 18",
+          "volume": "18",
+          "issue": "1",
+          "pages": "",
+          "authors": [
+            "Bohu\u0161 L",
+            "Svoboda T",
+            "Schindler O"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224529/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:11:28.865586+00:00"
+    },
+    "readus_pv_statement_2024": {
+      "ok": true,
+      "query": "Fusaroli[Author] AND \"READUS-PV\"[Title] AND 2024[DP]",
+      "count": 3,
+      "items": [
+        {
+          "pmid": "39664518",
+          "doi": "10.3389/fphar.2024.1488725",
+          "title": "The reporting of disproportionality analysis in pharmacovigilance: spotlight on the READUS-PV guideline.",
+          "journal": "Frontiers in pharmacology",
+          "pubdate": "2024",
+          "volume": "15",
+          "issue": "",
+          "pages": "1488725",
+          "authors": [
+            "Fusaroli M",
+            "Salvo F",
+            "Khouri C",
+            "Raschi E"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39664518/"
+        },
+        {
+          "pmid": "38713347",
+          "doi": "10.1007/s40264-024-01423-7",
+          "title": "The REporting of A Disproportionality Analysis for DrUg Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Explanation and Elaboration.",
+          "journal": "Drug safety",
+          "pubdate": "2024 Jun",
+          "volume": "47",
+          "issue": "6",
+          "pages": "585-599",
+          "authors": [
+            "Fusaroli M",
+            "Salvo F",
+            "Begaud B",
+            "AlShammari TM",
+            "Bate A",
+            "Battini V"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38713347/"
+        },
+        {
+          "pmid": "38713346",
+          "doi": "10.1007/s40264-024-01421-9",
+          "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement.",
+          "journal": "Drug safety",
+          "pubdate": "2024 Jun",
+          "volume": "47",
+          "issue": "6",
+          "pages": "575-584",
+          "authors": [
+            "Fusaroli M",
+            "Salvo F",
+            "Begaud B",
+            "AlShammari TM",
+            "Bate A",
+            "Battini V"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38713346/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:12:51.058270+00:00"
+    },
+    "meddra_smq_note": {
+      "ok": true,
+      "query": "Mozzicato[Author] AND MedDRA[Title]",
+      "count": 1,
+      "items": [
+        {
+          "pmid": "17604415",
+          "doi": "10.2165/00002018-200730070-00009",
+          "title": "Standardised MedDRA queries: their role in signal detection.",
+          "journal": "Drug safety",
+          "pubdate": "2007",
+          "volume": "30",
+          "issue": "7",
+          "pages": "617-9",
+          "authors": [
+            "Mozzicato P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17604415/"
+        }
+      ],
+      "accessed_utc": "2026-12-22T14:12:54.447260+00:00"
+    }
+  },
+  "governance_urls": {
+    "fda_faers_page": {
+      "url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "final_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:09:40.158977+00:00"
+    },
+    "openfda_faers_docs": {
+      "url": "https://open.fda.gov/apis/drug/event/",
+      "final_url": "https://open.fda.gov/apis/drug/event/",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:09:44.441048+00:00"
+    },
+    "fda_gmlp": {
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles",
+      "final_url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:09:49.795589+00:00"
+    },
+    "cioms_wg14": {
+      "url": "https://cioms.ch/working-groups/working-group-xiv-artificial-intelligence-in-pharmacovigilance/",
+      "final_url": "https://cioms.ch/working_groups/working-group-xiv-artificial-intelligence-in-pharmacovigilance/",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:09:54.180616+00:00"
+    },
+    "readus_pv_site": {
+      "url": "https://readus-statement.org/",
+      "final_url": "https://readus-statement.org/",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:09:58.715320+00:00"
+    },
+    "fda_data_integrity": {
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+      "final_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:10:00.292068+00:00"
+    },
+    "ich_e2d": {
+      "url": "https://www.ich.org/page/efficacy-guidelines",
+      "final_url": "https://ich.org/guidelines-products/",
+      "status_code": 200,
+      "ok": true,
+      "accessed_utc": "2026-12-22T14:10:14.251183+00:00"
+    }
+  }
+}

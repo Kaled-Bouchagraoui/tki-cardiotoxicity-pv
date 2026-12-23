@@ -1,0 +1,402 @@
+{
+  "generated_utc": "2026-12-22T15:16:07.821049+00:00",
+  "quarter": "2026Q3",
+  "source_url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+  "archive_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\faers_ascii_2026q3.zip",
+  "archive_size_bytes": 62624514,
+  "archive_sha256": "8e08c7280389f3b18497646f267c0d1c74127cc19e0e2922be4808ef700b9d33",
+  "extracted_files": [
+    {
+      "zip_member": "Readme.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\Readme.pdf",
+      "size_bytes": 131553,
+      "sha256": "9b4a9df630828d6771b88467a6306d7da9416e9afa24426e82ccb480a316547d"
+    },
+    {
+      "zip_member": "ASCII/REAC26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\REAC26Q3.txt",
+      "size_bytes": 51721596,
+      "sha256": "9dc8d8905d01a502b735cd4df19a0ee06718577d402f50e82173f5a79445a684",
+      "raw_line_count": 1362204,
+      "header_line": "primaryid$caseid$pt$drug_rec_act"
+    },
+    {
+      "zip_member": "ASCII/DRUG26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DRUG26Q3.txt",
+      "size_bytes": 147250043,
+      "sha256": "ba5f561f11e302f2f73013a7f0b7098bf528448d51f1e32e24ab7104b1bf54eb",
+      "raw_line_count": 1582987,
+      "header_line": "primaryid$caseid$drug_seq$role_cod$drugname$prod_ai$val_vbm$route$dose_vbm$cum_dose_chr$cum_dose_unit$dechal$rechal$lot_num$exp_dt$nda_num$dose_amt$dose_unit$dose_form$dose_freq"
+    },
+    {
+      "zip_member": "ASCII/REAC26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\REAC26Q3.pdf",
+      "size_bytes": 101236,
+      "sha256": "5be3db73e4d6d08206cb6fe369cf6052e83d5ead4eedcd7b5ddd3ca9490dd58e"
+    },
+    {
+      "zip_member": "ASCII/ASC_NTS.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\ASC_NTS.pdf",
+      "size_bytes": 341968,
+      "sha256": "f21c5776bf8cf32f035a27706a40ae066c500e0a9fe00aa687e43d43bdd70d59"
+    },
+    {
+      "zip_member": "ASCII/OUTC26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\OUTC26Q3.txt",
+      "size_bytes": 6333344,
+      "sha256": "eb59b9328ba4eac12e2bd544af82bdaa490e685001602c4c3d1d0a810e832af7",
+      "raw_line_count": 287716,
+      "header_line": "primaryid$caseid$outc_cod"
+    },
+    {
+      "zip_member": "ASCII/THER26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\THER26Q3.txt",
+      "size_bytes": 12644818,
+      "sha256": "09e5e0743e727e07b2570a2cc2706a449497db61c23969215d0a7b8d4ec8008e",
+      "raw_line_count": 334475,
+      "header_line": "primaryid$caseid$dsg_drug_seq$start_dt$end_dt$dur$dur_cod"
+    },
+    {
+      "zip_member": "ASCII/RPSR26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\RPSR26Q3.txt",
+      "size_bytes": 227740,
+      "sha256": "2920e9407ede6dc7b7832698bea22af003dc826ab2de02da63c84e8634ddfcac",
+      "raw_line_count": 10056,
+      "header_line": "primaryid$caseid$rpsr_cod"
+    },
+    {
+      "zip_member": "ASCII/INDI26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\INDI26Q3.pdf",
+      "size_bytes": 116459,
+      "sha256": "783a37bd8ad987ec7b32c1b3e98a1dd9e0562338cf812880b29f969492f6241e"
+    },
+    {
+      "zip_member": "ASCII/DEMO26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DEMO26Q3.txt",
+      "size_bytes": 59266614,
+      "sha256": "4a041f5c95bc18483de5707c62f5cc9cb70468e32cfc146924b322e24c9c8302",
+      "raw_line_count": 421405,
+      "header_line": "primaryid$caseid$caseversion$i_f_code$event_dt$mfr_dt$init_fda_dt$fda_dt$rept_cod$auth_num$mfr_num$mfr_sndr$lit_ref$age$age_cod$age_grp$sex$e_sub$wt$wt_cod$rept_dt$to_mfr$occp_cod$reporter_country$occr_country"
+    },
+    {
+      "zip_member": "ASCII/THER26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\THER26Q3.pdf",
+      "size_bytes": 110621,
+      "sha256": "ed0649e8f1f646527f9c7071a84d12637c63372e11ff9efface84f2bd7eeb45d"
+    },
+    {
+      "zip_member": "ASCII/DEMO26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DEMO26Q3.pdf",
+      "size_bytes": 197690,
+      "sha256": "3076523519fb56f479555421ebb9f61ea8b564e9d87b49e1a4c32f37e1c2ec34"
+    },
+    {
+      "zip_member": "ASCII/INDI26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\INDI26Q3.txt",
+      "size_bytes": 50941682,
+      "sha256": "cf1d0ce6e114535a84e8cf361102929c0c77baf3584d520be4148977947a3021",
+      "raw_line_count": 1073898,
+      "header_line": "primaryid$caseid$indi_drug_seq$indi_pt"
+    },
+    {
+      "zip_member": "ASCII/DRUG26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DRUG26Q3.pdf",
+      "size_bytes": 918053,
+      "sha256": "38aecdf4a7f63ef8302ec0d7c0709e55fc85edccaea585643b116dce3447e23e"
+    },
+    {
+      "zip_member": "ASCII/OUTC26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\OUTC26Q3.pdf",
+      "size_bytes": 113290,
+      "sha256": "34149a360f4eafe3c08d9886191ac8b646c52db2b7cba08003c00541c00c2467"
+    },
+    {
+      "zip_member": "ASCII/RPSR26Q3.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\RPSR26Q3.pdf",
+      "size_bytes": 117587,
+      "sha256": "3e4e1cb17bdfa26b429c20027cd44f906409aa5a95cfc54b792db8719bbc6bbe"
+    },
+    {
+      "zip_member": "Deleted/DELETE26Q3.txt",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\Deleted\\DELETE26Q3.txt",
+      "size_bytes": 37934,
+      "sha256": "050bcbc5b1852dbd2621346b8b31bc2109590c167f2d97c521fce0aac5ef51a8",
+      "raw_line_count": 4216,
+      "header_line": ""
+    },
+    {
+      "zip_member": "FAQs.pdf",
+      "local_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\FAQs.pdf",
+      "size_bytes": 270721,
+      "sha256": "33535351228fc4382af63c1e0a6697d5fe938e5eecbed3866afe088b4f779ad1"
+    }
+  ],
+  "parquet_tables": {
+    "demo": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DEMO26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\demo.parquet",
+      "raw_line_count": 421405,
+      "row_count": 421404,
+      "columns": [
+        "primaryid",
+        "caseid",
+        "caseversion",
+        "i_f_code",
+        "event_dt",
+        "mfr_dt",
+        "init_fda_dt",
+        "fda_dt",
+        "rept_cod",
+        "auth_num",
+        "mfr_num",
+        "mfr_sndr",
+        "lit_ref",
+        "age",
+        "age_cod",
+        "age_grp",
+        "sex",
+        "e_sub",
+        "wt",
+        "wt_cod",
+        "rept_dt",
+        "to_mfr",
+        "occp_cod",
+        "reporter_country",
+        "occr_country"
+      ],
+      "parquet_size_bytes": 9882776
+    },
+    "drug": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\DRUG26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\drug.parquet",
+      "raw_line_count": 1582987,
+      "row_count": 1582986,
+      "columns": [
+        "primaryid",
+        "caseid",
+        "drug_seq",
+        "role_cod",
+        "drugname",
+        "prod_ai",
+        "val_vbm",
+        "route",
+        "dose_vbm",
+        "cum_dose_chr",
+        "cum_dose_unit",
+        "dechal",
+        "rechal",
+        "lot_num",
+        "exp_dt",
+        "nda_num",
+        "dose_amt",
+        "dose_unit",
+        "dose_form",
+        "dose_freq"
+      ],
+      "parquet_size_bytes": 21508016
+    },
+    "reac": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\REAC26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\reac.parquet",
+      "raw_line_count": 1362204,
+      "row_count": 1362203,
+      "columns": [
+        "primaryid",
+        "caseid",
+        "pt",
+        "drug_rec_act"
+      ],
+      "parquet_size_bytes": 5988463
+    },
+    "outc": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\OUTC26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\outc.parquet",
+      "raw_line_count": 287716,
+      "row_count": 287715,
+      "columns": [
+        "primaryid",
+        "caseid",
+        "outc_cod"
+      ],
+      "parquet_size_bytes": 1466292
+    },
+    "indi": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\ASCII\\INDI26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\indi.parquet",
+      "raw_line_count": 1073898,
+      "row_count": 1073897,
+      "columns": [
+        "primaryid",
+        "caseid",
+        "indi_drug_seq",
+        "indi_pt"
+      ],
+      "parquet_size_bytes": 4724830
+    },
+    "deleted": {
+      "source_file": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\raw\\2026q3\\Deleted\\DELETE26Q3.txt",
+      "parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\deleted.parquet",
+      "raw_line_count": 4216,
+      "blank_lines_skipped": 1,
+      "nonblank_caseid_lines": 4215,
+      "row_count": 4215,
+      "columns": [
+        "caseid"
+      ],
+      "parquet_size_bytes": 22840
+    }
+  },
+  "deduplication": {
+    "raw_demo_rows": 421404,
+    "deleted_file_distinct_caseids": 4215,
+    "demo_rows_excluded_by_deleted": 2,
+    "duplicate_rows_removed": 1,
+    "dedup_demo_rows": 421401,
+    "dedup_parquet_path": "C:\\Users\\KALED.BOUCHAGRAOUI\\.gemini\\antigravity\\scratch\\tki-cardiotoxicity-pv\\data\\processed\\2026q3\\demo_dedup.parquet",
+    "dedup_parquet_size_bytes": 7989825
+  },
+  "software_version": {
+    "python": "3.12.10",
+    "python_full": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "duckdb": "2.0.1",
+    "pandas": "3.1.2",
+    "pyarrow": "27.0.0",
+    "scipy": "1.18.1",
+    "requests": "2.34.2",
+    "pytest": "9.2.0"
+  },
+  "tki_synonyms": {
+    "IMATINIB": [
+      "IMATINIB",
+      "IMATINIB.",
+      "IMATINIB MESYLATE",
+      "IMATINIB MESILATE",
+      "GLEEVEC",
+      "GLIVEC",
+      "IMKELDI"
+    ],
+    "DASATINIB": [
+      "DASATINIB",
+      "DASATINIB ANHYDROUS",
+      "SPRYCEL"
+    ],
+    "NILOTINIB": [
+      "NILOTINIB",
+      "NILOTINIB HYDROCHLORIDE",
+      "NILOTINIB HYDROCHLORIDE MONOHYDRATE",
+      "NILOTINIB HYDROCHLORIDE HYDRATE",
+      "TASIGNA",
+      "DANZITEN"
+    ],
+    "PONATINIB": [
+      "PONATINIB",
+      "PONATINIB HYDROCHLORIDE",
+      "ICLUSIG"
+    ]
+  },
+  "outcome_pts_curated_non_smq": {
+    "primary_qt_tdp": {
+      "label": "QT prolongation and Torsade de Pointes (Primary)",
+      "domain": "primary",
+      "is_smq": false,
+      "pts": [
+        "ELECTROCARDIOGRAM QT PROLONGED",
+        "TORSADE DE POINTES",
+        "LONG QT SYNDROME",
+        "ELECTROCARDIOGRAM QT INTERVAL ABNORMAL"
+      ]
+    },
+    "secondary_heart_failure": {
+      "label": "Heart failure and LV dysfunction (Secondary)",
+      "domain": "secondary",
+      "is_smq": false,
+      "pts": [
+        "CARDIAC FAILURE",
+        "CARDIAC FAILURE CONGESTIVE",
+        "CARDIAC FAILURE ACUTE",
+        "CARDIAC FAILURE CHRONIC",
+        "EJECTION FRACTION DECREASED",
+        "LEFT VENTRICULAR DYSFUNCTION",
+        "LEFT VENTRICULAR FAILURE",
+        "CHRONIC LEFT VENTRICULAR FAILURE",
+        "HEART FAILURE WITH REDUCED EJECTION FRACTION",
+        "HEART FAILURE WITH PRESERVED EJECTION FRACTION",
+        "VENTRICULAR DYSFUNCTION",
+        "CARDIOMYOPATHY",
+        "DILATED CARDIOMYOPATHY",
+        "TOXIC CARDIOMYOPATHY"
+      ]
+    },
+    "secondary_arterial_occlusive": {
+      "label": "Arterial occlusive and ischemic events (Secondary)",
+      "domain": "secondary",
+      "is_smq": false,
+      "pts": [
+        "MYOCARDIAL INFARCTION",
+        "ACUTE MYOCARDIAL INFARCTION",
+        "ACUTE CORONARY SYNDROME",
+        "MYOCARDIAL ISCHAEMIA",
+        "ANGINA PECTORIS",
+        "CORONARY ARTERY OCCLUSION",
+        "CORONARY ARTERY STENOSIS",
+        "CORONARY ARTERY DISEASE",
+        "ARTERIOSCLEROSIS CORONARY ARTERY",
+        "ARTERIAL OCCLUSIVE DISEASE",
+        "PERIPHERAL ARTERIAL OCCLUSIVE DISEASE",
+        "PERIPHERAL ARTERY OCCLUSION",
+        "PERIPHERAL ARTERY THROMBOSIS",
+        "PERIPHERAL ARTERY STENOSIS",
+        "CEREBROVASCULAR ACCIDENT",
+        "ISCHAEMIC STROKE",
+        "CEREBRAL INFARCTION",
+        "ISCHAEMIC CEREBRAL INFARCTION",
+        "THROMBOTIC CEREBRAL INFARCTION",
+        "EMBOLIC STROKE",
+        "EMBOLIC CEREBRAL INFARCTION",
+        "TRANSIENT ISCHAEMIC ATTACK"
+      ]
+    },
+    "pos_ctrl_pleural_effusion": {
+      "label": "Pleural effusion (Positive control benchmark)",
+      "domain": "positive_control",
+      "is_smq": false,
+      "pts": [
+        "PLEURAL EFFUSION"
+      ]
+    },
+    "neg_ctrl_inguinal_hernia": {
+      "label": "Inguinal hernia (Proposed negative control)",
+      "domain": "negative_control",
+      "is_smq": false,
+      "pts": [
+        "INGUINAL HERNIA"
+      ]
+    },
+    "neg_ctrl_hallux_valgus": {
+      "label": "Hallux valgus (Proposed negative control)",
+      "domain": "negative_control",
+      "is_smq": false,
+      "pts": [
+        "HALLUX VALGUS"
+      ]
+    },
+    "neg_ctrl_umbilical_hernia_eval": {
+      "label": "Umbilical hernia (Supplemental negative control candidate)",
+      "domain": "negative_control_supplemental",
+      "is_smq": false,
+      "pts": [
+        "UMBILICAL HERNIA"
+      ]
+    },
+    "neg_ctrl_lipoma_eval": {
+      "label": "Lipoma (Supplemental negative control candidate)",
+      "domain": "negative_control_supplemental",
+      "is_smq": false,
+      "pts": [
+        "LIPOMA"
+      ]
+    }
+  },
+  "indication_sensitivity_note": "Indication-restricted active-comparator analysis deferred to Milestone 2 pending multi-quarter counts; single-quarter indication completeness and top indications are reported explicitly in pilot_results.json and pilot_report.md."
+}

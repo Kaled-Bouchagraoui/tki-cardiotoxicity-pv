@@ -1,0 +1,671 @@
+{
+  "generated_utc": "2026-12-22T16:13:02.719187+00:00",
+  "added_drugs": {
+    "bosutinib": {
+      "name": "bosutinib",
+      "accessed_utc": "2026-12-22T16:13:02.719187+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "1307619",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=bosutinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bosutinib/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+        "cid": 5328940,
+        "formula": "C26H29Cl2N5O3",
+        "molecular_weight": "530.4",
+        "inchikey": "UBPYILGKFZZVDX-UHFFFAOYSA-N"
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=BOSUTINIB&limit=5",
+        "matched_chembl_id": "CHEMBL288441",
+        "parent_chembl_id": "CHEMBL288441",
+        "pref_name": "BOSUTINIB",
+        "max_phase": "4.0",
+        "bioactivity_ic50": {
+          "ABL1": {
+            "target_chembl_id": "CHEMBL1862",
+            "ic50_total_count": 14,
+            "sample_n": 14,
+            "sample_values_nM": [
+              0.5,
+              1.0,
+              1.0,
+              1.0,
+              1.1,
+              1.1,
+              26.0,
+              490.0,
+              2090.3,
+              3549.1
+            ],
+            "sample_median_nM": 258.0,
+            "sample_min_nM": 0.5,
+            "sample_max_nM": 10000.0
+          },
+          "KDR": {
+            "target_chembl_id": "CHEMBL279",
+            "ic50_total_count": 0,
+            "sample_n": 0,
+            "sample_values_nM": [],
+            "sample_median_nM": null,
+            "sample_min_nM": null,
+            "sample_max_nM": null
+          },
+          "hERG": {
+            "target_chembl_id": "CHEMBL240",
+            "ic50_total_count": 1,
+            "sample_n": 1,
+            "sample_values_nM": [
+              1010.0
+            ],
+            "sample_median_nM": 1010.0,
+            "sample_min_nM": 1010.0,
+            "sample_max_nM": 1010.0
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22BOSUTINIB%22&limit=2",
+        "effective_time": "20260612",
+        "brand_names": [
+          "Bosutinib"
+        ],
+        "substance_names": [
+          "BOSUTINIB"
+        ],
+        "has_boxed_warning": false,
+        "boxed_warning_excerpt": ""
+      },
+      "rcsb_abl1_cocrystals": {
+        "ok": true,
+        "total_count": 1,
+        "pdb_ids": [
+          "3UE4"
+        ]
+      },
+      "rcsb_kdr_cocrystals": {
+        "ok": true,
+        "total_count": 0,
+        "pdb_ids": []
+      },
+      "klifs_abl1_ligands": {
+        "ok": true,
+        "kinase_ID": 392,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "bosutinib"
+      },
+      "klifs_kdr_ligands": {
+        "ok": true,
+        "kinase_ID": 485,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "bosutinib"
+      }
+    },
+    "asciminib": {
+      "name": "asciminib",
+      "accessed_utc": "2026-12-22T16:13:33.899833+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "2584304",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=asciminib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/asciminib/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+        "cid": 72165228,
+        "formula": "C20H18ClF2N5O3",
+        "molecular_weight": "449.8",
+        "inchikey": "VOVZXURTCKPRDQ-CQSZACIVSA-N"
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=ASCIMINIB&limit=5",
+        "matched_chembl_id": "CHEMBL4208229",
+        "parent_chembl_id": "CHEMBL4208229",
+        "pref_name": "ASCIMINIB",
+        "max_phase": "4.0",
+        "bioactivity_ic50": {
+          "ABL1": {
+            "target_chembl_id": "CHEMBL1862",
+            "ic50_total_count": 2,
+            "sample_n": 2,
+            "sample_values_nM": [
+              0.5,
+              16.0
+            ],
+            "sample_median_nM": 8.25,
+            "sample_min_nM": 0.5,
+            "sample_max_nM": 16.0
+          },
+          "KDR": {
+            "target_chembl_id": "CHEMBL279",
+            "ic50_total_count": 0,
+            "sample_n": 0,
+            "sample_values_nM": [],
+            "sample_median_nM": null,
+            "sample_min_nM": null,
+            "sample_max_nM": null
+          },
+          "hERG": {
+            "target_chembl_id": "CHEMBL240",
+            "ic50_total_count": 1,
+            "sample_n": 1,
+            "sample_values_nM": [
+              26000.0
+            ],
+            "sample_median_nM": 26000.0,
+            "sample_min_nM": 26000.0,
+            "sample_max_nM": 26000.0
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22ASCIMINIB%22&limit=2",
+        "effective_time": "20260922",
+        "brand_names": [
+          "SCEMBLIX"
+        ],
+        "substance_names": [
+          "ASCIMINIB HYDROCHLORIDE"
+        ],
+        "has_boxed_warning": false,
+        "boxed_warning_excerpt": ""
+      },
+      "rcsb_abl1_cocrystals": {
+        "ok": true,
+        "total_count": 2,
+        "pdb_ids": [
+          "8SSN",
+          "5MO4"
+        ]
+      },
+      "rcsb_kdr_cocrystals": {
+        "ok": true,
+        "total_count": 0,
+        "pdb_ids": []
+      },
+      "klifs_abl1_ligands": {
+        "ok": true,
+        "kinase_ID": 392,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "asciminib"
+      },
+      "klifs_kdr_ligands": {
+        "ok": true,
+        "kinase_ID": 485,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "asciminib"
+      }
+    },
+    "sunitinib": {
+      "name": "sunitinib",
+      "accessed_utc": "2026-12-22T16:13:49.870070+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "357977",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=sunitinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sunitinib/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+        "cid": 5329102,
+        "formula": "C22H27FN4O2",
+        "molecular_weight": "398.5",
+        "inchikey": "WINHZLLDWRZWRT-ATVHPVEESA-N"
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=SUNITINIB&limit=5",
+        "matched_chembl_id": "CHEMBL535",
+        "parent_chembl_id": "CHEMBL535",
+        "pref_name": "SUNITINIB",
+        "max_phase": "4.0",
+        "bioactivity_ic50": {
+          "ABL1": {
+            "target_chembl_id": "CHEMBL1862",
+            "ic50_total_count": 3,
+            "sample_n": 3,
+            "sample_values_nM": [
+              410.0,
+              504.0,
+              1613.0
+            ],
+            "sample_median_nM": 504.0,
+            "sample_min_nM": 410.0,
+            "sample_max_nM": 1613.0
+          },
+          "KDR": {
+            "target_chembl_id": "CHEMBL279",
+            "ic50_total_count": 67,
+            "sample_n": 20,
+            "sample_values_nM": [
+              5.5,
+              5.7,
+              9.0,
+              15.0,
+              18.0,
+              18.0,
+              22.0,
+              22.6,
+              25.0,
+              27.0
+            ],
+            "sample_median_nM": 28.5,
+            "sample_min_nM": 5.5,
+            "sample_max_nM": 18900.0
+          },
+          "hERG": {
+            "target_chembl_id": "CHEMBL240",
+            "ic50_total_count": 5,
+            "sample_n": 5,
+            "sample_values_nM": [
+              251.19,
+              500.0,
+              500.0,
+              7943.28,
+              10000.0
+            ],
+            "sample_median_nM": 500.0,
+            "sample_min_nM": 251.19,
+            "sample_max_nM": 10000.0
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22SUNITINIB%22&limit=2",
+        "effective_time": "20261130",
+        "brand_names": [
+          "Sunitinib Malate"
+        ],
+        "substance_names": [
+          "SUNITINIB MALATE"
+        ],
+        "has_boxed_warning": true,
+        "boxed_warning_excerpt": "WARNING: HEPATOTOXICITY Hepatotoxicity may be severe, and in some cases, fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate capsules as recommended [see Warnings and Precautions ( 5.1 )] . WARNING: HEPATOTOXICITY See full prescribing information for complete "
+      },
+      "rcsb_abl1_cocrystals": {
+        "ok": true,
+        "total_count": 0,
+        "pdb_ids": []
+      },
+      "rcsb_kdr_cocrystals": {
+        "ok": true,
+        "total_count": 1,
+        "pdb_ids": [
+          "4AGD"
+        ]
+      },
+      "klifs_abl1_ligands": {
+        "ok": true,
+        "kinase_ID": 392,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "sunitinib"
+      },
+      "klifs_kdr_ligands": {
+        "ok": true,
+        "kinase_ID": 485,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "sunitinib"
+      }
+    },
+    "axitinib": {
+      "name": "axitinib",
+      "accessed_utc": "2026-12-22T16:14:07.351863+00:00",
+      "rxnorm": {
+        "ok": true,
+        "rxcui": "1242999",
+        "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=axitinib"
+      },
+      "pubchem": {
+        "ok": true,
+        "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/axitinib/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+        "cid": 6450551,
+        "formula": "C22H18N4OS",
+        "molecular_weight": "386.5",
+        "inchikey": "RITAVMQDGBJQJZ-FMIVXFBMSA-N"
+      },
+      "chembl": {
+        "ok": true,
+        "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=AXITINIB&limit=5",
+        "matched_chembl_id": "CHEMBL1289926",
+        "parent_chembl_id": "CHEMBL1289926",
+        "pref_name": "AXITINIB",
+        "max_phase": "4.0",
+        "bioactivity_ic50": {
+          "ABL1": {
+            "target_chembl_id": "CHEMBL1862",
+            "ic50_total_count": 8,
+            "sample_n": 8,
+            "sample_values_nM": [
+              0.2,
+              0.418,
+              0.5511,
+              1.0,
+              2.6,
+              7.784,
+              92.0,
+              170.0
+            ],
+            "sample_median_nM": 1.8,
+            "sample_min_nM": 0.2,
+            "sample_max_nM": 170.0
+          },
+          "KDR": {
+            "target_chembl_id": "CHEMBL279",
+            "ic50_total_count": 7,
+            "sample_n": 7,
+            "sample_values_nM": [
+              0.02,
+              0.1,
+              0.18,
+              0.2,
+              0.25,
+              0.91,
+              39.0
+            ],
+            "sample_median_nM": 0.2,
+            "sample_min_nM": 0.02,
+            "sample_max_nM": 39.0
+          },
+          "hERG": {
+            "target_chembl_id": "CHEMBL240",
+            "ic50_total_count": 0,
+            "sample_n": 0,
+            "sample_values_nM": [],
+            "sample_median_nM": null,
+            "sample_min_nM": null,
+            "sample_max_nM": null
+          }
+        }
+      },
+      "openfda_label": {
+        "ok": true,
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22AXITINIB%22&limit=2",
+        "effective_time": "20260626",
+        "brand_names": [
+          "Axitinib"
+        ],
+        "substance_names": [
+          "AXITINIB"
+        ],
+        "has_boxed_warning": false,
+        "boxed_warning_excerpt": ""
+      },
+      "rcsb_abl1_cocrystals": {
+        "ok": true,
+        "total_count": 2,
+        "pdb_ids": [
+          "4WA9",
+          "4TWP"
+        ]
+      },
+      "rcsb_kdr_cocrystals": {
+        "ok": true,
+        "total_count": 2,
+        "pdb_ids": [
+          "4AG8",
+          "4AGC"
+        ]
+      },
+      "klifs_abl1_ligands": {
+        "ok": true,
+        "kinase_ID": 392,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "axitinib"
+      },
+      "klifs_kdr_ligands": {
+        "ok": true,
+        "kinase_ID": 485,
+        "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+        "drug": "axitinib"
+      }
+    }
+  },
+  "core_drugs_bioactivity": {
+    "imatinib": {
+      "chembl_id": "CHEMBL941",
+      "bioactivity_ic50": {
+        "ABL1": {
+          "target_chembl_id": "CHEMBL1862",
+          "ic50_total_count": 72,
+          "sample_n": 20,
+          "sample_values_nM": [
+            38.0,
+            38.0,
+            40.0,
+            98.0,
+            98.2,
+            110.0,
+            114.3,
+            115.0,
+            173.9,
+            188.0
+          ],
+          "sample_median_nM": 211.0,
+          "sample_min_nM": 38.0,
+          "sample_max_nM": 5155.0
+        },
+        "KDR": {
+          "target_chembl_id": "CHEMBL279",
+          "ic50_total_count": 2,
+          "sample_n": 2,
+          "sample_values_nM": [
+            25800.0,
+            27186.0
+          ],
+          "sample_median_nM": 26493.0,
+          "sample_min_nM": 25800.0,
+          "sample_max_nM": 27186.0
+        },
+        "hERG": {
+          "target_chembl_id": "CHEMBL240",
+          "ic50_total_count": 0,
+          "sample_n": 0,
+          "sample_values_nM": [],
+          "sample_median_nM": null,
+          "sample_min_nM": null,
+          "sample_max_nM": null
+        }
+      }
+    },
+    "dasatinib": {
+      "chembl_id": "CHEMBL1421",
+      "bioactivity_ic50": {
+        "ABL1": {
+          "target_chembl_id": "CHEMBL1862",
+          "ic50_total_count": 35,
+          "sample_n": 20,
+          "sample_values_nM": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.6,
+            0.6
+          ],
+          "sample_median_nM": 0.6499999999999999,
+          "sample_min_nM": 0.1,
+          "sample_max_nM": 1.8
+        },
+        "KDR": {
+          "target_chembl_id": "CHEMBL279",
+          "ic50_total_count": 0,
+          "sample_n": 0,
+          "sample_values_nM": [],
+          "sample_median_nM": null,
+          "sample_min_nM": null,
+          "sample_max_nM": null
+        },
+        "hERG": {
+          "target_chembl_id": "CHEMBL240",
+          "ic50_total_count": 0,
+          "sample_n": 0,
+          "sample_values_nM": [],
+          "sample_median_nM": null,
+          "sample_min_nM": null,
+          "sample_max_nM": null
+        }
+      }
+    },
+    "nilotinib": {
+      "chembl_id": "CHEMBL255863",
+      "bioactivity_ic50": {
+        "ABL1": {
+          "target_chembl_id": "CHEMBL1862",
+          "ic50_total_count": 52,
+          "sample_n": 20,
+          "sample_values_nM": [
+            0.87,
+            1.2,
+            2.2,
+            5.56,
+            12.8,
+            15.8,
+            18.5,
+            24.2,
+            27.8,
+            28.0
+          ],
+          "sample_median_nM": 28.9,
+          "sample_min_nM": 0.87,
+          "sample_max_nM": 9170.0
+        },
+        "KDR": {
+          "target_chembl_id": "CHEMBL279",
+          "ic50_total_count": 0,
+          "sample_n": 0,
+          "sample_values_nM": [],
+          "sample_median_nM": null,
+          "sample_min_nM": null,
+          "sample_max_nM": null
+        },
+        "hERG": {
+          "target_chembl_id": "CHEMBL240",
+          "ic50_total_count": 3,
+          "sample_n": 3,
+          "sample_values_nM": [
+            125.89,
+            450.0,
+            63095.73
+          ],
+          "sample_median_nM": 450.0,
+          "sample_min_nM": 125.89,
+          "sample_max_nM": 63095.73
+        }
+      }
+    },
+    "ponatinib": {
+      "chembl_id": "CHEMBL1171837",
+      "bioactivity_ic50": {
+        "ABL1": {
+          "target_chembl_id": "CHEMBL1862",
+          "ic50_total_count": 37,
+          "sample_n": 20,
+          "sample_values_nM": [
+            0.32,
+            0.33,
+            0.37,
+            0.37,
+            0.41,
+            0.43,
+            0.5,
+            0.58,
+            1.0,
+            1.0
+          ],
+          "sample_median_nM": 1.04,
+          "sample_min_nM": 0.32,
+          "sample_max_nM": 40.0
+        },
+        "KDR": {
+          "target_chembl_id": "CHEMBL279",
+          "ic50_total_count": 8,
+          "sample_n": 8,
+          "sample_values_nM": [
+            1.5,
+            1.5,
+            1.7,
+            1.7,
+            2.1,
+            3.7,
+            4.3,
+            26.0
+          ],
+          "sample_median_nM": 1.9,
+          "sample_min_nM": 1.5,
+          "sample_max_nM": 26.0
+        },
+        "hERG": {
+          "target_chembl_id": "CHEMBL240",
+          "ic50_total_count": 2,
+          "sample_n": 2,
+          "sample_values_nM": [
+            770.0,
+            8000.0
+          ],
+          "sample_median_nM": 4385.0,
+          "sample_min_nM": 770.0,
+          "sample_max_nM": 8000.0
+        }
+      }
+    }
+  },
+  "core_drugs_kdr_cocrystals": {
+    "imatinib": {
+      "ok": true,
+      "total_count": 0,
+      "pdb_ids": []
+    },
+    "dasatinib": {
+      "ok": true,
+      "total_count": 0,
+      "pdb_ids": []
+    },
+    "nilotinib": {
+      "ok": true,
+      "total_count": 0,
+      "pdb_ids": []
+    },
+    "ponatinib": {
+      "ok": true,
+      "total_count": 0,
+      "pdb_ids": []
+    }
+  },
+  "core_drugs_abl1_klifs": {
+    "imatinib": {
+      "ok": true,
+      "kinase_ID": 392,
+      "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+      "drug": "imatinib"
+    },
+    "dasatinib": {
+      "ok": true,
+      "kinase_ID": 392,
+      "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+      "drug": "dasatinib"
+    },
+    "nilotinib": {
+      "ok": true,
+      "kinase_ID": 392,
+      "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+      "drug": "nilotinib"
+    },
+    "ponatinib": {
+      "ok": true,
+      "kinase_ID": 392,
+      "method": "deferred_to_rcsb_and_klifs_pdb_lookup",
+      "drug": "ponatinib"
+    }
+  }
+}

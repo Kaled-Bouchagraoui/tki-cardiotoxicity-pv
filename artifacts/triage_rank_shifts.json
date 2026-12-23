@@ -1,0 +1,301 @@
+{
+  "generated_utc": "2026-12-22T21:30:24.988905+00:00",
+  "pv_window": "2023Q4-2026Q3 (12/12 quarters)",
+  "composite_score_created": false,
+  "composite_prohibition_note": "FAERS disproportionality metrics and structural metrics are maintained as independent evidence dimensions. No mean-rank or weighted composite score is computed.",
+  "route_a_concordance": {
+    "ABL1": {
+      "k": 6,
+      "ranks_x": [
+        5.0,
+        1.0,
+        4.0,
+        6.0,
+        2.0,
+        3.0
+      ],
+      "ranks_y": [
+        5.0,
+        1.5,
+        4.0,
+        6.0,
+        1.5,
+        3.0
+      ],
+      "delta_r_y_minus_x": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "max_abs_delta_r": 0.5,
+      "mean_abs_delta_r": 0.16666666666666666,
+      "spearman_rho": 0.9856,
+      "spearman_exact_perm_p_two_sided": 0.00556,
+      "kendall_tau_b": 0.9661,
+      "kendall_exact_p_two_sided": 0.00556,
+      "n_permutations_evaluated": 720,
+      "drugs_order": [
+        "Imatinib",
+        "Dasatinib",
+        "Nilotinib",
+        "Ponatinib",
+        "Bosutinib",
+        "Axitinib"
+      ],
+      "exp_cross_pdb_mean_clash_075": [
+        34.6,
+        1.6,
+        32.2,
+        41.0,
+        7.8,
+        24.2
+      ],
+      "afdb_clash_075": [
+        45.0,
+        0.0,
+        43.0,
+        58.0,
+        0.0,
+        7.0
+      ],
+      "comparison_note": "Within-route structural concordance only (experimental cross-PDB baseline vs. AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
+    },
+    "ABL1_type_stratification": {
+      "type_I_n": 3,
+      "type_I_clashes_075": [
+        0,
+        0,
+        7
+      ],
+      "type_I_mean_clash_075": 2.33,
+      "type_II_n": 3,
+      "type_II_clashes_075": [
+        45,
+        43,
+        58
+      ],
+      "type_II_mean_clash_075": 48.67
+    },
+    "KDR": {
+      "k": 2,
+      "ranks_x": [
+        1.0,
+        2.0
+      ],
+      "ranks_y": [
+        1.0,
+        2.0
+      ],
+      "delta_r_y_minus_x": [
+        0.0,
+        0.0
+      ],
+      "max_abs_delta_r": 0.0,
+      "mean_abs_delta_r": 0.0,
+      "spearman_rho": 1.0,
+      "spearman_exact_perm_p_two_sided": 1.0,
+      "kendall_tau_b": 1.0,
+      "kendall_exact_p_two_sided": 1.0,
+      "n_permutations_evaluated": 2,
+      "drugs_order": [
+        "Sunitinib",
+        "Axitinib"
+      ],
+      "exp_cross_pdb_mean_clash_075": [
+        0.0,
+        12.0
+      ],
+      "afdb_clash_075": [
+        0.0,
+        1.0
+      ],
+      "comparison_note": "Within-route structural concordance only (experimental cross-PDB baseline vs. AFDB v6 rigid-body ligand transplantation at s=0.75). NOT a composite score."
+    },
+    "KDR_type_stratification": {
+      "type_I_n": 2,
+      "type_I_clashes_075": [
+        0,
+        1
+      ],
+      "type_I_mean_clash_075": 0.5,
+      "type_II_n": 0,
+      "type_II_clashes_075": [],
+      "type_II_mean_clash_075": null
+    }
+  },
+  "route_b_herg_boundary": {
+    "klifs_eligible": false,
+    "afdb_stoichiometry_chains": 1,
+    "cryoem_stoichiometry_chains": {
+      "5VA1": 4,
+      "5VA2": 4,
+      "5VA3": 4
+    },
+    "cavity_status_in_afdb_v6_monomer": "undefined_in_monomer"
+  },
+  "stratified_2d_profiles": [
+    {
+      "drug": "Imatinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type II",
+      "pdb_id": "1IEP",
+      "afdb_vs_pdb_ca_rmsd_A": 4.98,
+      "dfg_state_mismatch_vs_afdb": true,
+      "afdb_clash_075_pairs": 45,
+      "afdb_clash_075_atoms": 16,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 16,
+      "faers_qt_ror": 1.2681427996124075,
+      "faers_qt_ic025": -0.512501919738595,
+      "faers_hf_a": 110,
+      "faers_hf_ror": 2.5124545796461524,
+      "faers_hf_ic025": 0.985322006869264,
+      "faers_aoe_a": 174,
+      "faers_aoe_ror": 1.9077083682723759,
+      "faers_aoe_ic025": 0.6564664995575704
+    },
+    {
+      "drug": "Dasatinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type I",
+      "pdb_id": "2GQG",
+      "afdb_vs_pdb_ca_rmsd_A": 1.647,
+      "dfg_state_mismatch_vs_afdb": false,
+      "afdb_clash_075_pairs": 0,
+      "afdb_clash_075_atoms": 0,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 3,
+      "faers_qt_ror": 0.3025314617117907,
+      "faers_qt_ic025": -3.639739528049809,
+      "faers_hf_a": 58,
+      "faers_hf_ror": 1.6786254942270304,
+      "faers_hf_ic025": 0.2951000491161417,
+      "faers_aoe_a": 60,
+      "faers_aoe_ror": 0.8251558176156922,
+      "faers_aoe_ic025": -0.6996993867501522
+    },
+    {
+      "drug": "Nilotinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type II",
+      "pdb_id": "3CS9",
+      "afdb_vs_pdb_ca_rmsd_A": 5.023,
+      "dfg_state_mismatch_vs_afdb": true,
+      "afdb_clash_075_pairs": 43,
+      "afdb_clash_075_atoms": 15,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 50,
+      "faers_qt_ror": 11.736363686491153,
+      "faers_qt_ic025": 2.902759984189666,
+      "faers_hf_a": 41,
+      "faers_hf_ror": 2.7029364440868866,
+      "faers_hf_ic025": 0.8675812077790148,
+      "faers_aoe_a": 313,
+      "faers_aoe_ror": 11.287459782075663,
+      "faers_aoe_ic025": 3.080335372721322
+    },
+    {
+      "drug": "Ponatinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type II",
+      "pdb_id": "3OXZ",
+      "afdb_vs_pdb_ca_rmsd_A": 2.512,
+      "dfg_state_mismatch_vs_afdb": true,
+      "afdb_clash_075_pairs": 58,
+      "afdb_clash_075_atoms": 19,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 2,
+      "faers_qt_ror": 0.4602973087877872,
+      "faers_qt_ic025": -3.545878667792948,
+      "faers_hf_a": 44,
+      "faers_hf_ror": 2.929877564076391,
+      "faers_hf_ic025": 0.9982078071408279,
+      "faers_aoe_a": 120,
+      "faers_aoe_ror": 3.9428862229067936,
+      "faers_aoe_ic025": 1.5973231498609541
+    },
+    {
+      "drug": "Bosutinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type I",
+      "pdb_id": "3UE4",
+      "afdb_vs_pdb_ca_rmsd_A": 1.421,
+      "dfg_state_mismatch_vs_afdb": false,
+      "afdb_clash_075_pairs": 0,
+      "afdb_clash_075_atoms": 0,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 1,
+      "faers_qt_ror": 0.3006742527833009,
+      "faers_qt_ic025": -5.1318122052459865,
+      "faers_hf_a": 40,
+      "faers_hf_ror": 3.49448140953358,
+      "faers_hf_ic025": 1.2095472040607484,
+      "faers_aoe_a": 68,
+      "faers_aoe_ror": 2.873816662142927,
+      "faers_aoe_ic025": 1.0616110423231537
+    },
+    {
+      "drug": "Axitinib",
+      "target": "ABL1",
+      "inhibitor_type": "Type I",
+      "pdb_id": "4WA9",
+      "afdb_vs_pdb_ca_rmsd_A": 1.673,
+      "dfg_state_mismatch_vs_afdb": false,
+      "afdb_clash_075_pairs": 7,
+      "afdb_clash_075_atoms": 4,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 0,
+      "faers_qt_ror": null,
+      "faers_qt_ic025": -13.917623301269966,
+      "faers_hf_a": 21,
+      "faers_hf_ror": 1.0806922432086727,
+      "faers_hf_ic025": -0.623382762855062,
+      "faers_aoe_a": 80,
+      "faers_aoe_ror": 2.001846432804427,
+      "faers_aoe_ic025": 0.6000081950902837
+    },
+    {
+      "drug": "Sunitinib",
+      "target": "KDR",
+      "inhibitor_type": "Type I",
+      "pdb_id": "4AGD",
+      "afdb_vs_pdb_ca_rmsd_A": 1.465,
+      "dfg_state_mismatch_vs_afdb": true,
+      "afdb_clash_075_pairs": 0,
+      "afdb_clash_075_atoms": 0,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 2,
+      "faers_qt_ror": 0.7683899575716975,
+      "faers_qt_ic025": -2.90408113076131,
+      "faers_hf_a": 15,
+      "faers_hf_ror": 1.6498700741326748,
+      "faers_hf_ic025": -0.1850913348589833,
+      "faers_aoe_a": 21,
+      "faers_aoe_ror": 1.1032158004592532,
+      "faers_aoe_ic025": -0.595685106634475
+    },
+    {
+      "drug": "Axitinib",
+      "target": "KDR",
+      "inhibitor_type": "Type I",
+      "pdb_id": "4AG8",
+      "afdb_vs_pdb_ca_rmsd_A": 1.445,
+      "dfg_state_mismatch_vs_afdb": true,
+      "afdb_clash_075_pairs": 1,
+      "afdb_clash_075_atoms": 1,
+      "native_clash_075_pairs": 0,
+      "faers_qt_a": 0,
+      "faers_qt_ror": null,
+      "faers_qt_ic025": -13.917623301269966,
+      "faers_hf_a": 21,
+      "faers_hf_ror": 1.0806922432086727,
+      "faers_hf_ic025": -0.623382762855062,
+      "faers_aoe_a": 80,
+      "faers_aoe_ror": 2.001846432804427,
+      "faers_aoe_ic025": 0.6000081950902837
+    }
+  ]
+}

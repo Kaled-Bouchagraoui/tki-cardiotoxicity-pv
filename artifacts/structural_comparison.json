@@ -1,0 +1,1158 @@
+{
+  "generated_utc": "2026-12-22T16:25:53.964251+00:00",
+  "afdb_release": "v6",
+  "drug_target_eligibility_note": "Asciminib (STAMP myristoyl-pocket allosteric inhibitor; PDB 8SSN/5MO4) is explicitly excluded from Route A KLIFS ATP-pocket ligand transplantation.",
+  "route_a_kinases": {
+    "ABL1": {
+      "route": "Route A (KLIFS-eligible kinase)",
+      "target_hgnc": "ABL1",
+      "uniprot": "P00519",
+      "klifs_kinase_id": 392,
+      "klifs_eligible": true,
+      "afdb_release": "v6",
+      "afdb_file": "AF-P00519-F1-model_v6.cif",
+      "domain_range_evaluated": [
+        240,
+        500
+      ],
+      "afdb_domain_plddt": {
+        "n_residues": 261,
+        "median": 95.94,
+        "iqr": 6.57,
+        "min": 55.5,
+        "pct_below_70": 4.98,
+        "note": "Local coordinate confidence only; NOT a binding or toxicity score."
+      },
+      "afdb_domain_mean_pae_A": 4.17,
+      "afdb_geometric_dfg": {
+        "dfg_asp_num": 381,
+        "dfg_phe_num": 382,
+        "chelix_glu_num": 286,
+        "cat_lys_num": 271,
+        "d_dfg_phe_cz_to_chelix_glu_cb_A": 9.61,
+        "d_cat_lys_ca_to_chelix_glu_ca_A": 10.65,
+        "d_dfg_asp_ca_to_cat_lys_ca_A": 9.92,
+        "geometric_dfg_state": "DFG-in_like"
+      },
+      "complexes": [
+        {
+          "drug": "Imatinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type II",
+          "pdb_id": "1IEP",
+          "chain_id": "A",
+          "ligand_ccd": "STI",
+          "ligand_heavy_atoms": 37,
+          "aligned_domain_ca_residues": 259,
+          "afdb_vs_pdb_ca_rmsd_A": 4.98,
+          "afdb_vs_pdb_backbone_rmsd_A": 4.962,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 12.85,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.97,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 11.76,
+            "geometric_dfg_state": "DFG-out_like"
+          },
+          "dfg_state_mismatch_vs_afdb": true,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.883,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 39,
+              "clashing_ligand_atoms": 16,
+              "min_distance_A": 0.786,
+              "max_penetration_A": 2.614
+            },
+            "s_0.75": {
+              "clash_pairs": 45,
+              "clashing_ligand_atoms": 16,
+              "min_distance_A": 0.786,
+              "max_penetration_A": 2.614
+            },
+            "s_0.80": {
+              "clash_pairs": 48,
+              "clashing_ligand_atoms": 16,
+              "min_distance_A": 0.786,
+              "max_penetration_A": 2.614
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 6,
+              "clashing_ligand_atoms": 4,
+              "min_distance_A": 1.006,
+              "max_penetration_A": 2.394
+            },
+            "s_0.75": {
+              "clash_pairs": 7,
+              "clashing_ligand_atoms": 4,
+              "min_distance_A": 1.006,
+              "max_penetration_A": 2.394
+            },
+            "s_0.80": {
+              "clash_pairs": 9,
+              "clashing_ligand_atoms": 5,
+              "min_distance_A": 1.006,
+              "max_penetration_A": 2.394
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "2GQG",
+              "target_drug": "Dasatinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.163,
+              "clash_075_pairs": 48,
+              "clash_075_ligand_atoms": 18
+            },
+            {
+              "target_pdb": "3CS9",
+              "target_drug": "Nilotinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.43,
+              "clash_075_pairs": 3,
+              "clash_075_ligand_atoms": 3
+            },
+            {
+              "target_pdb": "3OXZ",
+              "target_drug": "Ponatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.61,
+              "clash_075_pairs": 4,
+              "clash_075_ligand_atoms": 3
+            },
+            {
+              "target_pdb": "3UE4",
+              "target_drug": "Bosutinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.208,
+              "clash_075_pairs": 65,
+              "clash_075_ligand_atoms": 22
+            },
+            {
+              "target_pdb": "4WA9",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.029,
+              "clash_075_pairs": 53,
+              "clash_075_ligand_atoms": 21
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Dasatinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type I",
+          "pdb_id": "2GQG",
+          "chain_id": "A",
+          "ligand_ccd": "1N1",
+          "ligand_heavy_atoms": 33,
+          "aligned_domain_ca_residues": 261,
+          "afdb_vs_pdb_ca_rmsd_A": 1.647,
+          "afdb_vs_pdb_backbone_rmsd_A": 1.65,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 8.63,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.91,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 11.15,
+            "geometric_dfg_state": "DFG-in_like"
+          },
+          "dfg_state_mismatch_vs_afdb": false,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.837,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.608,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.608,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 2.608,
+              "max_penetration_A": 0.792
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.9,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.9,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.9,
+              "max_penetration_A": 0.0
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "1IEP",
+              "target_drug": "Imatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.163,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            },
+            {
+              "target_pdb": "3CS9",
+              "target_drug": "Nilotinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.138,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            },
+            {
+              "target_pdb": "3OXZ",
+              "target_drug": "Ponatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 2.374,
+              "clash_075_pairs": 2,
+              "clash_075_ligand_atoms": 1
+            },
+            {
+              "target_pdb": "3UE4",
+              "target_drug": "Bosutinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.35,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            },
+            {
+              "target_pdb": "4WA9",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.474,
+              "clash_075_pairs": 6,
+              "clash_075_ligand_atoms": 5
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Nilotinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type II",
+          "pdb_id": "3CS9",
+          "chain_id": "A",
+          "ligand_ccd": "NIL",
+          "ligand_heavy_atoms": 39,
+          "aligned_domain_ca_residues": 257,
+          "afdb_vs_pdb_ca_rmsd_A": 5.023,
+          "afdb_vs_pdb_backbone_rmsd_A": 4.993,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 12.84,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.63,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 11.86,
+            "geometric_dfg_state": "DFG-out_like"
+          },
+          "dfg_state_mismatch_vs_afdb": true,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.915,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 35,
+              "clashing_ligand_atoms": 14,
+              "min_distance_A": 0.683,
+              "max_penetration_A": 2.717
+            },
+            "s_0.75": {
+              "clash_pairs": 43,
+              "clashing_ligand_atoms": 15,
+              "min_distance_A": 0.683,
+              "max_penetration_A": 2.717
+            },
+            "s_0.80": {
+              "clash_pairs": 51,
+              "clashing_ligand_atoms": 18,
+              "min_distance_A": 0.683,
+              "max_penetration_A": 2.717
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 2.182,
+              "max_penetration_A": 1.218
+            },
+            "s_0.75": {
+              "clash_pairs": 3,
+              "clashing_ligand_atoms": 3,
+              "min_distance_A": 2.182,
+              "max_penetration_A": 1.218
+            },
+            "s_0.80": {
+              "clash_pairs": 6,
+              "clashing_ligand_atoms": 5,
+              "min_distance_A": 2.182,
+              "max_penetration_A": 1.218
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "1IEP",
+              "target_drug": "Imatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.43,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            },
+            {
+              "target_pdb": "2GQG",
+              "target_drug": "Dasatinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.138,
+              "clash_075_pairs": 53,
+              "clash_075_ligand_atoms": 19
+            },
+            {
+              "target_pdb": "3OXZ",
+              "target_drug": "Ponatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.521,
+              "clash_075_pairs": 5,
+              "clash_075_ligand_atoms": 3
+            },
+            {
+              "target_pdb": "3UE4",
+              "target_drug": "Bosutinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.234,
+              "clash_075_pairs": 60,
+              "clash_075_ligand_atoms": 24
+            },
+            {
+              "target_pdb": "4WA9",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 5.071,
+              "clash_075_pairs": 43,
+              "clash_075_ligand_atoms": 20
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Ponatinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type II",
+          "pdb_id": "3OXZ",
+          "chain_id": "A",
+          "ligand_ccd": "0LI",
+          "ligand_heavy_atoms": 39,
+          "aligned_domain_ca_residues": 245,
+          "afdb_vs_pdb_ca_rmsd_A": 2.512,
+          "afdb_vs_pdb_backbone_rmsd_A": 2.526,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 11.83,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.66,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 11.29,
+            "geometric_dfg_state": "DFG-out_like"
+          },
+          "dfg_state_mismatch_vs_afdb": true,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.669,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 54,
+              "clashing_ligand_atoms": 19,
+              "min_distance_A": 0.22,
+              "max_penetration_A": 3.18
+            },
+            "s_0.75": {
+              "clash_pairs": 58,
+              "clashing_ligand_atoms": 19,
+              "min_distance_A": 0.22,
+              "max_penetration_A": 3.18
+            },
+            "s_0.80": {
+              "clash_pairs": 68,
+              "clashing_ligand_atoms": 19,
+              "min_distance_A": 0.22,
+              "max_penetration_A": 3.18
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 9,
+              "clashing_ligand_atoms": 8,
+              "min_distance_A": 0.722,
+              "max_penetration_A": 2.678
+            },
+            "s_0.75": {
+              "clash_pairs": 10,
+              "clashing_ligand_atoms": 9,
+              "min_distance_A": 0.722,
+              "max_penetration_A": 2.678
+            },
+            "s_0.80": {
+              "clash_pairs": 15,
+              "clashing_ligand_atoms": 10,
+              "min_distance_A": 0.722,
+              "max_penetration_A": 2.678
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "1IEP",
+              "target_drug": "Imatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.61,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            },
+            {
+              "target_pdb": "2GQG",
+              "target_drug": "Dasatinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 2.374,
+              "clash_075_pairs": 59,
+              "clash_075_ligand_atoms": 18
+            },
+            {
+              "target_pdb": "3CS9",
+              "target_drug": "Nilotinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 0.521,
+              "clash_075_pairs": 5,
+              "clash_075_ligand_atoms": 4
+            },
+            {
+              "target_pdb": "3UE4",
+              "target_drug": "Bosutinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 2.452,
+              "clash_075_pairs": 72,
+              "clash_075_ligand_atoms": 19
+            },
+            {
+              "target_pdb": "4WA9",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 2.197,
+              "clash_075_pairs": 69,
+              "clash_075_ligand_atoms": 20
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Bosutinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type I",
+          "pdb_id": "3UE4",
+          "chain_id": "A",
+          "ligand_ccd": "DB8",
+          "ligand_heavy_atoms": 36,
+          "aligned_domain_ca_residues": 261,
+          "afdb_vs_pdb_ca_rmsd_A": 1.421,
+          "afdb_vs_pdb_backbone_rmsd_A": 1.412,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 7.42,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.9,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 12.8,
+            "geometric_dfg_state": "DFG-in_like"
+          },
+          "dfg_state_mismatch_vs_afdb": false,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.862,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.763
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.625,
+              "max_penetration_A": 0.0
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "1IEP",
+              "target_drug": "Imatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.208,
+              "clash_075_pairs": 7,
+              "clash_075_ligand_atoms": 4
+            },
+            {
+              "target_pdb": "2GQG",
+              "target_drug": "Dasatinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.35,
+              "clash_075_pairs": 4,
+              "clash_075_ligand_atoms": 1
+            },
+            {
+              "target_pdb": "3CS9",
+              "target_drug": "Nilotinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.234,
+              "clash_075_pairs": 7,
+              "clash_075_ligand_atoms": 3
+            },
+            {
+              "target_pdb": "3OXZ",
+              "target_drug": "Ponatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 2.452,
+              "clash_075_pairs": 15,
+              "clash_075_ligand_atoms": 7
+            },
+            {
+              "target_pdb": "4WA9",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.296,
+              "clash_075_pairs": 6,
+              "clash_075_ligand_atoms": 4
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Axitinib",
+          "target": "ABL1",
+          "inhibitor_type": "Type I",
+          "pdb_id": "4WA9",
+          "chain_id": "B",
+          "ligand_ccd": "AXI",
+          "ligand_heavy_atoms": 28,
+          "aligned_domain_ca_residues": 261,
+          "afdb_vs_pdb_ca_rmsd_A": 1.673,
+          "afdb_vs_pdb_backbone_rmsd_A": 1.635,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 381,
+            "dfg_phe_num": 382,
+            "chelix_glu_num": 286,
+            "cat_lys_num": 271,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 8.15,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.39,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 11.88,
+            "geometric_dfg_state": "DFG-in_like"
+          },
+          "dfg_state_mismatch_vs_afdb": false,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.755,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 5,
+              "clashing_ligand_atoms": 3,
+              "min_distance_A": 1.934,
+              "max_penetration_A": 1.466
+            },
+            "s_0.75": {
+              "clash_pairs": 7,
+              "clashing_ligand_atoms": 4,
+              "min_distance_A": 1.934,
+              "max_penetration_A": 1.466
+            },
+            "s_0.80": {
+              "clash_pairs": 7,
+              "clashing_ligand_atoms": 4,
+              "min_distance_A": 1.934,
+              "max_penetration_A": 1.466
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.05,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.05,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.05,
+              "max_penetration_A": 0.0
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "1IEP",
+              "target_drug": "Imatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.029,
+              "clash_075_pairs": 26,
+              "clash_075_ligand_atoms": 6
+            },
+            {
+              "target_pdb": "2GQG",
+              "target_drug": "Dasatinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.474,
+              "clash_075_pairs": 18,
+              "clash_075_ligand_atoms": 7
+            },
+            {
+              "target_pdb": "3CS9",
+              "target_drug": "Nilotinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 5.071,
+              "clash_075_pairs": 28,
+              "clash_075_ligand_atoms": 7
+            },
+            {
+              "target_pdb": "3OXZ",
+              "target_drug": "Ponatinib",
+              "target_inhibitor_type": "Type II",
+              "ca_rmsd_A": 2.197,
+              "clash_075_pairs": 38,
+              "clash_075_ligand_atoms": 11
+            },
+            {
+              "target_pdb": "3UE4",
+              "target_drug": "Bosutinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 1.296,
+              "clash_075_pairs": 11,
+              "clash_075_ligand_atoms": 7
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        }
+      ]
+    },
+    "KDR": {
+      "route": "Route A (KLIFS-eligible kinase)",
+      "target_hgnc": "KDR",
+      "uniprot": "P35968",
+      "klifs_kinase_id": 485,
+      "klifs_eligible": true,
+      "afdb_release": "v6",
+      "afdb_file": "AF-P35968-F1-model_v6.cif",
+      "domain_range_evaluated": [
+        830,
+        1170
+      ],
+      "afdb_domain_plddt": {
+        "n_residues": 341,
+        "median": 83.81,
+        "iqr": 31.72,
+        "min": 25.09,
+        "pct_below_70": 29.91,
+        "note": "Local coordinate confidence only; NOT a binding or toxicity score."
+      },
+      "afdb_domain_mean_pae_A": 11.74,
+      "afdb_geometric_dfg": {
+        "dfg_asp_num": 1046,
+        "dfg_phe_num": 1047,
+        "chelix_glu_num": 885,
+        "cat_lys_num": 868,
+        "d_dfg_phe_cz_to_chelix_glu_cb_A": 8.46,
+        "d_cat_lys_ca_to_chelix_glu_ca_A": 10.09,
+        "d_dfg_asp_ca_to_cat_lys_ca_A": 9.94,
+        "geometric_dfg_state": "DFG-in_like"
+      },
+      "complexes": [
+        {
+          "drug": "Sunitinib",
+          "target": "KDR",
+          "inhibitor_type": "Type I",
+          "pdb_id": "4AGD",
+          "chain_id": "A",
+          "ligand_ccd": "B49",
+          "ligand_heavy_atoms": 29,
+          "aligned_domain_ca_residues": 282,
+          "afdb_vs_pdb_ca_rmsd_A": 1.465,
+          "afdb_vs_pdb_backbone_rmsd_A": 1.432,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 1046,
+            "dfg_phe_num": 1047,
+            "chelix_glu_num": 885,
+            "cat_lys_num": 868,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 13.51,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 9.57,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 10.57,
+            "geometric_dfg_state": "DFG-out_like"
+          },
+          "dfg_state_mismatch_vs_afdb": true,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.922,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.027,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.027,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.027,
+              "max_penetration_A": 0.0
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.145,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.145,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 3.145,
+              "max_penetration_A": 0.0
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "4AG8",
+              "target_drug": "Axitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 0.598,
+              "clash_075_pairs": 0,
+              "clash_075_ligand_atoms": 0
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        },
+        {
+          "drug": "Axitinib",
+          "target": "KDR",
+          "inhibitor_type": "Type I",
+          "pdb_id": "4AG8",
+          "chain_id": "A",
+          "ligand_ccd": "AXI",
+          "ligand_heavy_atoms": 28,
+          "aligned_domain_ca_residues": 282,
+          "afdb_vs_pdb_ca_rmsd_A": 1.445,
+          "afdb_vs_pdb_backbone_rmsd_A": 1.398,
+          "klifs_dfg_annotation": null,
+          "klifs_ac_helix_annotation": null,
+          "pdb_geometric_dfg": {
+            "dfg_asp_num": 1046,
+            "dfg_phe_num": 1047,
+            "chelix_glu_num": 885,
+            "cat_lys_num": 868,
+            "d_dfg_phe_cz_to_chelix_glu_cb_A": 14.2,
+            "d_cat_lys_ca_to_chelix_glu_ca_A": 10.15,
+            "d_dfg_asp_ca_to_cat_lys_ca_A": 10.46,
+            "geometric_dfg_state": "DFG-out_like"
+          },
+          "dfg_state_mismatch_vs_afdb": true,
+          "native_pdb_clash_075": {
+            "clash_pairs": 0,
+            "clashing_ligand_atoms": 0,
+            "min_distance_A": 2.697,
+            "max_penetration_A": 0.0
+          },
+          "afdb_transplant_clash_all_heavy": {
+            "s_0.70": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 1.82,
+              "max_penetration_A": 1.25
+            },
+            "s_0.75": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 1.82,
+              "max_penetration_A": 1.25
+            },
+            "s_0.80": {
+              "clash_pairs": 1,
+              "clashing_ligand_atoms": 1,
+              "min_distance_A": 1.82,
+              "max_penetration_A": 1.25
+            }
+          },
+          "afdb_transplant_clash_backbone": {
+            "s_0.70": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.723,
+              "max_penetration_A": 0.0
+            },
+            "s_0.75": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.723,
+              "max_penetration_A": 0.0
+            },
+            "s_0.80": {
+              "clash_pairs": 0,
+              "clashing_ligand_atoms": 0,
+              "min_distance_A": 2.723,
+              "max_penetration_A": 0.0
+            }
+          },
+          "cross_pdb_experimental_baselines": [
+            {
+              "target_pdb": "4AGD",
+              "target_drug": "Sunitinib",
+              "target_inhibitor_type": "Type I",
+              "ca_rmsd_A": 0.598,
+              "clash_075_pairs": 12,
+              "clash_075_ligand_atoms": 8
+            }
+          ],
+          "interpretation_guard": "Rigid-body steric clashes reflect static geometric mismatch (e.g., DFG-in vs. DFG-out), NOT proof of biological binding incompatibility or absent clinical toxicity."
+        }
+      ]
+    }
+  },
+  "route_b_herg": {
+    "route": "Route B (non-kinase ion channel)",
+    "target_hgnc": "KCNH2",
+    "common_name": "hERG",
+    "uniprot": "Q12809",
+    "klifs_eligible": false,
+    "klifs_guard_verified": true,
+    "afdb_release": "v6",
+    "afdb_entry": "AF-Q12809-F1",
+    "afdb_file": "AF-Q12809-F1-model_v6.cif",
+    "afdb_model_type": "standard_monomer_only",
+    "afdb_multimer_distinction": "Standard AlphaFold DB v6 distributes monomeric chains only. Separately distributed multimer/oligomer predicted datasets are external to AFDB v6 and are not conflated with AF-Q12809-F1-model_v6.cif.",
+    "afdb_stoichiometry_chains": 1,
+    "afdb_pore_plddt_summary": {
+      "range": [
+        545,
+        670
+      ],
+      "n_residues": 126,
+      "median": 89.59,
+      "iqr": 7.54,
+      "min": 57.53,
+      "pct_below_70": 8.73,
+      "note": "Local structural coordinate confidence only; NOT a binding or toxicity score."
+    },
+    "afdb_canonical_residue_plddt": {
+      "THR623": 92.94,
+      "SER624": 93.56,
+      "VAL625": 94.75,
+      "TYR652": 89.62,
+      "PHE656": 88.62
+    },
+    "afdb_pore_mean_pae_A": 4.99,
+    "cryoem_comparisons": {
+      "5VA1": {
+        "stoichiometry_chains": 4,
+        "assembly_source": "expanded_assembly_1",
+        "chain_ids": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "aligned_pore_residues": 116,
+        "single_chain_pore_ca_rmsd_A": 0.967,
+        "canonical_5res_ca_rmsd_A": 0.37,
+        "inter_subunit_cavity_distances": {
+          "Y652_Y652_max_opposing_A": 16.41,
+          "Y652_Y652_min_adjacent_A": 11.61,
+          "Y652_Y652_all_pairs_A": [
+            11.61,
+            11.61,
+            11.61,
+            11.61,
+            16.41,
+            16.41
+          ],
+          "F656_F656_max_opposing_A": 17.35,
+          "F656_F656_min_adjacent_A": 12.27,
+          "F656_F656_all_pairs_A": [
+            12.27,
+            12.27,
+            12.27,
+            12.27,
+            17.35,
+            17.35
+          ]
+        },
+        "afdb_v6_monomer_cavity_status": "undefined_in_monomer"
+      },
+      "5VA2": {
+        "stoichiometry_chains": 4,
+        "assembly_source": "expanded_assembly_1",
+        "chain_ids": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "aligned_pore_residues": 116,
+        "single_chain_pore_ca_rmsd_A": 1.06,
+        "canonical_5res_ca_rmsd_A": 0.506,
+        "inter_subunit_cavity_distances": {
+          "Y652_Y652_max_opposing_A": 15.63,
+          "Y652_Y652_min_adjacent_A": 11.05,
+          "Y652_Y652_all_pairs_A": [
+            11.05,
+            11.05,
+            11.05,
+            11.05,
+            15.63,
+            15.63
+          ],
+          "F656_F656_max_opposing_A": 17.05,
+          "F656_F656_min_adjacent_A": 12.05,
+          "F656_F656_all_pairs_A": [
+            12.05,
+            12.05,
+            12.05,
+            12.05,
+            17.05,
+            17.05
+          ]
+        },
+        "afdb_v6_monomer_cavity_status": "undefined_in_monomer"
+      },
+      "5VA3": {
+        "stoichiometry_chains": 4,
+        "assembly_source": "expanded_assembly_1",
+        "chain_ids": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "aligned_pore_residues": 116,
+        "single_chain_pore_ca_rmsd_A": 1.134,
+        "canonical_5res_ca_rmsd_A": 0.635,
+        "inter_subunit_cavity_distances": {
+          "Y652_Y652_max_opposing_A": 15.9,
+          "Y652_Y652_min_adjacent_A": 11.24,
+          "Y652_Y652_all_pairs_A": [
+            11.24,
+            11.24,
+            11.24,
+            11.24,
+            15.9,
+            15.9
+          ],
+          "F656_F656_max_opposing_A": 17.6,
+          "F656_F656_min_adjacent_A": 12.44,
+          "F656_F656_all_pairs_A": [
+            12.44,
+            12.44,
+            12.44,
+            12.44,
+            17.6,
+            17.6
+          ]
+        },
+        "afdb_v6_monomer_cavity_status": "undefined_in_monomer"
+      }
+    },
+    "chembl_herg_biochemical_anchor": {
+      "BOSUTINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 1,
+        "sample_n": 1,
+        "sample_values_nM": [
+          1010.0
+        ],
+        "sample_median_nM": 1010.0,
+        "sample_min_nM": 1010.0,
+        "sample_max_nM": 1010.0
+      },
+      "ASCIMINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 1,
+        "sample_n": 1,
+        "sample_values_nM": [
+          26000.0
+        ],
+        "sample_median_nM": 26000.0,
+        "sample_min_nM": 26000.0,
+        "sample_max_nM": 26000.0
+      },
+      "SUNITINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 5,
+        "sample_n": 5,
+        "sample_values_nM": [
+          251.19,
+          500.0,
+          500.0,
+          7943.28,
+          10000.0
+        ],
+        "sample_median_nM": 500.0,
+        "sample_min_nM": 251.19,
+        "sample_max_nM": 10000.0
+      },
+      "AXITINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 0,
+        "sample_n": 0,
+        "sample_values_nM": [],
+        "sample_median_nM": null,
+        "sample_min_nM": null,
+        "sample_max_nM": null
+      },
+      "IMATINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 0,
+        "sample_n": 0,
+        "sample_values_nM": [],
+        "sample_median_nM": null,
+        "sample_min_nM": null,
+        "sample_max_nM": null
+      },
+      "DASATINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 0,
+        "sample_n": 0,
+        "sample_values_nM": [],
+        "sample_median_nM": null,
+        "sample_min_nM": null,
+        "sample_max_nM": null
+      },
+      "NILOTINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 3,
+        "sample_n": 3,
+        "sample_values_nM": [
+          125.89,
+          450.0,
+          63095.73
+        ],
+        "sample_median_nM": 450.0,
+        "sample_min_nM": 125.89,
+        "sample_max_nM": 63095.73
+      },
+      "PONATINIB": {
+        "target_chembl_id": "CHEMBL240",
+        "ic50_total_count": 2,
+        "sample_n": 2,
+        "sample_values_nM": [
+          770.0,
+          8000.0
+        ],
+        "sample_median_nM": 4385.0,
+        "sample_min_nM": 770.0,
+        "sample_max_nM": 8000.0
+      }
+    }
+  }
+}

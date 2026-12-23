@@ -1,0 +1,27 @@
+# Raw and processed pharmacovigilance datasets (never commit FDA extracts or structures)
+data/raw/
+data/processed/
+data/structures/
+*.zip
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.cif
+*.mmcif
+*.pdb
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
