@@ -1,4 +1,4 @@
-Dear Editors of [Target Journal Name],
+Dear Editors of [TARGET JOURNAL NAME],
 
 I submit the manuscript, "Structural Substitution of AlphaFold DB v6 Models in Tyrosine Kinase Inhibitor Cardiotoxicity Pharmacovigilance: A 12-Quarter FDA AEMS/FAERS Disproportionality and Audit Study," for consideration. This study combines a 12-quarter FDA FAERS/AEMS disproportionality analysis (2023Q4-2026Q3, 4,224,973 deduplicated cases) with an empirical evaluation of AlphaFold DB v6 structural substitution across ABL1, KDR, and hERG/KCNH2, alongside a controlled fault-injection verification harness.
 

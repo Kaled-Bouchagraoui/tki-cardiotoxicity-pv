@@ -123,7 +123,7 @@ Limitations include absence of drug-exposure denominators, reporting biases (und
 
 ## Data and Code Availability
 
-Public sources: FDA AEMS/FAERS quarterly ASCII archives (`https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html`), RCSB PDB, KLIFS, AlphaFold DB v6, ChEMBL, PubChem, RxNorm, and openFDA. Raw binaries and structures are excluded from Git via `.gitignore`; SHA-256 manifests, scripts, tests, audit outputs (`artifacts/independent_audit_results.json`, `artifacts/independent_audit_report.md`, `artifacts/derived_metrics_v2_1.json`), and tables reside in `tki-cardiotoxicity-pv/` (Zenodo DOI: `PENDING_ZENODO_DOI`).
+Public sources: FDA AEMS/FAERS quarterly ASCII archives (`https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html`), RCSB PDB, KLIFS, AlphaFold DB v6, ChEMBL, PubChem, RxNorm, and openFDA. Raw binaries and structures are excluded from Git via `.gitignore`; SHA-256 manifests, scripts, tests, audit outputs (`artifacts/independent_audit_results.json`, `artifacts/independent_audit_report.md`, `artifacts/derived_metrics_v2_1.json`), and tables reside in `tki-cardiotoxicity-pv/` (Zenodo DOI: `[PASTE MINTED ZENODO DOI]`).
 
 ## References
 

@@ -170,7 +170,7 @@ def main() -> None:
     )
 
     (PUB / "cover_letter_draft.md").write_text(
-        "Dear Editors of [Target Journal Name],\n\n"
+        "Dear Editors of [TARGET JOURNAL NAME],\n\n"
         "I submit the manuscript, \"Structural Substitution of AlphaFold DB v6 Models in Tyrosine Kinase Inhibitor "
         "Cardiotoxicity Pharmacovigilance: A 12-Quarter FDA AEMS/FAERS Disproportionality and Audit Study,\" for "
         "consideration. This study combines a 12-quarter FDA FAERS/AEMS disproportionality analysis (2023Q4-2026Q3, "
