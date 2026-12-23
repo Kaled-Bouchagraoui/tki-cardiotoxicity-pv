@@ -273,7 +273,7 @@ def _verify_no_markup_leaks() -> None:
     from pypdf import PdfReader
 
     bad_tokens = ("`", "**", "*Mus", " | ", "$d_", "../docs/", "<!--", "-->")
-    for name in ("manuscript.docx", "cover_letter.docx", "title_page.docx"):
+    for name in ("manuscript.docx", "title_page.docx"):
         d = Document(str(SUB / name))
         texts = [p.text for p in d.paragraphs]
         for t in d.tables:
@@ -361,7 +361,6 @@ def main() -> None:
         PUB / "tables" / "table4_fault_injection.md",
     ]
     md_to_docx(PUB / "manuscript.md", SUB / "manuscript.docx", double_space=True, append_tables=main_tables)
-    md_to_docx(PUB / "cover_letter_draft.md", SUB / "cover_letter.docx", double_space=False)
     _export_title_page(SUB / "title_page.docx")
     md_to_bw_pdf(PUB / "supplementary_material.md", SUB / "supplementary_material.pdf")
     _export_standalone_figures()

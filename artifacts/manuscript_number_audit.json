@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-23T22:39:13.905171+00:00",
+  "generated_utc": "2026-12-23T23:12:16.910373+00:00",
   "artifact_number_bank_size": 39632,
-  "total_tokens_checked": 1835,
-  "total_tokens_matched": 1835,
+  "total_tokens_checked": 1834,
+  "total_tokens_matched": 1834,
   "match_rate_pct": 100.0,
   "files": [
     {
@@ -79,13 +79,6 @@
       "file": "publication/submission_abstract.md",
       "tokens_checked": 13,
       "tokens_matched": 13,
-      "unmatched_count": 0,
-      "unmatched_samples": []
-    },
-    {
-      "file": "publication/cover_letter_draft.md",
-      "tokens_checked": 1,
-      "tokens_matched": 1,
       "unmatched_count": 0,
       "unmatched_samples": []
     },
