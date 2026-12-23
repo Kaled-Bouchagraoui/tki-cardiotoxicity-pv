@@ -2,6 +2,8 @@
 
 Structure-Informed TKI Cardiotoxicity Pharmacovigilance (Layer 1) and GxP-Aligned Verification Harness (Layer 2).
 
+Archive: Zenodo Concept DOI [10.5281/zenodo.25560577](https://doi.org/10.5281/zenodo.25560577) (v2.1.0: [10.5281/zenodo.25560578](https://doi.org/10.5281/zenodo.25560578); see [CITATION.cff](CITATION.cff)).
+
 ## Summary
 
 This repository evaluates whether substituting static monomeric AlphaFold DB v6 (AFDB v6) predictions for experimental PDB/KLIFS structures alters tyrosine kinase inhibitor (TKI) cardiotoxicity triage across 12 FDA AEMS/FAERS quarters (`2023Q4`–`2026Q3`), paired with an automated Python verification harness and controlled fault-injection benchmark.

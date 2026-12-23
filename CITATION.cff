@@ -6,11 +6,11 @@ authors:
   - family-names: "Bouchagraoui"
     given-names: "Kaled"
     orcid: "https://orcid.org/0009-0002-0808-5929"
-version: "2.1.0"
+version: "2.1.1"
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/Kaled-Bouchagraoui/tki-cardiotoxicity-pv"
-doi: "10.5281/zenodo.25560578"
+doi: "10.5281/zenodo.25560577"
 keywords:
   - pharmacovigilance
   - FAERS
