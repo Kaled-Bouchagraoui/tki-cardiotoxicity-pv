@@ -1,7 +1,14 @@
 {
   "title": "Structure-Informed TKI Cardiotoxicity Pharmacovigilance and GxP-Aligned Verification Harness",
   "upload_type": "software",
-  "description": "Reproducible 12-quarter FAERS/AEMS disproportionality, Route A/B structural model substitution analysis, and Group 1-8 verification harness.",
+  "creators": [
+    {
+      "name": "Bouchagraoui, Kaled",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0002-0808-5929"
+    }
+  ],
+  "description": "Reproducible 12-quarter FDA AEMS/FAERS disproportionality analysis (2023Q4-2026Q3; 4,224,973 deduplicated cases), Route A/B AlphaFold DB v6 structural substitution evaluation, and Pytest Groups 1-9 verification harness. Research prototype only; not GxP-validated. Disproportionality does not establish causality.",
   "license": "MIT",
   "keywords": [
     "pharmacovigilance",
