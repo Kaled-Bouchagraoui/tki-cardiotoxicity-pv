@@ -1,7 +1,7 @@
 [project]
 name = "tki-cardiotoxicity-pv"
-version = "0.1.0"
-description = "Structure-informed TKI cardiotoxicity pharmacovigilance prototype and GxP-aligned verification harness (Milestone 1)."
+version = "2.1.0"
+description = "Structure-informed TKI cardiotoxicity pharmacovigilance pipeline (12-quarter FDA AEMS/FAERS, AlphaFold DB v6 vs. PDB/KLIFS) and Groups 1-9 verification harness."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

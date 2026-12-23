@@ -7,16 +7,25 @@ on:
     branches: [ main ]
 
 jobs:
-  pytest:
+  offline-verification:
+    name: Offline Unit & Artifact Verification (32 of 38 tests)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
         with:
           python-version: "3.12"
-      - name: Install dependencies
+      - name: Install dependencies (frozen lockfile)
         run: uv sync --frozen
-      - name: Run offline pytest suite (excludes gitignored FDA/structure binaries)
+      - name: Run offline unit, synthetic-fixture, and artifact QA tests
+        # Excluded on clean CI runner (require gitignored local FDA FAERS / PDB / AFDB v6 binaries):
+        #   - live_faers marker (2 tests in test_04_control_calibration.py)
+        #   - test_raw_archive_and_extracted_files_sha256_integrity (test_01)
+        #   - test_processed_parquet_schemas_and_row_counts (test_01)
+        #   - test_live_multi_quarter_dedup_uniqueness (test_05)
+        #   - test_structural_files_sha256_and_herg_stoichiometry (test_06)
+        # Full 38/38 suite reproduces locally after running scripts/fetch_all_quarters.py
+        # and python -m structural_layer.fetch_structures (see docs/DATA_DEPENDENT_TESTS.md).
         run: >
           uv run pytest -v -m "not live_faers"
           -k "not test_raw_archive_and_extracted_files_sha256_integrity
