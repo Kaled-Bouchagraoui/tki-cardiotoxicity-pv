@@ -16,5 +16,10 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: uv sync --frozen
-      - name: Run offline pytest suite
-        run: uv run pytest -v -m "not live_faers"
+      - name: Run offline pytest suite (excludes gitignored FDA/structure binaries)
+        run: >
+          uv run pytest -v -m "not live_faers"
+          -k "not test_raw_archive_and_extracted_files_sha256_integrity
+          and not test_processed_parquet_schemas_and_row_counts
+          and not test_live_multi_quarter_dedup_uniqueness
+          and not test_structural_files_sha256_and_herg_stoichiometry"
